@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.9.0 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.9.0 kaynak arşivi](ADACIK-v0.9.0.zip)
+**0.9.1 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.9.1 kaynak arşivi](ADACIK-v0.9.1.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
 
@@ -66,6 +66,10 @@ Kayıt anahtarı `adacik-save-v3`. Sonuçlar dünya başına, denemeler bölüm 
 Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca bellekte çalışır. Tarayıcı verilerini silmek yerel kayıtları kaldırır. Cihazlar arasında eşitleme henüz yoktur.
 
 ## 3. Neler değişti?
+
+### 0.9.1 · WebGL kapalı cihazlar
+
+Canlı oyunu WebGL kapalı tarayıcıda açarken görülen 3B başlatma hatası için otomatik Canvas 2D görünümü eklendi. `src/personal/flat.js` gökyüzünü, köprüleri, dekorları ve dokunma hedeflerini aynı ada koordinatlarından üretir. Yakınlaştırma, döndürme, dokuz adayı ayrı ayrı düzenleme, ziyaret, Keşfet ve PNG kaydı korunur. Ortam hareketleri ve ışıklandırma daha sadedir. Şeffaf iki WebP dosyası toplam 343.926 bayt tutar. Bunlar yalnızca hafif görünümde çözülür. Kaynak modeller yenilendiğinde `node art/land-atlas.cjs` ve `node art/prop-atlas.cjs` komutlarını Playwright ve WebGL 2 ile çalıştır.
 
 ### 0.9.0 · Dokuz adalı dünya ve haftalık oylama
 
@@ -192,6 +196,11 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | dist/ | GitHub Pages için üretilen güncel statik dosyalar |
 
 ## 5. Kontrol sonuçları
+
+### 0.9.1
+
+- [x] 91 otomatik test ve 65 dosyalı çevrimdışı kurulum kontrolü geçti.
+- [x] Üç mobil tarayıcı testi WebGL açıkken ve kapalıyken geçti. Test dosyaları `art/personal-check.cjs`, `art/archipelago-check.cjs` ve `art/social-check.cjs`. Hafif görünüm için `FLAT=1` kullanılır. Playwright, çalışan yerel önizleme sunucusu ve ilk test için `node scripts/demo.mjs` çıktısı gerekir.
 
 ### 0.9.0
 

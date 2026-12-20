@@ -1,13 +1,13 @@
 # Adacık · Benim Dünyam
 
-**0.9.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
+**0.9.1 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
 [Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
 > **Bir kez kazan, istediğin kadar yerleştir.** Yıldızlar, ustalık rozetleri ve haftalık dereceler kullanım hakkı açar. Aynı dekorun her yeni kopyası ücretsizdir. Bu kural haftalık ödüller için de geçerlidir.
 
-## 0.9.0 · Oyuncu rehberi
+## 0.9.1 · Oyuncu rehberi
 
 Ana menüden **Benim Dünyam → Keşfet** yolunu izleyerek hemen adaları gezebilirsin. Kendi adanı düzenlemek ve yayımlamak için Bahar’ın ilk 10 bölümünü bitir. Önceki kayıtlar sayılır. Yıldız veya rozet alt sınırı yoktur.
 
@@ -34,6 +34,10 @@ Büyüme kademelerini **tüm açık dünyaların toplam yıldızı** belirler. B
 | Toplam yıldız | 0 | 100 | 300 | 750 | 1.500 | 3.000 | 7.500 | 15.000 | 30.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Alan | 1× | 1,5× | 2× | 3× | 4× | 6× | 9× | 12× | 16× |
+
+### 3B ve hafif görünüm
+
+Tarayıcı WebGL 2 sunuyorsa adaları 3B olarak görürsün. Destek yoksa veya çizim bağlantısı kesilirse oyun aynı modellerden hazırlanmış 2B görünüme geçer. İki görünüm de aynı ada kaydını kullanır. Dokuz adayı büyütebilir, dekorları taşıyabilir, dünyayı çevirebilir, ziyaret edebilir ve fotoğraf çekebilirsin. Hafif görünümde nesneler önceden çizilmiş yönlerden gösterilir. Hareketli ayrıntılar, gölgeler ve su efektleri daha sadedir.
 
 ### Mevcut 32 dekor
 
@@ -303,7 +307,7 @@ Editör ilk açıldığında mevcut geçerli yıldızlar ve rozetler yeniden de�
 
 Yerel kayıt çevrimdışı çalışır. Gelecekte kapak görseli dünya düzeninden ayrı saklanabilir. Bir dekoru taşırken her karede yazmak yerine işlem kesinleşince kayıt alınır. Yetersiz alan veya kayıt hatası açıkça bildirilir. Yeni veri doğrulanmadan önceki sağlam kayıt kaldırılmaz. Tarayıcı verilerinin silinmesi ve cihaz değişimi için gelecekte isteğe bağlı yedekleme değerlendirilebilir.
 
-### 0.9.0 mobil çizim sınırları
+### 0.9.1 mobil çizim sınırları
 
 - Three.js editörü ana menüden ayrı yüklenir ve WebGL 2 gerektirir. Normal yüzey yaklaşık 1,5 milyon piksel ve 2× piksel oranıyla sınırlanır. Görünen dekor sayısı 110’u aşınca veya genel görünümde dörtten fazla yan ada varsa sınır yaklaşık 990.000 piksel ve 1,65× olur.
 - Tek ada seçildiğinde diğer adaların dekorları çizilmez. 90 ve 240 görünür dekor aşıldığında uygun modellerin ayrıntısı iki kademede azaltılır. Aynı geometrinin en az üç sabit kopyası birlikte çizilebilir. Yerleşim ve seçim bilgileri ayrı kalır.
