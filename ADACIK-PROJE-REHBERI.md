@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.4.0 · 20 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Kaynak arşivi](ADACIK-v0.4.0.zip)
+**0.5.0 · 20 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Kaynak arşivi](ADACIK-v0.5.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Giriş, sunucu, reklam veya analitik gerekmez. İlerleme aynı tarayıcı ve cihazda saklanır.
 
@@ -21,6 +21,14 @@ Ana ekranda mavi gökyüzü, iki yapraklı koyu yeşil başlık, tek bir havada 
 - Son oynanan yarım bölüm, hamle ve kullanılan ipuçları yerel depolamaya yazılır. Geri al geçmişi yalnızca açık oturum boyunca saklanır.
 
 ## 3. Neler değişti?
+
+### 0.5.0 · Bahar uyanıyor
+
+- [x] İlk Köprü ve Yeşil Vadi için iki sarı çayır dokusu ve yeni yapraklanan bir ağacın 12 açıdan görüntüsü hazırlandı. Başlangıçta taş yollar, işaretler ve köprüler açıkça görünür. Diğer temalar kendi görünümlerini korur.
+- [x] Son tahta yerine oturunca 2,6 saniyelik canlanma başlar. Bağlantı sırasına göre çimler yeşerir, ağaçların yaprakları gürleşir ve yol kenarında çiçekler açar. Gökyüzü aydınlanır, kamera hafifçe uzaklaşır. İki kuş ağaçlardan havalanır.
+- [x] Tavşan son kurulan köprüden dört sıçrayışla geçer ve karşı tarafta kalır. Üst üste hızlı dokunulduğunda kapanış köprüsü dönen adaları bekler. Birden fazla köprü aynı anda kurulursa son döndürülen adaya bağlı olanlardan biri seçilir.
+- [x] Bahar'da sonuç çubuğu o turdaki yıldız ve hamle sayısını gösterir. Tekrar oyna, sonraki bölüm ve bölüm listesi kontrolleri görünür. Kayıtta önceki en iyi sonuçlar korunur.
+- [x] Çiçekler tek bir küçük çizim yüzeyini paylaşır. Adaların iki görünümü geçiş sırasında kısa süre saklanır. Geçiş bitince eski yüzeyler serbest bırakılır, kare çizimi durur. Hareket azaltıldığında tamamlanmış sahne doğrudan gösterilir.
 
 ### 0.4.0 · Taş, ahşap ve su sesleri, hafif titreşim
 
@@ -75,7 +83,9 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/bridge.js | Tahtalar, köprü uçları, su kanalı ve ışık |
 | src/layout.js | Görünüm ölçüleri, bağlantı yönleri ve piksel bütçesi |
 | src/scene.js | Görsel yükleme, dönüş, çizim önbelleği ve yaşam döngüsü |
-| src/celebrate.js | Bitiş hareketleri |
+| src/spring.js, src/blossom.js ve src/spring-animals.js | Bahar geçişi, çiçekler, kuş ve tavşan hareketleri |
+| public/meadow0.webp, public/meadow5.webp ve public/crownbud.webp | Bahar başlangıcındaki çayırlar ve ağaç açıları |
+| src/celebrate.js | Diğer dört temanın bitiş hareketleri |
 | src/style.css | Mobil düzen, yatay ekran ve güvenli ekran kenarları |
 | art/ | Blender model üreticileri, görsel paketleme ve çizim denemeleri |
 | public/ | WebP katmanlar, Nunito ve OFL lisansı, PWA manifesti ve simgeleri |
@@ -85,17 +95,21 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 ## 5. Kontrol sonuçları
 
-- [x] 32 otomatik test geçti. Önceki 22 test 10 bölümün çözülebilirliğini, ipuçlarını, döndürmeyi, bağlantı uçlarını, 6 farklı alan ölçüsündeki dokunma hedeflerini ve piksel sınırını kapsar. 10 yeni test ham ses düzeylerini, kalas zamanlamalarını ve benzetilmiş ses, saat ve titreşim arabirimleriyle hızlı dokunuşları, iptalleri, ayrı ayarları ve azaltılmış hareketi kapsar.
+- [x] 37 otomatik test geçti. Beş Bahar testi tema ayrımını, köprü zamanlamasını, hızlı hamleleri, yeşilliğin yayılışını ve farklı ekranlarda yerleşimi doğruladı. 22 test 10 bölümün çözülebilirliğini, ipuçlarını, döndürmeyi, bağlantı uçlarını, 6 farklı alan ölçüsündeki dokunma hedeflerini ve piksel sınırını kapsar. 10 test ham ses düzeylerini, kalas zamanlamalarını ve benzetilmiş ses, saat ve titreşim arabirimleriyle hızlı dokunuşları, iptalleri, ayrı ayarları ve azaltılmış hareketi kapsar.
+- [x] Her Bahar bölümünde bir yatay ve bir dikey bitiş olmak üzere 314 kare ölçüldü. Animasyon ortasında yeniden boyutlandırma, hareket azaltma, tekrar başlama ve geçici çizim alanlarının temizliği kontrol edildi. 780 × 956 pikselde iki yerel CPU ölçümünde İlk Köprü medyanı 7,66–7,68 ms, Yeşil Vadi medyanı 6,03–6,58 ms oldu. Bazı karelerde 16,7 ms aşıldı ve en uzun ölçüm 217,56 ms oldu. Fiziksel cihazda ölçüm bekliyor.
+- [x] 0.5.0 üretim dosyaları toplam 824.784 bayt. Önceki sürüme göre artış 61.257 bayt. Üç ek WebP dosyasının toplam boyutu 50.312 bayt. Bunlar çevrimdışı önbelleğe dahildir ve oyun sırasında yalnız Bahar için açılır.
 - [x] Ses paketi 46.964 bayt. Sıkıştırılmış dosya tekrar çözüldüğünde dönüş ve dört köprü sesinin kaynaklarla korelasyonu 0,994 üzerinde çıktı. Önbellek denemesinde çevrimdışı MP3 içeriği üretim dosyasıyla bire bir eşleşti. 0.4.0 üretim dosyaları toplam 763.527 bayt, önceki sürümden yaklaşık 51 KiB fazla.
 - [x] 0.3.0 için `45ff4f2` dağıtımında önceki iki bölümün yıldızları korundu. Canlı tarayıcıda seri dokunuşlar, geri alma, iki bağlantı ve ilk bölümün 4 hamlede 3 yıldızla tamamlanması denendi.
 - [x] 10 bölümün her birinde başlangıç, hamle öncesi, dönüş, iniş, köprü kurulumu, kutlama ve tamamlanma olmak üzere 70 çizim doğrulandı.
-- [x] Hareket açık ve azaltılmış ayarlarda hızlı dokunuş, geri alma, görünürlük, boyut değişimi, bitiş ve kaynak temizliği 1.480 karelik benzetimde sınandı. 80 karşılaştırmada durağan görüntülerin ortalama kanal farkı sıfırdı.
+- [x] Hareket açık ve azaltılmış ayarlarda hızlı dokunuş, geri alma, görünürlük, boyut değişimi, bitiş ve kaynak temizliği 1.541 karelik benzetimde sınandı. 80 karşılaştırmada durağan görüntülerin ortalama kanal farkı sıfırdı.
 - [x] Node.js CPU denemesinde 780 × 1140 piksel çizim alanı kullanıldı. 1, 6 ve 10. bölümlerde tek ada dönüşü başına farklı kareler ölçüldü. Her bölümde 145 örneğin son çalıştırmadaki medyanları sırasıyla 7,66 ms, 6,34 ms ve 4,85 ms, yüzde 95 değerleri 13,08 ms, 12,21 ms ve 7,21 ms oldu. Bazı karelerde daha uzun gecikmeler görüldü. Bunlar yerel işlemci ölçümleridir. Fiziksel telefonlarda FPS ve dokunma gecikmesi ayrıca ölçülmelidir.
 - [x] 0.2.0 için 464540d dağıtımını GitHub Pages üzerinde denedik. İkinci bölüm önceki sürümdeki tek hamlelik kayıttan açıldı ve 8 hamlede tamamlandı. İlk bölüm 4 hamlede bitti. İki bölüm de üçer yıldız verdi. Yeniden başlama, ipucu ve geri alma kontrol edildi. Sonraki görsel düzeltmede bitki gölgelerini adanın yüzeyiyle sınırladık ve başlık harflerini biraz açtık.
 - [x] Üretim derlemesi ve çevrimdışı kurulum simülasyonu geçti. Önceki Adacık önbelleği temizlenirken aynı alan adındaki diğer uygulamaların kayıtlarının korunduğu kontrol edildi.
 - [x] 0.3.0 üretim dosyaları toplamı 711.513 bayt. 0.2.0 dağıtımı 591.549 bayttı. Ek açılar ve 3B gövdeyle yaklaşık 117 KiB artış oldu. Bu hesap ZIP, proje belgeleri ve geçmiş sürümden kalmış kullanılmayan dosyaları dışarıda bırakır. İlk açılışta ağdan aktarılan sıkıştırılmış veri miktarı farklı olabilir.
 
 ## 6. Sıradaki işler
+
+Öncelikle Bahar geçişini telefonda iki yönde kontrol et. İlk Köprü'de sol üst adaya üç kez, ardından sağ alt adaya bir kez dokununca tavşan dikey köprüyü kullanır. Yeniden oyna ile sağ alttan başla, sonra sol üst adayı üç kez döndür. Bu kez tavşan yatay köprüyü kullanmalı. Yeşil Vadi'de başka bir köprü en son kurulduğunda da aynı davranışı ve ekran yönü değişimini doğrula.
 
 1. iPhone Safari ve Android Chrome üzerinde hoparlör, kulaklık, sessiz mod ve arka plandan dönüşü dene. Titreşimi açık ve kapalı test et. İlk bölümde sol üst adaya üç defa dokun, köprü kurulduktan sonra geri al. Android'de son tahtanın titreşimini, iPhone'da dokunma anını kontrol et. Ana ekrana ekleme, uçak modunda ikinci açılış ve dikey/yatay geçişleri de dene.
 2. Orta ve düşük donanımda özellikle 10. bölümde hızlı arka arkaya hamlelerde kare süresi, giriş gecikmesi, bellek ve pil tüketimini ölç. Fiziksel cihaz ölçümü henüz yapılmadı.
@@ -134,6 +148,7 @@ blender -b -t 3 --factory-startup -P art/bridges.py -- hero x y
 npm run bake --prefix art
 node art/check.cjs
 node art/exercise.cjs
+node art/spring-check.cjs
 node art/bench.cjs
 npm run build
 ```

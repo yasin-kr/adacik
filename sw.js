@@ -1,5 +1,5 @@
-const CACHE = 'adacik-5689ebb1842860da';
-const FILES = ["./Nunito-OFL.txt","./Nunito.woff","./adacik-foley-01.mp3","./app-EJVBKUYW.js","./app-KXAXZEA5.css","./bridge-x.webp","./bridge-y.webp","./chunk-BE47BTAD.js","./chunk-J225AXD2.js","./clouds.webp","./crown0.webp","./crown1.webp","./crown2.webp","./crown3.webp","./crown4.webp","./hero.webp","./icon-192.png","./icon-512.png","./icon.png","./index.html","./manifest.webmanifest","./preview0.webp","./preview1.webp","./preview2.webp","./preview3.webp","./preview4.webp","./turf0.webp","./turf1.webp","./turf2.webp","./turf3.webp","./turf4.webp","./turf5.webp"];
+const CACHE = 'adacik-2e9ffcb0180ea399';
+const FILES = ["./Nunito-OFL.txt","./Nunito.woff","./adacik-foley-01.mp3","./app-BNPH53TS.css","./app-HC2YTCVU.js","./bridge-x.webp","./bridge-y.webp","./chunk-FBNT5R5H.js","./chunk-TIRODMD7.js","./clouds.webp","./crown0.webp","./crown1.webp","./crown2.webp","./crown3.webp","./crown4.webp","./crownbud.webp","./hero.webp","./icon-192.png","./icon-512.png","./icon.png","./index.html","./manifest.webmanifest","./meadow0.webp","./meadow5.webp","./preview0.webp","./preview1.webp","./preview2.webp","./preview3.webp","./preview4.webp","./turf0.webp","./turf1.webp","./turf2.webp","./turf3.webp","./turf4.webp","./turf5.webp"];
 const SCOPE = self.registration.scope;
 const SHELL = new URL('./index.html', SCOPE).href;
 const ASSETS = new Set(FILES.map(path => new URL(path, SCOPE).href));
