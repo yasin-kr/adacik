@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.6.0 · 20 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Kaynak arşivi](ADACIK-v0.6.0.zip)
+**0.7.0 · 20 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Kaynak arşivi](ADACIK-v0.7.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Giriş, sunucu, reklam veya analitik gerekmez. İlerleme aynı tarayıcı ve cihazda saklanır.
 
@@ -13,22 +13,26 @@ Ana ekranda mavi gökyüzü, iki yapraklı koyu yeşil başlık, tek bir havada 
 
 Her dokunuş adanın tamamını saat yönünde 90° döndürür. Karşılıklı uçlar arasında köprü veya su kanalı kurulur. Bütün uçları kapatıp adaların hepsini tek bir ağda birleştir. Süre sınırı yok. Sonuç ekranı adaların üzerini örtmez.
 
-**Bölümler** ekranı önce on dünyayı gösterir. Kilitli kartlarda kalan yıldız sayısı, açık kartlarda tamamlanan bölüm ve o dünyada toplanan yıldızlar görünür. Dünya kartına dokununca devam düğmesi, bölge seçimi ve bir seferde 20 bölüm açılır. Bölge adına dokunarak 100'er bölümlük on bölge arasında geçiş yapılabilir. Oklar ile beş sayfadan sonraki veya önceki bölgeye de geçilir. Her dünya kendi içinde sıralı açılır.
+**Bölümler** başlığının altında yalnızca bir yıldız simgesi ve kazanılan yıldız sayısı görünür. Açık kartlarda o dünyanın tamamlanan bölüm ve yıldız sayısı, kilitli kartlarda önceki dünyadaki ilerleme görünür.
 
-| Dünya | Gerekli toplam yıldız | 1.000 yıldız | 2.000 yıldız | 2.500 yıldız | 3.000 yıldız |
-| --- | ---: | --- | --- | --- | --- |
-| Bahar | Açık | Papatya Patikası | Kır Tavşanı | Yel Değirmeni | Bahar Mührü |
-| Sonbahar | 500 | Kehribar Yapraklar | Kızıl Tilki | Orman Kulübesi | Sonbahar Mührü |
-| Kış | 1.000 | Kırağı Çiçekleri | Yavru Penguen | Buz Evi | Kış Mührü |
-| Sakura | 1.500 | Kiraz Çiçekleri | Benekli Kedi | Sakura Kapısı | Sakura Mührü |
-| Çöl | 2.000 | Vaha Zambakları | Çöl Tilkisi | Göçebe Çadırı | Çöl Mührü |
-| Tropikal | 2.500 | Mercan Çiçekleri | Ada Kaplumbağası | Hasır Kulübe | Tropik Mühür |
-| Büyülü Orman | 3.000 | Işıklı Mantarlar | Minik Kurbağa | Mantar Ev | Büyülü Orman Mührü |
-| Volkan | 3.500 | Kor Kristalleri | Ateş Ejderi | Lav Ocağı | Volkan Mührü |
-| Ay Işığı | 4.000 | Ay Kristalleri | Gece Baykuşu | Yıldız Dürbünü | Ay Işığı Mührü |
-| Gökyüzü Krallığı | 4.500 | Altın Yıldızlar | Ak Güvercin | Bulut Sarayı | Gökyüzü Mührü |
+| Dünya | Açılması için gereken |
+| --- | --- |
+| Bahar | Başlangıçtan itibaren açık |
+| Sonbahar | Bahar'da 500 yıldız |
+| Kış | Sonbahar'da 500 yıldız |
+| Sakura | Kış'ta 500 yıldız |
+| Çöl | Sakura'da 500 yıldız |
+| Tropikal | Çöl'de 500 yıldız |
+| Büyülü Orman | Tropikal'de 500 yıldız |
+| Volkan | Büyülü Orman'da 500 yıldız |
+| Ay Işığı | Volkan'da 500 yıldız |
+| Gökyüzü Krallığı | Ay Işığı'nda 500 yıldız |
 
-Kilidi açmak yıldız harcatmaz. Örneğin farklı dünyalarda 620 ve 380 yıldız toplamak Kış dünyasını açar. Her dünya en fazla 3.000, bütün oyun 30.000 yıldız verir. Dünya kartındaki görünüm, hayvan, yapı ve mühür o dünyanın kendi yıldızlarına göre sırayla eklenir. Aynı anda yeni dünya, ödül ve bölge kazanılırsa sonuçta hepsi duyurulur.
+Yıldızlar harcanmaz. Eşikleri sırayla geçmek gerekir. Bahar'da 1.200 ve Sonbahar'da 499 yıldız kazanıldığında toplam 1.699'dur. Kış kartı 499 / 500 gösterir ve Sonbahar'daki bir ek yıldızla açılır. Her dünya en fazla 3.000, bütün oyun 30.000 yıldız verir.
+
+**Bölge seçimi** yatay kaydırılan on görselli karttan oluşur. İlk kart 1–100, son kart 901–1.000 aralığıdır. Sisli bir kartın üzerine dokunulduğunda hangi bölümün tamamlanması gerektiği görünür. Seçili kartın altında beş sayfa bulunur. Ekranda her seferinde 20 bulmaca yer alır. Örneğin 347. bölümdeki oyuncu Çiçekli Tepeler'in üçüncü sayfasına döner. Oklar yalnızca açılmış bölgeler arasında geçiş yapar.
+
+Her dünyada 100, 200, …, 900. bölümlerin ilk tamamlanışında son köprü ve canlanma animasyonundan sonra kamera uzaklaşır. Bulutların içinden sıradaki adanın görseli ve adı çıkar. Dokunarak, Geç ile veya Escape tuşuyla atlanabilen geçiş yaklaşık üç saniye sürer. Azaltılmış harekette kısa ve sabit bir görünüm kullanılır. Geçiş bittiğinde sıradaki bölüm başlar. Aynı anda yeni dünya da açılmışsa oyuncu sonuç ekranında dünyayı ya da sıradaki bölümü seçer. 1.000. bölüm dünya finalidir.
 
 ### Yıldız hesabı
 
@@ -57,9 +61,20 @@ Kilidi açmak yıldız harcatmaz. Örneğin farklı dünyalarda 620 ve 380 yıld
 
 Aynı tarayıcıda her hamle, geri alma ve ipucu kullanımında son durum kaydedilir. Her bölümün yarım denemesi ayrı tutulur. Adaların yönleri, sayaç, ipuçları, geri alma hakları, son üç konum ve yıldız payı geri yüklenir. Ana ekran en son oynanan dünyaya döner. Tamamlanmış bölümden sonra açık sıradaki bölüm, bitmiş dünyadan sonra sıradaki açık ve eksik dünya seçilir. Her dünya kendi devam noktasını da korur.
 
-Kayıt anahtarı adacik-save-v2. Sonuçlar dünya başına ayrı bir kayıt, denemeler bölüm başına ayrı bir kayıt kullanır. 0.5.0 ve öncesinin on bölümü temalarıyla eşleştirilir. Oynanmış veya yarım bırakılmış bir dünyaya erişim, toplam yıldız yeni eşiğin altında olsa bile korunur. Eski anahtar silinmez. Cihaz depolaması kullanılamıyorsa oyuncuya bildirilir ve o oturum boyunca bellekte kalınır. Tarayıcı verilerinin silinmesi veya cihaz değişimi yerel kaydı taşımaz.
+Kayıt anahtarı `adacik-save-v3`. Sonuçlar dünya başına, denemeler bölüm başına saklanır. İlk açılışta v2 veya v1 kayıtları sırayla kontrol edilir. Bahar ile geçerli biçimde açılmış dünyaların puanları ve yarım oyunları aktarılır. Erken açılmış bir dünyanın puanı, rozeti ve yarım oyunu etkin kayda girmez. Bu dünya daha sonra açıldığında ilk bölümden başlar. Eski anahtarlar cihazda yedek olarak kalır. Aktarım kesilirse sonraki açılışta yeniden denenir.
+
+Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca bellekte çalışır. Tarayıcı verilerini silmek yerel kayıtları kaldırır. Cihazlar arasında eşitleme henüz yoktur.
 
 ## 3. Neler değişti?
+
+### 0.7.0 · Bölge keşfi ve dünya kilitleri
+
+- [x] Ana ekrana her zaman görünen **Benim Dünyam** düğmesi eklendi. Dokununca **Benim Dünyam yakında!** mesajı çıkar.
+- [x] Genel sayaç sadeleşti. Her dünya kendisinden sonrakini 500 yerel yıldızla açar.
+- [x] 10 dünya ve 100 bölge için ayrı ada çizimleri eklendi. Bölge menüsünün yerini yatay kartlar aldı.
+- [x] Dünya ödülleri paneli, rozet sayacı ve sürekli ustalık açıklaması kaldırıldı. Bölüm rozetleri ve kazanılmış sonuçlar korunuyor.
+- [x] İlk keşiflere bulutlu geçiş, sonraki bölüme otomatik devam ve atlama seçeneği eklendi.
+- [x] Dekorların çoğaltılması, kazanımlar, kişiselleştirme, paylaşım ve örnek galeri [benim_dunyam.md](benim_dunyam.md) içinde belgelendi.
 
 ### 0.6.0 · 10 dünya, 100 bölge ve 10.000 bulmaca
 
@@ -122,7 +137,10 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/catalog.js, public/puzzles-v1.bin, scripts/generate-worlds.mjs | Doğrulanan katalog, çözüm ve üretim |
 | src/progress.js, src/play.js | Puanlama, kalıcı kayıt ve geçiş |
 | src/worlds.jsx, src/worlds.css, src/controls.jsx | Dünyalar, bölgeler ve hamle göstergesi |
-| src/region-art.js, src/regions.js, src/rewards.js | Bölge adları, küçük çizimler ve ödüller |
+| src/region-art.js, src/regions.js | Bölge adları ve oyun içi küçük çizimler |
+| src/region-scene.jsx, public/regions-*.webp, public/worlds-07.webp | 10 dünya ve 100 bölge için WebP görselleri |
+| src/discovery.jsx, src/discovery.css | İlk bölge geçişi ve erişilebilir atlama |
+| benim_dunyam.md | Gelecek kişisel ada editörünün kapsamı, ödül tabloları ve kontrol listeleri |
 | art/new-biomes.cjs, art/new-biomes.py | Yeni temaların model ve görüntü üreticileri |
 | src/main.jsx | React ekranları, dokunma alanları, ses, kayıt ve geçişler |
 | src/feedback.js ve src/sounds.js | Ses motoru, hareket eşleştirmesi, titreşim ve efekt aralıkları |
@@ -146,6 +164,13 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | docs/ | Bu arşivdeki dağıtıma hazır derleme |
 
 ## 5. Kontrol sonuçları
+
+### 0.7.0
+
+- [x] 72 otomatik test geçti. 10.000 bölümün oynanışı, 30.000 yıldız, 1.000 rozet ve tüm geçiş eşikleri doğrulandı.
+- [x] İki Bahar ve iki Sonbahar bölümü oynanmış örnekte, toplam 11 yıldızdan yalnızca geçerli 6 Bahar yıldızı kaldı. Sonbahar kilidi 500 Bahar yıldızında açılınca önceki erken kayıt geri gelmedi.
+- [x] Yerel mobil ekran denemelerinde 320 × 568 ile 430 × 932 arasındaki dikey ekranlar ve yatay görünüm kontrol edildi. Geçiş, tekrar, atlama, aynı anda iki kilidin açılması ve 347. bölüme dönüş denendi. Fiziksel cihaz ölçümü bekliyor.
+- [x] Üretim dosyaları 2.271.197 bayt. 52 dosyanın çevrimdışı kurulumu ve önbellek geçişi test edildi. Her dünya için 10 kare tek WebP dosyasında. Çevrimdışı kurulumda hepsi saklanır, bölüm ekranında seçilen dünyanın görseli kullanılır.
 
 ### 0.6.0
 
@@ -173,14 +198,17 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 ### Benim Dünyam · Gelecek sürüm
 
-- [ ] Oyuncunun tamamladığı bölümlerle büyüyen kişisel takımadayı kur. Bahar'da çiçekler ve tavşanlar, Sonbahar'da turuncu ağaçlar, Kış'ta karlı dağlar yer alsın.
-- [ ] Adaları köprülerle birleştir. Parmakla döndürme ve iki parmakla yakınlaştırmayı destekle. Dünya ödüllerinden açılan görünümler, hayvanlar ve 2.500 yıldızlık yapılar burada kullanılabilsin.
-- [ ] Her bölüm için ayrı bir ağır sahne çizmeden, yakınlığa göre ayrıntı ve yalnız görünür adaların çizimini uygula.
+[benim_dunyam.md](benim_dunyam.md) kişisel takımada için ana tasarım belgesidir. Puanlar ve rozetler bugünden saklanır. Yerleştirme, paylaşım ve galeri bu sürümün dışında.
+
+- [ ] Başlangıç, gelişmiş ada ve gece fotoğrafı taslaklarını karşılaştır.
+- [ ] İlk 10 bölümden sonra düzenleyiciyi aç. Temayı değiştirme, adlandırma, döndürme, büyütme, köprüler ve kayıt işlemlerini tamamla.
+- [ ] Önceki yıldız ve rozetleri değerlendir. Bir kez kazanılan dekoru ücretsiz çoğalt. Bahar'da 600 yıldız kazanan oyuncu birden fazla kır evi kurabilsin.
+- [ ] Yaşayan dekorlar, gece gündüz döngüsü, fotoğraf modu ve isteğe bağlı paylaşımı ekle. Örnek adalarla topluluk paylaşımlarını ayırt et.
 
 ### Kayıt ve cihaz denemeleri
 
 - [ ] İsteğe bağlı cihazlar arası bulut kaydını değerlendir. Çevrimdışı kayıt ve en iyi yıldızı koruma kuralını sürdür.
-- [ ] Ödüllü reklam veya ipucu satın almayı ileride ayrı değerlendir. 0.6.0'da ödeme, reklam ve takip yoktur.
+- [ ] Ödüllü reklam veya ipucu satın almayı ileride ayrı değerlendir. 0.7.0'da ödeme, reklam ve takip yoktur.
 
 Öncelikle Bahar geçişini telefonda iki yönde kontrol et. İlk Köprü'de sol üst adaya üç kez, ardından sağ alt adaya bir kez dokununca tavşan dikey köprüyü kullanır. Yeniden oyna ile sağ alttan başla, sonra sol üst adayı üç kez döndür. Bu kez tavşan yatay köprüyü kullanmalı. Yeşil Vadi'de başka bir köprü en son kurulduğunda da aynı davranışı ve ekran yönü değişimini doğrula.
 
@@ -203,7 +231,7 @@ node scripts/check-offline.mjs
 npm run preview
 ```
 
-`npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve güncel kaynak arşivini aynı sürümle güncelle. Eski dosyaları silmeden önce açık sekmeleri ve önceki sürüme dönüş ihtiyacını dikkate al.
+`npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi, benim_dunyam.md ve güncel kaynak arşivini aynı sürümle güncelle. Eski dosyaları silmeden önce açık sekmeleri ve önceki sürüme dönüş ihtiyacını dikkate al.
 
 ### Sesleri isteğe bağlı yeniden üretme
 
