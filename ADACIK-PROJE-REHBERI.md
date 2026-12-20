@@ -45,17 +45,19 @@ Geliştirme altyapısı: React + Three.js + esbuild; Vite yerine esbuild kullan�
 - [x] Bölüm değişiminde geometri, materyal, gözlemci ve WebGL kaynak temizliği
 - [x] Production build ve 11 otomatik birim testi
 - [x] GitHub hesabında yasin-kr/adacik reposu oluşturuldu
-- [ ] Reponun public yapılması, kod commit/push ve Pages etkinleştirmesi (GitHub ek güvenlik doğrulaması nedeniyle tamamlanamadı)
+- [x] Repo public yapıldı; 14 yayın ve kaynak arşivi dosyası main dalına commit edildi (99ed34d).
+- [x] GitHub Pages main / (root) üzerinden yayımlandı: https://yasin-kr.github.io/adacik/
+- [x] Canlı tarayıcıda Bölüm 01, 4 hamlede 2/2 bağlantıyla tamamlandı; 3 yıldız ve sonraki bölüm ekranı doğrulandı.
 
 ## 5. Test ve performans
 Otomatik testler: 11/11 geçti. 10 bölümün başlangıcının çözülmemiş olduğu, hedef yönelimin tamamıyla bağlı olduğu, ipuçlarının sonlu sayıda doğru döndürmeyle çözüme götürdüğü doğrulandı. Üretim build başarılı. Yayın paketindeki JavaScript, CSS ve PWA önbellek kaynakları mevcut.
 
-**Sınır:** Bu sürüm için gerçek iPhone / Android cihaz FPS, bellek, batarya, dokunma gecikmesi veya Safari WebGL testi yapılmadı. Yerel Chromium çalıştırılamadı; gerçek görsel tarayıcı testi de sonuçlanmadı. Performans sorunsuzluğu garanti edilmez. Oyun motoru ve mobil paket hazır; yayımdan önce cihaz testleri öncelikli.
+**Sınır:** Bu sürüm için gerçek iPhone / Android cihaz FPS, bellek, batarya, dokunma gecikmesi veya Safari WebGL testi yapılmadı. Yerel Chromium çalıştırılamadı; 20 Aralık 2026 canlı bulut tarayıcı testinde 2D WebGL yedeği çalıştı. Gerçek 3D görsel ve fiziksel telefon testi hâlâ bekliyor. Performans sorunsuzluğu garanti edilmez. Oyun motoru yayında; fiziksel cihaz kabul testleri öncelikli.
 
 ## 6. Sıradaki işler (öncelik sıralı)
 ### P0 — Yayın ve temel kabul
-1. Yeni repo için GitHub güvenlik doğrulamasını tamamla; görünürlüğü public olarak değiştir.
-2. Kaynak dosyaları ve docs klasörünü main'e commit et. Repo Settings → Pages → main /docs.
+1. [Tamamlandı] GitHub doğrulaması, public görünürlük ve Pages dağıtımı.
+2. [Tamamlandı] Statik paket kökte; tam kaynak ağacı ADACIK-v0.1.0.zip arşivinde.
 3. Gerçek iPhone Safari ve Android Chrome'da aç; ana ekrana ekle; offline test et.
 4. 10 bölümün her birini gerçek dokunma etkileşimiyle çöz; kilit, kayıt, ipucu, geri al, ses ve koleksiyonu kontrol et.
 5. Düşük/orta cihazlarda 30/60 FPS ölçümü, bellek ve pil ölçümü; gerekirse kalite seçeneği.
@@ -82,7 +84,7 @@ git add .
 git commit -m "Build Adacik mobile puzzle v0.1.0"
 git push origin main
 ```
-GitHub'da Pages kaynağı main /docs. Bağlantı Pages yayımlama işlemi başarıyla sonuçlanınca doğrulanmalıdır.
+İlk yayın main / (root) üzerinden etkinleştirildi. Kökteki mevcut paket için dist/assets/ dosyaları köke düzleştirilip HTML ve service worker yolları buna göre güncellendi. Yukarıdaki docs yöntemine geçilecekse Pages kaynağı da /docs olarak değiştirilmelidir. Canlı adres: https://yasin-kr.github.io/adacik/ .
 
 ## 8. Ürün kararları
 Giriş zorunlu değil; reklam yok; oyuncunun yeniden oynamasını merak ve koleksiyon motive ediyor. Hareketli sahnelerde sürekli fizik simülasyonu yok: kısa, düşük maliyetli sanatsal animasyonlar kullanılıyor. Bu yaklaşım mobil performansı korurken sahnelerin estetiğini destekler.
