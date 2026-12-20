@@ -1,9 +1,9 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.7.0 · 20 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Kaynak arşivi](ADACIK-v0.7.0.zip)
+**0.9.0 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.9.0 kaynak arşivi](ADACIK-v0.9.0.zip)
 
-Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Giriş, sunucu, reklam veya analitik gerekmez. İlerleme aynı tarayıcı ve cihazda saklanır.
+Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
 
 ## 1. Görsel yön
 
@@ -66,6 +66,30 @@ Kayıt anahtarı `adacik-save-v3`. Sonuçlar dünya başına, denemeler bölüm 
 Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca bellekte çalışır. Tarayıcı verilerini silmek yerel kayıtları kaldırır. Cihazlar arasında eşitleme henüz yoktur.
 
 ## 3. Neler değişti?
+
+### 0.9.0 · Dokuz adalı dünya ve haftalık oylama
+
+- Ana ada ile sekiz yan adanın her birine odaklanabilir, temalarını ve yüzeylerini ayrı ayrı değiştirebilirsin. Köprüler araziye uyar. Önceki iki yan adadaki dekorların yerel konumları korunur. Kayıt anahtarı `adacik-island-v1`, yeni veri sürümü 2.
+- İlk 10 Bahar bölümünün tamamlanması düzenlemeyi, Bahar’da 1.000 yıldız yan adaları açar. Toplam yıldızlar dokuz alan kademesi sağlar. Büyütme ücretsizdir. [Alan ve ödül tabloları](benim_dunyam.md) her eşiği açıklar.
+- 32 dekor, 10 tema, günün beş ışık seçeneği ve üç PNG oranı bulunur. [Deneme bağlantısı](https://yasin-kr.github.io/adacik/?deneme=1) tüm hakların açık olduğu Bulutköy’ü ayrı kayıtla açar. Deneme dünyası yayımlanamaz.
+- Adaları Keşfet, düzenleme açılmadan da kullanılabilir. Popüler, Yeni ve Favorilerim sekmelerine, üç boyutlu ada ziyaretlerine ve Şöhretler Salonu’na buradan ulaşılır. Oyuncu kendi adasını isteğe bağlı yayımlar. Yedi etiketli örnek ada çevrimdışı da gezilebilir.
+- Haftalık beğeniler pazartesi 00.00’da Türkiye saatine göre yenilenir. Önceki haftanın ilk üç oyuncusunun o haftaki düzeni saklanır. Sırasıyla Altın ağaç, Gümüş şelale ve Bronz aslan dekorları açılır. Ekip örnekleri derece alamaz.
+
+### Keşfet hizmeti ve veriler
+
+Tarayıcı her oyuncu için yerelde rastgele bir anahtar üretir. Hizmet bu anahtarın SHA-256 özetini kullanır. Bir tarayıcı kimliğinin bir etkin yayını olabilir. Düzenleme veya fotoğraf çekimi yayını değiştirmez. Kullanıcı yeniden yayımladığında güncel ada adı, temalar, saat seçimi, arazi ölçüleri ve dekor yerleşimi görünür. Sunucu kamera konumunu, fotoğrafı veya bulmaca kaydını yayında saklamaz. Yerel anahtar silinirse eski yayını yönetmek için hesap kurtarma yoktur.
+
+- `GET /api/gallery` hizmet adını, ISO yılını ve haftayı döndürür. `POST` işlemleri `list`, `publish`, `vote` ve `remove`. Adı en çok 22 karakter olan, 1–512 geçerli dekorlu dünyalar yayımlanır. İstek gövdesinin üst sınırı 64.000 bayttır.
+- Sunucu önceki haftanın sonuçlarını yeni haftadaki ilk listeleme veya değişiklik isteğinde kaydeder. Aynı tarayıcı bir adaya haftada bir geçerli oy verebilir, oyunu geri çekebilir. Kendi yayınına oy veremez. Eşitlikte aynı oy sayısına daha erken ulaşan, ardından ada kimliği sıralamasında önce gelen kazanır.
+- Liste en çok 60 popüler ve 30 yeni yayını birleştirir. İlk sorgu, istekte bulunan oyuncunun yayınına öncelik verir. Geçmişte en fazla 156 derece kaydı döner. Yayından kaldırılınca güncel ve arşivdeki düzenler gizlenir, o haftanın oyları kaldırılır. Kazanılmış dereceler ve önceki haftaların oy kayıtları korunur.
+- Kimlik tarayıcıya bağlıdır. Farklı tarayıcılardan oy vermeyi önleyen kişi doğrulaması yoktur. Sunucu yerleşimi doğrular. Bulmaca ilerlemesi, açılmış temalar ve sahip olunan dekor hakları cihazda hesaplanır.
+
+### 0.8.0 · Benim Dünyam önizlemesi
+
+- Ana ekrandan açılan 3B kişisel ada, ilk 10 Bahar bölümünden sonra düzenlenebilir. Puan ve rozet kayıtları yalnızca okunur. Adanın ayrı tarayıcı kaydı var.
+- 17 dekor, iki yan ada, otomatik köprüler, 10 tema, gece ışıkları ve fotoğraf çekimi eklendi. Ayrıntılar ve sonraki işler [benim_dunyam.md](benim_dunyam.md) içinde.
+- `src/personal` altındaki editör WebGL 2 ile çalışır. Oyunun bulmaca ekranı kendi çizim motorunu kullanmaya devam eder. Editör kodu ayrı bir JavaScript dosyasındadır.
+- Bağımsız denemeyi oluşturmak için `npm run demo` çalıştırılır. Örnek adalar ve gerçek kayıtlar birbirine karışmaz. Yerel derleme `dist` klasöründedir. Bu aşamada canlı oyun ve önceki sürümün `docs` kopyası değiştirilmedi.
 
 ### 0.7.0 · Bölge keşfi ve dünya kilitleri
 
@@ -140,7 +164,11 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/region-art.js, src/regions.js | Bölge adları ve oyun içi küçük çizimler |
 | src/region-scene.jsx, public/regions-*.webp, public/worlds-07.webp | 10 dünya ve 100 bölge için WebP görselleri |
 | src/discovery.jsx, src/discovery.css | İlk bölge geçişi ve erişilebilir atlama |
-| benim_dunyam.md | Gelecek kişisel ada editörünün kapsamı, ödül tabloları ve kontrol listeleri |
+| benim_dunyam.md | Kişisel ada kullanımı, güncel ödüller, ilerideki tasarım ve kontrol listeleri |
+| src/personal/Garden.jsx, gestures.js, model.js | Ada editörü, dokunma, erişim, yerleşim ve kayıt dönüşümü |
+| src/personal/scene.js, population.js, land.js, extension.js, landmarks.js | 3B çizim, yoğunluk, zemin, köprüler ve yeni dekorlar |
+| src/personal/Explore.jsx, examples.js, gallery.js, week.js | Galeri, örnek dünyalar, yayın istemcisi ve hafta hesabı |
+| social/worker.js, social/drizzle/0000_gallery.sql | Keşfet istekleri, oylama, arşiv ve D1 veritabanı şeması |
 | art/new-biomes.cjs, art/new-biomes.py | Yeni temaların model ve görüntü üreticileri |
 | src/main.jsx | React ekranları, dokunma alanları, ses, kayıt ve geçişler |
 | src/feedback.js ve src/sounds.js | Ses motoru, hareket eşleştirmesi, titreşim ve efekt aralıkları |
@@ -161,9 +189,25 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | public/ | WebP katmanlar, Nunito ve OFL lisansı, PWA manifesti ve simgeleri |
 | scripts/ | Statik üretim, yerel sunucu, önbellek ve çevrimdışı test |
 | tests/ | Otomatik mantık, hedef alanı ve geometri testleri |
-| docs/ | Bu arşivdeki dağıtıma hazır derleme |
+| dist/ | GitHub Pages için üretilen güncel statik dosyalar |
 
 ## 5. Kontrol sonuçları
+
+### 0.9.0
+
+- [x] Node.js 24 ile `node --test tests/*.test.mjs` çalıştırıldı. 91 test geçti.
+- [x] `tests/archipelago.test.mjs` ile farklı ölçülerde dokuz ada, köprü açıklıkları, bağımsız büyüme, tema ve ödül kilitleri, yoğun dekor yerleşimi ve eski kayıtların aktarımı sınandı.
+- [x] `tests/community.test.mjs` bellek içi SQLite ile yıl geçişi, haftalık oylama, geri çekme, kendi adasına oy verememe, ilk üç, ödüller ve yayından kaldırmayı denetledi.
+- [x] `art/personal-check.cjs` dokunma, çoklu dokunma, üç PNG oranı ve gerçek çevrimdışı yeniden açılışı doğruladı. 320 × 568 ile 1.140 × 828 arasında beş görünüm denendi.
+- [x] `art/archipelago-check.cjs` her adayı tek tek büyüttü. Sekizinci adada tema, dekor ekleme, geri alma ve yeniden yükleme sırasında kişisel adanın kaydı aynı kaldı.
+- [x] `art/social-check.cjs` iki ayrı mobil Chromium profili ve geçici SQLite veritabanıyla yayını, oyları, favoriyi, 3B ziyareti, haftalık değişimi, arşivi, derece ödülünü ve yayından kaldırmayı kontrol etti. Canlı veritabanına deneme oyu gönderilmedi.
+- [ ] Fiziksel iPhone ve Android üzerinde kare süreleri, ısınma ve pil tüketimini ölç. Otomatik mantık testleri bu ölçümleri kapsamaz.
+
+### 0.8.0 · Yerel kontroller
+
+- [x] 81 test geçti. Yeni kontroller ilk on bölümün tamamlanmasını, yıldız ve rozet eşiklerini, geçerli yerleşimi, kopyaların bağımsızlığını, örnek köyü, kayıt hatalarını ve saati kapsıyor.
+- [x] `node scripts/check-offline.mjs` ile önbellek kontrolü geçti. Chromium'da ağ kapatıldıktan sonra sayfa yeniden açıldı ve düzenleyiciye girildi.
+- [x] `art/personal-check.cjs` ile dokunma ve fare, sürüklerken ikinci parmağın eklenmesi, yakınlaştırma, gerçek PNG boyutları ve telefon ile masaüstü için beş ekran ölçüsü kontrol edildi. Çalıştırmak için yerel önizleme sunucusu ve Playwright gerekir. Fiziksel iPhone veya Android hız ölçümü yapılmadı.
 
 ### 0.7.0
 
@@ -196,19 +240,17 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 ## 6. Sıradaki işler
 
-### Benim Dünyam · Gelecek sürüm
+### Benim Dünyam · Sıradaki işler
 
-[benim_dunyam.md](benim_dunyam.md) kişisel takımada için ana tasarım belgesidir. Puanlar ve rozetler bugünden saklanır. Yerleştirme, paylaşım ve galeri bu sürümün dışında.
-
-- [ ] Başlangıç, gelişmiş ada ve gece fotoğrafı taslaklarını karşılaştır.
-- [ ] İlk 10 bölümden sonra düzenleyiciyi aç. Temayı değiştirme, adlandırma, döndürme, büyütme, köprüler ve kayıt işlemlerini tamamla.
-- [ ] Önceki yıldız ve rozetleri değerlendir. Bir kez kazanılan dekoru ücretsiz çoğalt. Bahar'da 600 yıldız kazanan oyuncu birden fazla kır evi kurabilsin.
-- [ ] Yaşayan dekorlar, gece gündüz döngüsü, fotoğraf modu ve isteğe bağlı paylaşımı ekle. Örnek adalarla topluluk paylaşımlarını ayırt et.
+- [ ] Fiziksel iPhone Safari ve Android Chrome'da kalabalık ada, 360° kamera, hızla art arda dekor yerleştirme, ısınma, yerel kayıt ve fotoğraf paylaşımını ölç.
+- [ ] Bahar'ın kalan yıldız ve ustalık ödüllerini, ayrı başarım geçmişini ve açılış bildirimlerini ekle. Yeni dekorları küçük gruplar hâlinde dene.
+- [ ] Hareketli hayvanlar, dokunma tepkileri, özel sesler, serbest köprü yerleştirme ve bağımsız şelale üzerinde çalış.
+- [ ] İçerik bildirme, yayın kurtarma, oy suistimalini sınırlama ve geniş galeriler için sunucuda sayfalama ekle.
 
 ### Kayıt ve cihaz denemeleri
 
 - [ ] İsteğe bağlı cihazlar arası bulut kaydını değerlendir. Çevrimdışı kayıt ve en iyi yıldızı koruma kuralını sürdür.
-- [ ] Ödüllü reklam veya ipucu satın almayı ileride ayrı değerlendir. 0.7.0'da ödeme, reklam ve takip yoktur.
+- [ ] Ödüllü reklam veya ipucu satın almayı ileride ayrı değerlendir. 0.9.0’da ödeme ve reklam yoktur.
 
 Öncelikle Bahar geçişini telefonda iki yönde kontrol et. İlk Köprü'de sol üst adaya üç kez, ardından sağ alt adaya bir kez dokununca tavşan dikey köprüyü kullanır. Yeniden oyna ile sağ alttan başla, sonra sol üst adayı üç kez döndür. Bu kez tavşan yatay köprüyü kullanmalı. Yeşil Vadi'de başka bir köprü en son kurulduğunda da aynı davranışı ve ekran yönü değişimini doğrula.
 
@@ -220,7 +262,7 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 ## 7. Çalıştırma ve yayın
 
-Arşivdeki `adacik/` klasöründe Node.js 24 ile çalıştırılır.
+Arşivi açtıktan sonra `package.json` dosyasının bulunduğu klasörde Node.js 24 ile çalıştırılır.
 
 ```sh
 npm install
@@ -232,6 +274,10 @@ npm run preview
 ```
 
 `npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi, benim_dunyam.md ve güncel kaynak arşivini aynı sürümle güncelle. Eski dosyaları silmeden önce açık sekmeleri ve önceki sürüme dönüş ihtiyacını dikkate al.
+
+### Keşfet hizmetinin dağıtımı
+
+[Hizmet durumunu aç](https://adacik-kesfet.theyasin522757.chatgpt.site/api/gallery). `node scripts/social-build.mjs` sunucu paketini ve SQL geçişini `social-dist/` içine çıkarır. Önce `npm run build` ile oyun dosyalarını üret. Paket, oyunun aynı kopyasını kök adreste ve haftalık oylamayı `/api/gallery` altında sunar. Paketleme komutu dağıtım yapmaz. Kullanıcı kaydı site adresine özgü olduğu için oynamak üzere GitHub Pages bağlantısını paylaş. Ayrı bir kopya kurarken D1 veritabanını `DB` adıyla bağla, SQL geçişini uygula ve üretilen Worker’ı yayımla. İstemcideki `src/personal/gallery.js` adresini ve sunucudaki izin verilen oyun kaynağını kendi alan adlarına göre ayarla. Yerel önizleme adresi canlı hizmetin izin verdiği kaynaklar arasında yer almaz. Hizmet erişilemezse oyun örnek adaları gösterir.
 
 ### Sesleri isteğe bağlı yeniden üretme
 
