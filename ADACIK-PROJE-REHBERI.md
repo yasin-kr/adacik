@@ -1,90 +1,100 @@
-# ADACIK — Proje rehberi ve geliştirme günlüğü
-**Sürüm:** 0.1.0 · ilk oynanabilir MVP  
-**Hedef:** Sakin, anlaşılır, tek elle oynanan ve koleksiyon motivasyonu yaratan özgün mobil bulmaca.
+# Adacık · Proje rehberi ve geliştirme günlüğü
 
-## 1. Tasarım
-Ana sayfada pastel ada dioraması ve tek bir ana aksiyon. Oyun ekranında tema, bölüm adı, bağlantı sayacı, asıl bulmaca ve üç yardımcı kontrol. Gösterişten ziyade oynanış okunabilirliği. Beş tema: Bahar, Sonbahar, Kış, Çöl, Sakura. Görsel çizgi: özgün düşük poligonlu 3D; konsept görselinin birebir kopyası değildir.
+**0.2.0 · 20 Aralık 2026**  
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Kaynak arşivi](ADACIK-v0.2.0.zip)
+
+Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Giriş, sunucu, reklam veya analitik gerekmez. İlerleme aynı tarayıcı ve cihazda saklanır.
+
+## 1. Görsel yön
+
+Ana ekranda mavi gökyüzü, iki yapraklı koyu yeşil başlık, tek bir havada asılı ada ve yeşil oyun düğmesi var. İlk çizimdeki açık renkli kayalıklar, çim kenarları, dallı ağaç, taş döşeme, açık renk direkler ve bal rengi köprü yeni modellerle oluşturuldu. Oyun ekranı taş yolu ve bağlantıları rahatça okuyacak biçimde sadeleştirildi. İlk hamlede ışıklı kenar ve kıvrımlı ok yön gösterir.
 
 ## 2. Oynanış
+
 - Her ada, kuzey/doğu/güney/batı bağlantıları taşıyan bir modeldir.
 - Dokunma 90° saat yönünde dönüş sağlar. İki komşu uç karşılıklıysa köprü veya akarsu oluşur.
 - Tüm açık uçların eşleşmesi ve tüm adaların tek bir bağlı ağ oluşturması gerekir.
-- 10 bölüm sıralı açılır; her tema iki bölüm içerir. Su bölümlerinde su kanalları aynı bağlantı kurallarıyla çalışır.
-- 3 ipucu bir denemeyle sınırlıdır. İpucu, hedef yönelimden farklı bir adayı işaretler; birden fazla döndürme gerekebilir.
-- Yıldız değerlendirmesi: ipucusuz, referans çözümü +2 hamle içinde 3; en fazla bir ipucu kullanıldıysa 2; diğer tamamlamalarda 1. Referans çözümü tüm olası çözümler arasındaki matematiksel optimum olarak iddia edilmez.
+- 10 bölüm sıralı açılır. Her tema iki bölüm içerir. Su bölümlerinde su kanalları aynı bağlantı kurallarıyla çalışır.
+- Her denemede üç ipucu kullanılabilir. İpucu, hedef yönelimden farklı bir adayı işaretler. Birden fazla döndürme gerekebilir.
+- İpucusuz ve referans çözümden en fazla iki hamle fazlasıyla bitiren üç yıldız alır. Diğer çözümlerde en fazla bir ipucuyla iki yıldız, iki veya üç ipucuyla bir yıldız kazanılır. Referans çözümü tüm olası çözümler arasındaki matematiksel optimum olarak iddia edilmez.
 - Tamamlanmış bölümler koleksiyona girer, tekrar oynanabilir. En iyi hamle ve en iyi yıldız ayrı saklanır.
 - Son oynanan yarım bölüm, hamle ve kullanılan ipuçları yerel depolamaya yazılır. Geri al geçmişi yalnızca açık oturum boyunca saklanır.
 
-## 3. Teknik mimari
-| Dosya | Sorumluluk |
-|---|---|
-| src/main.jsx | React ekranları, kontroller, ilerleme, ses, erişilebilir dokunma alanları |
-| src/levels.js | Saf oyun mantığı, temalar, 10 sabit bölüm |
-| src/scene.js | Three.js 3D sahneler, köprü ve bitiş animasyonları, kaynakların temizlenmesi |
-| src/style.css | Responsive mobil arayüz, 2D yedek görünüm, reduced-motion |
-| public/manifest.webmanifest | PWA ayarları, ikonlar |
-| scripts/build.mjs | esbuild üretim paketi, içeriğe göre sürümlenen service worker |
-| scripts/sw-template.js | Offline asset cache ve güncelleme |
-| tests/levels.test.mjs | Bölüm çözümü, döndürme, ipucu birim testleri |
-| docs/ | GitHub Pages'e hazır statik üretim çıktısı |
+## 3. Neler değişti?
 
-Geliştirme altyapısı: React + Three.js + esbuild; Vite yerine esbuild kullanıldı. Sunucu ve kullanıcı hesabı yok; ilerleme cihaz özelinde localStorage'da kalır. Analitik, reklam, kişisel veri aktarımı yok.
+### 0.2.0 · Görsel kalite ve mobil çizim
 
-## 4. Yapılanlar
-- [x] Ana sayfa, bölüm seçimi, oynanış ve koleksiyon ekranları
-- [x] 10 gerçek bölüm ve beş tema
-- [x] Dönüş ve eşleşme animasyonları; görsel köprüler, akarsu kanalları
-- [x] Bitişte kanat çırpan kuş, köprüde yürüyen minik canlı ve su damlaları (su bölümlerinde)
-- [x] İpucu, geri al, yeniden başlat, yıldız ve bölüm kilidi
-- [x] Yerel kayıt ve kaldığın yerden devam
-- [x] Sentezlenmiş sesler, sessiz mod
-- [x] WebGL kaybında 2D oynanabilir görünüm
-- [x] PWA manifest, raster ikonlar, service-worker önbelleği
-- [x] Düşük güç tercihli WebGL, DPR sınırı 1.6, sahneye özel materyal/geometri paylaşımı
-- [x] Sürekli render yerine harekette ve kısa bitiş animasyonu sırasında çizim; sekme gizlenirse durdurma
-- [x] Bölüm değişiminde geometri, materyal, gözlemci ve WebGL kaynak temizliği
-- [x] Production build ve 11 otomatik birim testi
-- [x] GitHub hesabında yasin-kr/adacik reposu oluşturuldu
-- [x] Repo public yapıldı; 14 yayın ve kaynak arşivi dosyası main dalına commit edildi (99ed34d).
-- [x] GitHub Pages main / (root) üzerinden yayımlandı: https://yasin-kr.github.io/adacik/
-- [x] Canlı tarayıcıda Bölüm 01, 4 hamlede 2/2 bağlantıyla tamamlandı; 3 yıldız ve sonraki bölüm ekranı doğrulandı.
+- [x] Blender'da 3B ada, ağaç ve köprü modelleri. Bahar, Sonbahar, Kış, Çöl ve Sakura için ayrı çim, bitki ve taş görselleri.
+- [x] Ana ekran, uygulama simgeleri, bulutlar, çevrimdışı Türkçe Nunito yazı tipi, bölüm ve koleksiyon önizlemeleri yenilendi.
+- [x] Gerçek zamanlı WebGL sahnesinin yerine sabit açılardan önceden işlenmiş modeller ve Canvas 2D kullanıldı. Adanın kaya gövdesi sabit kalır. Yol, bitkiler, küçük taşlar ve köprü yuvaları aynı düzlemde birlikte döner.
+- [x] Dik ve yatay geçişlerin boyları kamera açısına göre ayrı hesaplandı. Su bölümlerinde köprü üstünden kanal geçer. Bitişte kuşlar, zıplayan tavşan ve su parıltıları görünür.
+- [x] Dönüşte yalnızca değişen adaların içerikleri yeniden üretilir. Durağan adalar bellekteki çizimden alınır. Hareket bittikten sonra veya sekme gizlendiğinde çizim döngüsü durur. Bölümden çıkıldığında yüzeyler, olaylar ve boyut gözlemcisi temizlenir.
+- [x] Ana çizim yüzeyi için piksel oranı en fazla 2, hedef piksel bütçesi 1,25 milyon. Ada başına önbellek yüzeyleri bu sayıya dahil değildir. Hareketi azalt tercihi desteklenir.
+- [x] Ana görsel önceden yüklenir. Bulmaca çizim kodu bölüme girildiğinde açılır. Çevrimdışı paket hizmet çalışanı tarafından hazırlanır. İlk kurulum ve güncellemelerde bağlantı gerekir.
+- [x] Önceki 10 bölüm, kayıt anahtarı `adacik-save-v1`, deneme bilgileri, yıldızlar, ses, geri al ve ipucu davranışı korundu. Önceki kayıtları silmeye gerek yoktur.
 
-## 5. Test ve performans
-Otomatik testler: 11/11 geçti. 10 bölümün başlangıcının çözülmemiş olduğu, hedef yönelimin tamamıyla bağlı olduğu, ipuçlarının sonlu sayıda doğru döndürmeyle çözüme götürdüğü doğrulandı. Üretim build başarılı. Yayın paketindeki JavaScript, CSS ve PWA önbellek kaynakları mevcut.
+### 0.1.0 · İlk sürüm
 
-**Sınır:** Bu sürüm için gerçek iPhone / Android cihaz FPS, bellek, batarya, dokunma gecikmesi veya Safari WebGL testi yapılmadı. Yerel Chromium çalıştırılamadı; 20 Aralık 2026 canlı bulut tarayıcı testinde 2D WebGL yedeği çalıştı. Gerçek 3D görsel ve fiziksel telefon testi hâlâ bekliyor. Performans sorunsuzluğu garanti edilmez. Oyun motoru yayında; fiziksel cihaz kabul testleri öncelikli.
+- [x] Ana ekran, sıralı açılan on bölüm, beş tema, yıldızlar, koleksiyon, ses, kayıt ve PWA hazırlandı. React ve Three.js ile WebGL sahnesi ve basit 2D yedek sunuldu.
+- [x] 11 mantık testi geçti. İlk yayın `99ed34d` ile genel GitHub deposundan Pages'e alındı. Canlı tarayıcıda ilk bölüm 4 hamlede 3 yıldızla tamamlandı. Bu cihazda WebGL devre dışıydı.
+- [x] Eski arşiv ve geliştirme günlüğü GitHub geçmişinde korunuyor.
 
-## 6. Sıradaki işler (öncelik sıralı)
-### P0 — Yayın ve temel kabul
-1. [Tamamlandı] GitHub doğrulaması, public görünürlük ve Pages dağıtımı.
-2. [Tamamlandı] Statik paket kökte; tam kaynak ağacı ADACIK-v0.1.0.zip arşivinde.
-3. Gerçek iPhone Safari ve Android Chrome'da aç; ana ekrana ekle; offline test et.
-4. 10 bölümün her birini gerçek dokunma etkileşimiyle çöz; kilit, kayıt, ipucu, geri al, ses ve koleksiyonu kontrol et.
-5. Düşük/orta cihazlarda 30/60 FPS ölçümü, bellek ve pil ölçümü; gerekirse kalite seçeneği.
+## 4. Dosyalar
 
-### P1 — İçeriği büyütme
-- 50–100 yeni bölüm; yeni bağlantı türleri, farklı adalar, günlük bulmaca.
-- Koleksiyon kartlarını gerçek çözülmüş dünya önizlemeleriyle zenginleştir.
-- Ses tasarımı ve özgün ambient müzik, gerçek haptik destek.
-- Yerleştirme animasyonu, su akışı ve canlıların model/animasyonlarını parlat.
-- 2D yedekte dinamik köprü animasyonları ve temaya özgü görselleri iyileştir.
-- Görme ve motor erişilebilirliğini, kontrastı, ekran okuyucu açıklamalarını cihaz testlerinde doğrula.
+| Konum | İçerik |
+| --- | --- |
+| src/main.jsx | React ekranları, dokunma alanları, ses, kayıt ve geçişler |
+| src/levels.js | Bölümler, yönler, bağlantı ve çözüm kontrolü |
+| src/paint.js | Ada üstü taş yol, su, kapılar, bitkiler ve köprüler |
+| src/layout.js | Görünüm ölçüleri, bağlantı yönleri ve piksel bütçesi |
+| src/scene.js | Görsel yükleme, dönüş, çizim önbelleği ve yaşam döngüsü |
+| src/celebrate.js | Bitiş hareketleri |
+| src/style.css | Mobil düzen, yatay ekran ve güvenli ekran kenarları |
+| art/ | Blender model üreticileri, görsel paketleme ve 40 durumun çizim denemesi |
+| public/ | WebP katmanlar, Nunito ve OFL lisansı, PWA manifesti ve simgeleri |
+| scripts/ | Statik üretim, yerel sunucu, önbellek ve çevrimdışı test |
+| tests/ | Otomatik mantık, hedef alanı ve geometri testleri |
+| docs/ | Bu arşivdeki dağıtıma hazır derleme |
 
-### P2 — Native uygulama / mağaza
-PWA ilk test sürümüdür; şu anda APK veya IPA üretilmedi. Native istenirse Capacitor (webDir: dist) ile Android Studio/Xcode projeleri oluşturulabilir. Gerekenler: güncel uyumlu Capacitor sürümü, Android SDK, macOS/Xcode, Apple/Google geliştirici hesapları, imzalama, mağaza ikonları ve ekran görüntüleri, gizlilik metni ve fiziksel cihaz testleri. Native haptik, audio session ve uygulama lifecycle testleri yapılmalı.
+## 5. Kontrol sonuçları
 
-## 7. Yayın el kitabı
+- [x] 16 otomatik test geçti. Bunlar 10 bölümün çözülebilirliğini, ipuçlarını, döndürmeyi, bağlantı uçlarını, 6 farklı alan ölçüsündeki dokunma hedeflerini ve piksel sınırını kapsar.
+- [x] 10 bölümde başlangıç, dönüş, birleşmiş durum ve kutlama için 40 Canvas çizimi üretildi. Beklenen animasyon durumu doğrulandı.
+- [x] Üretim derlemesi ve çevrimdışı kurulum simülasyonu geçti. Önceki Adacık önbelleği temizlenirken aynı alan adındaki diğer uygulamaların kayıtlarının korunduğu kontrol edildi.
+- [x] HTML, JS, CSS, font, lisans, görseller, manifest ve önbellek kodu toplamı 591.487 bayt. Önceki karşılık gelen dosyalar 757.148 bayttı. Yaklaşık %22 azalma. Bu hesap ZIP, proje belgeleri ve geçmiş sürümden kalmış kullanılmayan dosyaları dışarıda bırakır. İlk açılışta ağdan aktarılan sıkıştırılmış veri miktarı farklı olabilir.
+
+## 6. Sıradaki işler
+
+1. iPhone Safari ve Android Chrome üzerinde ilk açılış, ses, kaydı geri yükleme, ana ekrana ekleme, uçak modunda ikinci açılış ve dikey/yatay geçişleri dene.
+2. Orta ve düşük donanımda özellikle 10. bölümde hızlı arka arkaya hamlelerde kare süresi, giriş gecikmesi, bellek ve pil tüketimini ölç. Fiziksel cihaz ölçümü henüz yapılmadı.
+3. Yüksek kontrast ve ekran okuyucu ile yön bilgisini iyileştir. Gerçek kullanıcılarla ilk bölümün anlaşılırlığını dene.
+4. Yeni bölümler, günlük bulmaca, çözülmüş dünya önizlemeleri, dokunsal geri bildirim ve özgün ortam seslerini değerlendir.
+5. PWA testlerinden sonra mağaza gereksinimlerine göre Android ve iOS paketleme, imzalama ve fiziksel cihaz denemeleri planla. APK veya IPA üretilmedi.
+
+## 7. Çalıştırma ve yayın
+
+Arşivdeki `adacik/` klasöründe Node.js ile çalıştırılır.
+
 ```sh
 npm install
 npm test
 npm run build
-rm -rf docs
-cp -R dist docs
-git add .
-git commit -m "Build Adacik mobile puzzle v0.1.0"
-git push origin main
+node scripts/check-offline.mjs
+npm run preview
 ```
-İlk yayın main / (root) üzerinden etkinleştirildi. Kökteki mevcut paket için dist/assets/ dosyaları köke düzleştirilip HTML ve service worker yolları buna göre güncellendi. Yukarıdaki docs yöntemine geçilecekse Pages kaynağı da /docs olarak değiştirilmelidir. Canlı adres: https://yasin-kr.github.io/adacik/ .
 
-## 8. Ürün kararları
-Giriş zorunlu değil; reklam yok; oyuncunun yeniden oynamasını merak ve koleksiyon motive ediyor. Hareketli sahnelerde sürekli fizik simülasyonu yok: kısa, düşük maliyetli sanatsal animasyonlar kullanılıyor. Bu yaklaşım mobil performansı korurken sahnelerin estetiğini destekler.
+`npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve güncel kaynak arşivini aynı sürümle güncelle. Eski dosyaları silmeden önce açık sekmeleri ve önceki sürüme dönüş ihtiyacını dikkate al.
+
+### Modelleri isteğe bağlı yeniden üretme
+
+Hazır WebP dosyalarıyla oynamak için Blender gerekmez. Model üretiminde Blender 4.3 ve Node.js kullanıldı. Aşağıdaki komutlar Linux veya macOS üzerinde proje kökünde çalışır.
+
+```sh
+npm install --prefix art
+blender -b -t 3 --factory-startup -P art/islands.py
+blender -b -t 3 --factory-startup -P art/trees.py -- hero 0 1 2 3 4
+blender -b -t 3 --factory-startup -P art/bridges.py -- hero x y
+npm run bake --prefix art
+node art/check.cjs
+npm run build
+```

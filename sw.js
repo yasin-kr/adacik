@@ -1,4 +1,44 @@
-const CACHE='adacik-8b1c8a815bfd-root';const FILES=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./icon.png","./app.css","./app.js","./chunk-2E3GHA5N.js","./chunk-42L2LZA7.js"];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('adacik-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return; e.respondWith(caches.open(CACHE).then(async c=>{if(e.request.mode==='navigate'){try{return await fetch(e.request)}catch{return (await c.match('./index.html'))||Response.error();}}const cached=await c.match(e.request);return cached||fetch(e.request);}));});
+const CACHE = 'adacik-2a88e134f28b7178';
+const FILES = ["./Nunito-OFL.txt","./Nunito.woff","./app-7H37OJ7C.js","./app-Y53O2KKT.css","./bridge-x.webp","./bridge-y.webp","./chunk-JAHOA4ND.js","./chunk-OJZ6SVF2.js","./clouds.webp","./hero.webp","./icon-192.png","./icon-512.png","./icon.png","./index.html","./land0.webp","./land1.webp","./land2.webp","./land3.webp","./land4.webp","./land5.webp","./manifest.webmanifest","./tree0.webp","./tree1.webp","./tree2.webp","./tree3.webp","./tree4.webp"];
+const SCOPE = self.registration.scope;
+const SHELL = new URL('./index.html', SCOPE).href;
+const ASSETS = new Set(FILES.map(path => new URL(path, SCOPE).href));
+
+self.addEventListener('install', event => {
+  event.waitUntil((async () => {
+    // Publish only after the complete new offline set is available.
+    const cache = await caches.open(CACHE);
+    await cache.addAll([...ASSETS].map(url => new Request(url, { cache: 'reload' })));
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys
+      .filter(key => key.startsWith('adacik-') && key !== CACHE)
+      .map(key => caches.delete(key)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  if (request.method !== 'GET' || !request.url.startsWith(SCOPE)) return;
+  const url = new URL(request.url);
+  const root = new URL(SCOPE);
+  if (request.mode === 'navigate' &&
+      (url.pathname === root.pathname || url.pathname === new URL(SHELL).pathname)) {
+    event.respondWith((async () => {
+      try {
+        const live = await fetch(request, { cache: 'no-cache' });
+        if (live.ok) return live;
+      } catch { /* offline */ }
+      return (await (await caches.open(CACHE)).match(SHELL)) || Response.error();
+    })());
+  } else if (ASSETS.has(request.url)) {
+    event.respondWith(caches.open(CACHE).then(async cache =>
+      (await cache.match(request)) || fetch(request)));
+  }
+});

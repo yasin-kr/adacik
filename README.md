@@ -1,19 +1,21 @@
-# ADACIK · Küçük Dünyalar
+# Adacık
 
-Tek dokunuşla yüzen adaları döndürüp bağlantı kurduğun özgün 3D mobil bulmaca oyunu. 10 bölüm, beş tema, koleksiyon, ses, ipucu, yerel ilerleme ve çevrimdışı PWA desteği.
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [Proje rehberi ve yapılacaklar](ADACIK-PROJE-REHBERI.md) · [0.2.0 kaynak arşivi](ADACIK-v0.2.0.zip)
 
-## Oyna
-GitHub Pages etkinleştirildikten sonra bu deponun kök dizininden yayınlanır.
+Yüzen adalara dokun, taş yolları ve dereleri birleştir. Beş temaya yayılan on bölüm, yerel kayıt ve çevrimdışı oynama desteği olan bir mobil web bulmacası.
+
+## 0.2.0
+
+Adalar, bitkiler ve köprüler Blender'da yeniden modellendi. Kaya gövdeleri ve ağaçlar sabit kamera açısından önceden işleniyor. Tarayıcı yalnızca değişen adaların katmanlarını birleştiriyor. Oyun için WebGL gerekmiyor.
 
 ## Geliştirme
-Tam React + Three.js kaynak kodu, testler, bağımlılıklar, lisans bildirimleri ve GitHub Pages'e hazır dosyalar [ADACIK-v0.1.0.zip](ADACIK-v0.1.0.zip) arşivinde. Arşivi açıp `adacik/` klasöründe:
+
+GitHub Pages doğrudan bu deponun kökünden yayımlanıyor. React kaynakları, model üreticileri, hazır görseller, lisanslar, testler ve derlenmiş sürüm [ADACIK-v0.2.0.zip](ADACIK-v0.2.0.zip) içinde. Arşivi çıkarıp `adacik` dizininde çalıştır.
+
 ```sh
 npm install
 npm test
 npm run dev
 ```
-Bu deponun kökünde doğrudan Pages yayınına hazır statik üretim dosyaları bulunur. Kök yayın yapısı için yalnızca asset referansları düzleştirilmiştir; oyun mantığı değişmemiştir.
 
-[Geliştirme günlüğü ve yapılacaklar](ADACIK-PROJE-REHBERI.md)
-
-**Sürüm:** 0.1.0. PWA; APK/IPA henüz yok. Gerçek cihaz performans testleri yayın sonrası yapılacak.
+Yayın ve cihaz testleri için [proje rehberine](ADACIK-PROJE-REHBERI.md) bak.
