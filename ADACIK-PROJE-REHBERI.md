@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.3.0 · 20 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Kaynak arşivi](ADACIK-v0.3.0.zip)
+**0.4.0 · 20 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Kaynak arşivi](ADACIK-v0.4.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Giriş, sunucu, reklam veya analitik gerekmez. İlerleme aynı tarayıcı ve cihazda saklanır.
 
@@ -21,6 +21,18 @@ Ana ekranda mavi gökyüzü, iki yapraklı koyu yeşil başlık, tek bir havada 
 - Son oynanan yarım bölüm, hamle ve kullanılan ipuçları yerel depolamaya yazılır. Geri al geçmişi yalnızca açık oturum boyunca saklanır.
 
 ## 3. Neler değişti?
+
+### 0.4.0 · Taş, ahşap ve su sesleri, hafif titreşim
+
+- [x] Adanın kalkışı, çakıl sürtünmesi ve yere oturması için özgün bir ses üretildi. Sesin süresi dönüş hızına göre değişir. Her hamlede perde hafifçe farklılaşır.
+- [x] Yatay ve dikey köprülerin farklı tahta aralıkları için ayrı vuruşlar hazırlandı. Derelerde su akışı ve küçük kabarcıklar duyulur. Son köprü tamamlanınca dört notalık bitiş melodisi çalar.
+- [x] Efektler çevrimdışı olarak fiziksel ses modellemesiyle üretildi. Telefon tek bir mono MP3 dosyasını kullanır. Kayıtlı sesleri çalmak için Web Audio açılır, bir kez çözülen ses bellekte yeniden kullanılır. Başarılı yüklemeden sonra her hamlede tekrar indirme yapılmaz.
+- [x] Aynı anda kurulan köprüler tek ses paylaşır. En fazla dört ses planlanır. Hızlı dönüş veya geri alma yarım kalan bağlantının sesini ve bekleyen titreşimini iptal eder. Uygulama arka plana geçtiğinde efektler kesilir. Ses motoru boşta 1,9 saniye sonra uykuya alınır.
+- [x] Ses ve titreşim ayrı ayrı kaydedilir. Ana menü ve oyun ekranının sağ üstündeki telefon simgesi uygun dokunmatik cihazlarda görünür. Hareketi azaltma açıkken ilk kullanımda titreşim kapalıdır ve kısa sesler kullanılır.
+- [x] Vibration API sunan dokunmatik cihazlarda hamlede 9 ms ve kalaslar birleştiğinde 13 ms titreşim istenir. Tekrarlı titreşimler arasında en az 90 ms bırakılır. Cihaz ve sistem ayarları gerçek hissi belirler.
+- [x] iPhone'da destekleyen WebKit sürümlerinde ada alanına doğrudan dokunulduğunda yerel anahtar denetimi bir kez geri bildirim verebilir. Bu yolda zamanlanmış ikinci bir köprü titreşimi yoktur. Ses ve bulmaca, titreşim desteğinden bağımsızdır. Fiziksel cihaz doğrulaması bekliyor.
+
+Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https://webkit.org/blog/15865/webkit-features-in-safari-18-0/), [doğrudan dokunuşla ilgili uyumluluk kaydına](https://github.com/lochie/web-haptics/issues/41) ve [Vibration API belgesine](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/vibrate) bak.
 
 ### 0.3.0 · Tam ada dönüşü ve köprülerin kurulması
 
@@ -53,6 +65,9 @@ Ana ekranda mavi gökyüzü, iki yapraklı koyu yeşil başlık, tek bir havada 
 | Konum | İçerik |
 | --- | --- |
 | src/main.jsx | React ekranları, dokunma alanları, ses, kayıt ve geçişler |
+| src/feedback.js ve src/sounds.js | Ses motoru, hareket eşleştirmesi, titreşim ve efekt aralıkları |
+| art/bake-audio.mjs, art/turn-sound.mjs, art/wood-sound.mjs | Seslerin üretimi ve paketlenmesi |
+| public/adacik-foley-01.mp3 | 24 kHz mono, altı özgün efekt içeren tek dosya |
 | src/levels.js | Bölümler, yönler, bağlantı ve çözüm kontrolü |
 | src/paint.js | Taş yol, su, kapılar, taşlar ve çok açılı bitkiler |
 | src/terrain.js ve src/rocks.json | Dönen kaya geometrisi, ışık ve çim dokusu |
@@ -70,20 +85,22 @@ Ana ekranda mavi gökyüzü, iki yapraklı koyu yeşil başlık, tek bir havada 
 
 ## 5. Kontrol sonuçları
 
-- [x] 22 otomatik test geçti. Bunlar 10 bölümün çözülebilirliğini, ipuçlarını, döndürmeyi, bağlantı uçlarını, 6 farklı alan ölçüsündeki dokunma hedeflerini ve piksel sınırını kapsar.
+- [x] 32 otomatik test geçti. Önceki 22 test 10 bölümün çözülebilirliğini, ipuçlarını, döndürmeyi, bağlantı uçlarını, 6 farklı alan ölçüsündeki dokunma hedeflerini ve piksel sınırını kapsar. 10 yeni test ham ses düzeylerini, kalas zamanlamalarını ve benzetilmiş ses, saat ve titreşim arabirimleriyle hızlı dokunuşları, iptalleri, ayrı ayarları ve azaltılmış hareketi kapsar.
+- [x] Ses paketi 46.964 bayt. Sıkıştırılmış dosya tekrar çözüldüğünde dönüş ve dört köprü sesinin kaynaklarla korelasyonu 0,994 üzerinde çıktı. Önbellek denemesinde çevrimdışı MP3 içeriği üretim dosyasıyla bire bir eşleşti. 0.4.0 üretim dosyaları toplam 763.527 bayt, önceki sürümden yaklaşık 51 KiB fazla.
+- [x] 0.3.0 için `45ff4f2` dağıtımında önceki iki bölümün yıldızları korundu. Canlı tarayıcıda seri dokunuşlar, geri alma, iki bağlantı ve ilk bölümün 4 hamlede 3 yıldızla tamamlanması denendi.
 - [x] 10 bölümün her birinde başlangıç, hamle öncesi, dönüş, iniş, köprü kurulumu, kutlama ve tamamlanma olmak üzere 70 çizim doğrulandı.
 - [x] Hareket açık ve azaltılmış ayarlarda hızlı dokunuş, geri alma, görünürlük, boyut değişimi, bitiş ve kaynak temizliği 1.480 karelik benzetimde sınandı. 80 karşılaştırmada durağan görüntülerin ortalama kanal farkı sıfırdı.
 - [x] Node.js CPU denemesinde 780 × 1140 piksel çizim alanı kullanıldı. 1, 6 ve 10. bölümlerde tek ada dönüşü başına farklı kareler ölçüldü. Her bölümde 145 örneğin son çalıştırmadaki medyanları sırasıyla 7,66 ms, 6,34 ms ve 4,85 ms, yüzde 95 değerleri 13,08 ms, 12,21 ms ve 7,21 ms oldu. Bazı karelerde daha uzun gecikmeler görüldü. Bunlar yerel işlemci ölçümleridir. Fiziksel telefonlarda FPS ve dokunma gecikmesi ayrıca ölçülmelidir.
 - [x] 0.2.0 için 464540d dağıtımını GitHub Pages üzerinde denedik. İkinci bölüm önceki sürümdeki tek hamlelik kayıttan açıldı ve 8 hamlede tamamlandı. İlk bölüm 4 hamlede bitti. İki bölüm de üçer yıldız verdi. Yeniden başlama, ipucu ve geri alma kontrol edildi. Sonraki görsel düzeltmede bitki gölgelerini adanın yüzeyiyle sınırladık ve başlık harflerini biraz açtık.
 - [x] Üretim derlemesi ve çevrimdışı kurulum simülasyonu geçti. Önceki Adacık önbelleği temizlenirken aynı alan adındaki diğer uygulamaların kayıtlarının korunduğu kontrol edildi.
-- [x] HTML, JS, CSS, font, lisans, görseller, manifest ve önbellek kodu toplamı 711.513 bayt. 0.2.0 dağıtımı 591.549 bayttı. Ek açılar ve 3B gövdeyle yaklaşık 117 KiB artış oldu. Bu hesap ZIP, proje belgeleri ve geçmiş sürümden kalmış kullanılmayan dosyaları dışarıda bırakır. İlk açılışta ağdan aktarılan sıkıştırılmış veri miktarı farklı olabilir.
+- [x] 0.3.0 üretim dosyaları toplamı 711.513 bayt. 0.2.0 dağıtımı 591.549 bayttı. Ek açılar ve 3B gövdeyle yaklaşık 117 KiB artış oldu. Bu hesap ZIP, proje belgeleri ve geçmiş sürümden kalmış kullanılmayan dosyaları dışarıda bırakır. İlk açılışta ağdan aktarılan sıkıştırılmış veri miktarı farklı olabilir.
 
 ## 6. Sıradaki işler
 
-1. iPhone Safari ve Android Chrome üzerinde ilk açılış, ses, kaydı geri yükleme, ana ekrana ekleme, uçak modunda ikinci açılış ve dikey/yatay geçişleri dene.
+1. iPhone Safari ve Android Chrome üzerinde hoparlör, kulaklık, sessiz mod ve arka plandan dönüşü dene. Titreşimi açık ve kapalı test et. İlk bölümde sol üst adaya üç defa dokun, köprü kurulduktan sonra geri al. Android'de son tahtanın titreşimini, iPhone'da dokunma anını kontrol et. Ana ekrana ekleme, uçak modunda ikinci açılış ve dikey/yatay geçişleri de dene.
 2. Orta ve düşük donanımda özellikle 10. bölümde hızlı arka arkaya hamlelerde kare süresi, giriş gecikmesi, bellek ve pil tüketimini ölç. Fiziksel cihaz ölçümü henüz yapılmadı.
 3. Yüksek kontrast ve ekran okuyucu ile yön bilgisini iyileştir. Gerçek kullanıcılarla ilk bölümün anlaşılırlığını dene.
-4. Yeni bölümler, günlük bulmaca, çözülmüş dünya önizlemeleri, dokunsal geri bildirim ve özgün ortam seslerini değerlendir.
+4. Yeni bölümler, günlük bulmaca, çözülmüş dünya önizlemeleri ve özgün ortam seslerini değerlendir.
 5. PWA testlerinden sonra mağaza gereksinimlerine göre Android ve iOS paketleme, imzalama ve fiziksel cihaz denemeleri planla. APK veya IPA üretilmedi.
 
 ## 7. Çalıştırma ve yayın
@@ -99,6 +116,10 @@ npm run preview
 ```
 
 `npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve güncel kaynak arşivini aynı sürümle güncelle. Eski dosyaları silmeden önce açık sekmeleri ve önceki sürüme dönüş ihtiyacını dikkate al.
+
+### Sesleri isteğe bağlı yeniden üretme
+
+MP3 arşivde hazırdır. Ses modellerini değiştirirsen `libmp3lame` içeren FFmpeg ile `npm run bake:audio`, `npm test`, ardından `npm run build` çalıştır. Efekt başlangıçlarını `src/sounds.js` belirler. Dosya adını değiştirirsen eski sürümü de kullanan sekmeleri dikkate al.
 
 ### Modelleri isteğe bağlı yeniden üretme
 
