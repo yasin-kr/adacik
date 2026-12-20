@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.9.1 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.9.1 kaynak arşivi](ADACIK-v0.9.1.zip)
+**0.9.2 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.9.2 kaynak arşivi](ADACIK-v0.9.2.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
 
@@ -66,6 +66,29 @@ Kayıt anahtarı `adacik-save-v3`. Sonuçlar dünya başına, denemeler bölüm 
 Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca bellekte çalışır. Tarayıcı verilerini silmek yerel kayıtları kaldırır. Cihazlar arasında eşitleme henüz yoktur.
 
 ## 3. Neler değişti?
+
+### 0.9.2 · Dünya müzikleri ve yumuşak dönüş
+
+Dönüşe kısa bir esinti ve adanın yerine oturduğu anda hafif bir ahşap sesi eşlik eder. Köprü, su ve bölüm bitişi efektleri de yenilendi. Bitişteki dört notanın tonu dünyanın müziğine göre ayarlanır. Müzik ve efektler aynı Web Audio çıkışını kullanır. Sesler ilk kullanıcı etkileşiminden sonra başlar.
+
+**Dünya müzikleri** panelini nota simgesi açar. İki okla kilitli dünyalar dahil tüm parçaları dinleyebilirsin. Kapatınca bulunduğun dünyanın müziğine dönersin. Hoparlörün açık veya kapalı oluşu ile müzik ve efekt düzeyleri (%0–100) tarayıcıda saklanır.
+
+| Dünya | Özgün beste | Öne çıkan tınılar | Döngü |
+| --- | --- | --- | ---: |
+| Bahar | Sabah Çiyi | Keçeli piyano, arp | 56 sn |
+| Sonbahar | Kehribar Yolu | Klasik gitar, çello | 51 sn |
+| Kış | İlk Kar | Cam çanlar, piyano | 64 sn |
+| Sakura | Pembe Rüzgâr | Koto, bambu flüt | 54 sn |
+| Çöl | Kum Saatleri | Ud, arp | 60 sn |
+| Tropikal | Mercan Koyu | Marimba, klasik gitar | 52 sn |
+| Büyülü Orman | Ateşböcekleri | Çelesta, kalimba | 58 sn |
+| Volkan | Köz | Taş vurmalılar, çello | 64 sn |
+| Ay Işığı | Gümüş Göl | Elektrikli piyano, yaylılar | 60 sn |
+| Gökyüzü Krallığı | Bulutların Üstünde | Arp, koro | 57 sn |
+
+- Parça seçimi dünya sırasına (`world.index`) bağlıdır. Sakura ve Çöl’ün görsel dosya numaraları ters sıradadır. Aynı dünyadaki bölümler parçayı yeniden başlatmaz. Benim Dünyam ve çevrimiçi denemelerde odaklanılan adanın teması kullanılır.
+- Cihaz hazır MP3’leri çalar. Yeni parça hazır olunca önceki parça kısılırken yenisi yaklaşık bir saniyede yükselir. Geçiş sırasında en fazla iki müzik çalar. Sekme arka plana geçtiğinde sesler kesilir. Aynı oturumda geri dönünce müzik kaldığı yerden devam eder.
+- Müzikler ilk çevrimdışı kurulumun dışında tutulur. Hizmet çalışanı etkinse dinlenen her parça başarıyla indirildikten sonra önbelleğe alınır. Çevrimdışıyken eksik müzik bulmacayı engellemez. Sürüm değişince veya tarayıcı önbelleği silince parçaların yeniden indirilmesi gerekebilir.
 
 ### 0.9.1 · WebGL kapalı cihazlar
 
@@ -177,7 +200,11 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/main.jsx | React ekranları, dokunma alanları, ses, kayıt ve geçişler |
 | src/feedback.js ve src/sounds.js | Ses motoru, hareket eşleştirmesi, titreşim ve efekt aralıkları |
 | art/bake-audio.mjs, art/turn-sound.mjs, art/wood-sound.mjs | Seslerin üretimi ve paketlenmesi |
-| public/adacik-foley-01.mp3 | 24 kHz mono, altı özgün efekt içeren tek dosya |
+| public/adacik-foley-02.mp3 | 24 kHz mono, altı özgün efekt içeren tek dosya |
+| src/music.js, src/music-player.js | Dünya sırası, parça adları, döngüler ve geçişler |
+| src/Tunes.jsx, src/tunes.css | Müzik önizlemesi ve ayrı ses denetimleri |
+| art/score.py, art/bake-music.py | Notalar, eşlikler, çalgı modelleri ve MP3 üretimi |
+| public/adacik-music-01.mp3 … adacik-music-10.mp3 | Her dünya için ayrı 24 kHz stereo müzik |
 | src/levels.js | Bölümler, yönler, bağlantı ve çözüm kontrolü |
 | src/paint.js | Taş yol, su, kapılar, taşlar ve çok açılı bitkiler |
 | src/terrain.js ve src/rocks.json | Dönen kaya geometrisi, ışık ve çim dokusu |
@@ -196,6 +223,12 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | dist/ | GitHub Pages için üretilen güncel statik dosyalar |
 
 ## 5. Kontrol sonuçları
+
+### 0.9.2
+
+- `node art/music-check.cjs` ile mobil Chromium’da on parçanın ses çıkışı, ilk dokunuşa kadar ağ isteklerinin beklemesi, panelden oyuna dönüş, ses tercihlerinin saklanması ve Sakura ile Çöl geçişleri doğrulandı.
+- Çevrimdışı kurulum, isteğe bağlı müzik önbelleği ve iki parçanın yumuşak geçişi otomatik test edildi.
+- Fiziksel iPhone ve Android cihazlarda hoparlör, kulaklık, sessiz mod ve ekran kilidi sonrası dinleme kontrolü yapılacak.
 
 ### 0.9.1
 
@@ -290,7 +323,11 @@ npm run preview
 
 ### Sesleri isteğe bağlı yeniden üretme
 
-MP3 arşivde hazırdır. Ses modellerini değiştirirsen `libmp3lame` içeren FFmpeg ile `npm run bake:audio`, `npm test`, ardından `npm run build` çalıştır. Efekt başlangıçlarını `src/sounds.js` belirler. Dosya adını değiştirirsen eski sürümü de kullanan sekmeleri dikkate al.
+MP3 dosyaları arşivde hazırdır. Yeniden üretim için `libmp3lame` içeren FFmpeg gerekir.
+
+- Efektleri `npm run bake:audio` ile üret. Altı efektin başlangıçlarını ve sürelerini `src/sounds.js` belirler.
+- Müzikleri üretmek için Python 3, NumPy ve SciPy kur. `npm run bake:music` komutu `python3 -B art/bake-music.py` çalıştırır. Yalnızca Sakura’yı üretmek için `npm run bake:music -- 4` kullan. Beste adı veya süresi değişirse `src/music.js` dosyasını da güncelle. MP3’ün iki ucundaki 200’er milisaniyelik pay döngü süresine dahil edilmez.
+- Ardından `npm test`, `npm run build` ve `node scripts/check-offline.mjs` çalıştır. Dosya adını değiştirirsen eski sürümü kullanan sekmeleri dikkate al. `node scripts/demo.mjs` ile üretilen tek dosyalık HTML örneği yalnızca efektleri içerir.
 
 ### Modelleri isteğe bağlı yeniden üretme
 

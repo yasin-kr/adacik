@@ -1,8 +1,16 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.9.1 kaynak arşivi](ADACIK-v0.9.1.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.9.2 kaynak arşivi](ADACIK-v0.9.2.zip)
 
 Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.9.2 · Dünya müzikleri
+
+Ada dönerken hafif bir esinti, yerine otururken yumuşak bir ahşap sesi duyarsın. Her dünyanın kendine ait bir bestesi var. İlk dokunuşunla müzik başlar. Aynı dünyada bölüm değiştirirken parça devam eder. Başka bir dünyaya geçtiğinde iki melodi yumuşakça birbirine karışır.
+
+Ana ekrandaki **nota simgesine** dokun. **Dünya müzikleri** panelinde oklarla on parçayı da dinleyebilirsin. Kilitli dünyaların müzikleri de açık. Paneli kapattığında oyunun müziğine dönersin. Müzik ve efektleri ayrı ayrı %0–100 arasında ayarlayabilir, hoparlör simgesiyle tüm sesleri kapatabilirsin. Tarayıcı bu tercihleri hatırlar.
+
+Parçalar dinledikçe indirilir. Çevrimdışı kurulum tamamlandıktan sonra bir parçayı internet bağlantısıyla dinlersen tarayıcı onu sonraki çevrimdışı oyunlar için saklayabilir. Uygulama arka plana geçtiğinde müzik duraklar.
 
 ## 0.9.1 · Benim Dünyam ve Adaları Keşfet
 
@@ -24,7 +32,7 @@ Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan adını ve dü
 
 ## Geliştirme
 
-[Kaynak arşivini](ADACIK-v0.9.1.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](ADACIK-v0.9.2.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

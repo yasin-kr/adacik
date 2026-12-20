@@ -1,15 +1,23 @@
 # Adacık · Benim Dünyam
 
-**0.9.1 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
+**0.9.2 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
 [Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
 > **Bir kez kazan, istediğin kadar yerleştir.** Yıldızlar, ustalık rozetleri ve haftalık dereceler kullanım hakkı açar. Aynı dekorun her yeni kopyası ücretsizdir. Bu kural haftalık ödüller için de geçerlidir.
 
-## 0.9.1 · Oyuncu rehberi
+## 0.9.2 · Oyuncu rehberi
 
 Ana menüden **Benim Dünyam → Keşfet** yolunu izleyerek hemen adaları gezebilirsin. Kendi adanı düzenlemek ve yayımlamak için Bahar’ın ilk 10 bölümünü bitir. Önceki kayıtlar sayılır. Yıldız veya rozet alt sınırı yoktur.
+
+### Adanın müziği
+
+Müzik ilk dokunuştan sonra başlar ve seçtiğin adanın temasını izler. Örneğin Bahar temalı ana adadan Sakura temalı bir yan adaya geçerken *Sabah Çiyi* yavaşça kısılır ve *Pembe Rüzgâr* duyulur. **Tümü** seçiliyken ana adanın müziği çalar. Bunu [Bulutköy denemesinde](https://yasin-kr.github.io/adacik/?deneme=1) de deneyebilirsin.
+
+Nota simgesinden **Dünya müzikleri** panelini açıp on parçayı dinleyebilirsin. Önizleme adanın temasını değiştirmez. Paneli kapattığında adanın müziği devam eder. Müzik ve efekt düzeylerini ayrı ayrı ayarlayabilirsin. Ses tercihleri bulmacalarla ortaktır.
+
+Parçalar ilk dinlemede indirilir. Çevrimdışı kurulumdan sonra tarayıcının önbelleğe aldığı parçalar bağlantısız da çalar. Arka plana geçtiğinde müzik duraklar. Tek dosyalık `Benim-Dunyam.html` örneği efektleri içerir. Müzikleri dinlemek için oyun bağlantısını veya aşağıdaki denemeleri aç.
 
 ### Dört ayrı deneme
 
