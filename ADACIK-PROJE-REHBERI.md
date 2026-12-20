@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.9.2 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.9.2 kaynak arşivi](ADACIK-v0.9.2.zip)
+**0.9.3 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.9.3 kaynak arşivi](ADACIK-v0.9.3.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
 
@@ -66,6 +66,14 @@ Kayıt anahtarı `adacik-save-v3`. Sonuçlar dünya başına, denemeler bölüm 
 Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca bellekte çalışır. Tarayıcı verilerini silmek yerel kayıtları kaldırır. Cihazlar arasında eşitleme henüz yoktur.
 
 ## 3. Neler değişti?
+
+### 0.9.3 · Uygulama simgesi ve hareketli açılış
+
+- Onaylanan 12 simgelik çizimin ikinci satır, orta sütunundaki 5 numaralı tasarım seçildi. Tarayıcı için 64, iOS ana ekranı için 180, Android için 192 ve 512 piksellik PNG dosyaları üretildi. Android’in simgeyi farklı şekillerde kesebildiği cihazlara kenar paylı 512 piksel sürümü de sunulur.
+- Oyun her yeni sayfa yüklemesinde aynı ada fikrinden üretilen ayrı bir çizimle açılır. Kelebek ağacın üzerinden kalkar, taşları ve köprüyü aydınlatır, adanın çevresinden geri döner. Uçuş 14 saniyede tekrarlanır. Bekleme şartı yoktur.
+- İlk dokunuş menüye geçer. Sesler açıksa Bahar müziğini başlatır. Bu dokunuş bölüm açmaz ve hamle yapmaz. Oyundan menüye dönüşte tanıtım tekrarlanmaz. Örnek ada bağlantıları doğrudan açılır.
+- Açılışta 900 piksel WebP çizim, mevcut bulut dokusu ve en çok 760 × 760 piksellik bir Canvas katmanı kullanılır. Kelebeğin kanatları ayrı ayrı çizilir. Sekme arka plandayken çizim durur. Menüye geçişte animasyon döngüsü ve dinleyiciler kaldırılır. Hareketi azaltma açıksa tek kare çizilir ve geçiş bekletilmez.
+- Uygulamanın mevcut yerel kayıt anahtarları ve başlangıç adresi korundu. Telefona önceden eklenmiş simgenin yenilenme zamanı işletim sistemine bağlıdır.
 
 ### 0.9.2 · Dünya müzikleri ve yumuşak dönüş
 
@@ -197,6 +205,8 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/personal/Explore.jsx, examples.js, gallery.js, week.js | Galeri, örnek dünyalar, yayın istemcisi ve hafta hesabı |
 | social/worker.js, social/drizzle/0000_gallery.sql | Keşfet istekleri, oylama, arşiv ve D1 veritabanı şeması |
 | art/new-biomes.cjs, art/new-biomes.py | Yeni temaların model ve görüntü üreticileri |
+| src/Opening.jsx, src/opening.css, src/flight.js | Tam ekran açılış, menüye geçiş ve kelebeğin uçuşu |
+| public/intro-5.webp, public/manifest.webmanifest, art/launch.cjs | Açılış çizimi, uygulama simgeleri ve isteğe bağlı dışa aktarım aracı. Derlemede hazır varlıklar kullanılır |
 | src/main.jsx | React ekranları, dokunma alanları, ses, kayıt ve geçişler |
 | src/feedback.js ve src/sounds.js | Ses motoru, hareket eşleştirmesi, titreşim ve efekt aralıkları |
 | art/bake-audio.mjs, art/turn-sound.mjs, art/wood-sound.mjs | Seslerin üretimi ve paketlenmesi |
@@ -223,6 +233,12 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | dist/ | GitHub Pages için üretilen güncel statik dosyalar |
 
 ## 5. Kontrol sonuçları
+
+### 0.9.3
+
+- 104 otomatik test ve çevrimdışı kurulum kontrolü geçti. Simge boyutları, dosya türleri ve açılış görselinin boyutu denetlenir.
+- Mobil Chromium’da `art/intro-check.cjs` ile dört köşeden dokunma, fare, klavye, çevrimdışı açılış, azaltılmış hareket, yatay ekran, doğrudan ada ve menüye dönüş doğrulandı. Müzik, kişisel ada, sekiz yan ada ve iki profilli Keşfet testleri de geçti.
+- Gerçek iPhone ve Android ana ekranında kurulum ve simge yenilenmesi ayrıca sınanacak.
 
 ### 0.9.2
 

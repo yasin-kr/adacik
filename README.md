@@ -1,8 +1,14 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.9.2 kaynak arşivi](ADACIK-v0.9.2.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.9.3 kaynak arşivi](ADACIK-v0.9.3.zip)
 
 Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.9.3 · Yapboz ada
+
+Uygulama simgesinde 5 numaralı yapboz adası var. Oyunu açtığında altın renkli kelebek ağacın üzerinden havalanıp taş yolu aydınlatır. Ekranın herhangi bir yerine dokunarak hemen ana menüye geçebilirsin. Klavyede Tab ile açılışa odaklanıp Enter veya boşluk tuşuna basabilirsin.
+
+Oyun içinden menüye döndüğünde açılış tekrarlanmaz. Hareketi azaltma tercihi açıksa durağan bir kare gösterilir. [Benim Dünyam denemeleri](https://yasin-kr.github.io/adacik/?deneme=1) doğrudan ilgili adada başlar.
 
 ## 0.9.2 · Dünya müzikleri
 
@@ -32,7 +38,7 @@ Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan adını ve dü
 
 ## Geliştirme
 
-[Kaynak arşivini](ADACIK-v0.9.2.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](ADACIK-v0.9.3.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

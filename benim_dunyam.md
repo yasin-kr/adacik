@@ -1,13 +1,15 @@
 # Adacık · Benim Dünyam
 
-**0.9.2 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
+**0.9.3 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
 [Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
 > **Bir kez kazan, istediğin kadar yerleştir.** Yıldızlar, ustalık rozetleri ve haftalık dereceler kullanım hakkı açar. Aynı dekorun her yeni kopyası ücretsizdir. Bu kural haftalık ödüller için de geçerlidir.
 
-## 0.9.2 · Oyuncu rehberi
+## 0.9.3 · Oyuncu rehberi
+
+Oyunu normal bağlantıdan açtığında yapboz adasının göründüğü tanıtım ekranına dokun. Ana menüye geçtiğinde **Benim Dünyam** düğmesi eskisi gibi yerinde. `?deneme=` ile açılan doğrudan ada bağlantıları tanıtımı atlar. Açılışta görünen ada kişisel düzenini değiştirmez.
 
 Ana menüden **Benim Dünyam → Keşfet** yolunu izleyerek hemen adaları gezebilirsin. Kendi adanı düzenlemek ve yayımlamak için Bahar’ın ilk 10 bölümünü bitir. Önceki kayıtlar sayılır. Yıldız veya rozet alt sınırı yoktur.
 
