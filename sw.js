@@ -1,0 +1,4 @@
+const CACHE='adacik-8b1c8a815bfd-root';const FILES=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./icon.png","./app.css","./app.js","./chunk-2E3GHA5N.js","./chunk-42L2LZA7.js"];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('adacik-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return; e.respondWith(caches.open(CACHE).then(async c=>{if(e.request.mode==='navigate'){try{return await fetch(e.request)}catch{return (await c.match('./index.html'))||Response.error();}}const cached=await c.match(e.request);return cached||fetch(e.request);}));});
