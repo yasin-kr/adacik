@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.5.0 · 20 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Kaynak arşivi](ADACIK-v0.5.0.zip)
+**0.6.0 · 20 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Kaynak arşivi](ADACIK-v0.6.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Giriş, sunucu, reklam veya analitik gerekmez. İlerleme aynı tarayıcı ve cihazda saklanır.
 
@@ -9,18 +9,65 @@ Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da
 
 Ana ekranda mavi gökyüzü, iki yapraklı koyu yeşil başlık, tek bir havada asılı ada ve yeşil oyun düğmesi var. İlk çizimdeki açık renkli kayalıklar, çim kenarları, dallı ağaç, taş döşeme, açık renk direkler ve bal rengi köprü yeni modellerle oluşturuldu. Oyun ekranı taş yolu ve bağlantıları rahatça okuyacak biçimde sadeleştirildi. İlk hamlede ışıklı kenar ve kıvrımlı ok yön gösterir.
 
-## 2. Oynanış
+## 2. Oynanış ve ilerleme
 
-- Her ada, kuzey/doğu/güney/batı bağlantıları taşıyan bir modeldir.
-- Dokunma 90° saat yönünde dönüş sağlar. İki komşu uç karşılıklıysa köprü veya akarsu oluşur.
-- Tüm açık uçların eşleşmesi ve tüm adaların tek bir bağlı ağ oluşturması gerekir.
-- 10 bölüm sıralı açılır. Her tema iki bölüm içerir. Su bölümlerinde su kanalları aynı bağlantı kurallarıyla çalışır.
-- Her denemede üç ipucu kullanılabilir. İpucu, hedef yönelimden farklı bir adayı işaretler. Birden fazla döndürme gerekebilir.
-- İpucusuz ve referans çözümden en fazla iki hamle fazlasıyla bitiren üç yıldız alır. Diğer çözümlerde en fazla bir ipucuyla iki yıldız, iki veya üç ipucuyla bir yıldız kazanılır. Referans çözümü tüm olası çözümler arasındaki matematiksel optimum olarak iddia edilmez.
-- Tamamlanmış bölümler koleksiyona girer, tekrar oynanabilir. En iyi hamle ve en iyi yıldız ayrı saklanır.
-- Son oynanan yarım bölüm, hamle ve kullanılan ipuçları yerel depolamaya yazılır. Geri al geçmişi yalnızca açık oturum boyunca saklanır.
+Her dokunuş adanın tamamını saat yönünde 90° döndürür. Karşılıklı uçlar arasında köprü veya su kanalı kurulur. Bütün uçları kapatıp adaların hepsini tek bir ağda birleştir. Süre sınırı yok. Sonuç ekranı adaların üzerini örtmez.
+
+**Bölümler** ekranı önce on dünyayı gösterir. Kilitli kartlarda kalan yıldız sayısı, açık kartlarda tamamlanan bölüm ve o dünyada toplanan yıldızlar görünür. Dünya kartına dokununca devam düğmesi, bölge seçimi ve bir seferde 20 bölüm açılır. Bölge adına dokunarak 100'er bölümlük on bölge arasında geçiş yapılabilir. Oklar ile beş sayfadan sonraki veya önceki bölgeye de geçilir. Her dünya kendi içinde sıralı açılır.
+
+| Dünya | Gerekli toplam yıldız | 1.000 yıldız | 2.000 yıldız | 2.500 yıldız | 3.000 yıldız |
+| --- | ---: | --- | --- | --- | --- |
+| Bahar | Açık | Papatya Patikası | Kır Tavşanı | Yel Değirmeni | Bahar Mührü |
+| Sonbahar | 500 | Kehribar Yapraklar | Kızıl Tilki | Orman Kulübesi | Sonbahar Mührü |
+| Kış | 1.000 | Kırağı Çiçekleri | Yavru Penguen | Buz Evi | Kış Mührü |
+| Sakura | 1.500 | Kiraz Çiçekleri | Benekli Kedi | Sakura Kapısı | Sakura Mührü |
+| Çöl | 2.000 | Vaha Zambakları | Çöl Tilkisi | Göçebe Çadırı | Çöl Mührü |
+| Tropikal | 2.500 | Mercan Çiçekleri | Ada Kaplumbağası | Hasır Kulübe | Tropik Mühür |
+| Büyülü Orman | 3.000 | Işıklı Mantarlar | Minik Kurbağa | Mantar Ev | Büyülü Orman Mührü |
+| Volkan | 3.500 | Kor Kristalleri | Ateş Ejderi | Lav Ocağı | Volkan Mührü |
+| Ay Işığı | 4.000 | Ay Kristalleri | Gece Baykuşu | Yıldız Dürbünü | Ay Işığı Mührü |
+| Gökyüzü Krallığı | 4.500 | Altın Yıldızlar | Ak Güvercin | Bulut Sarayı | Gökyüzü Mührü |
+
+Kilidi açmak yıldız harcatmaz. Örneğin farklı dünyalarda 620 ve 380 yıldız toplamak Kış dünyasını açar. Her dünya en fazla 3.000, bütün oyun 30.000 yıldız verir. Dünya kartındaki görünüm, hayvan, yapı ve mühür o dünyanın kendi yıldızlarına göre sırayla eklenir. Aynı anda yeni dünya, ödül ve bölge kazanılırsa sonuçta hepsi duyurulur.
+
+### Yıldız hesabı
+
+- Hedef, tek çözümün en az kaç saat yönü dokunuşuyla elde edildiğidir. Bu değer bölüm üretilirken doğrulanır.
+- Hedef aşılmadığı sürece üç yıldız görünür. Hedef aşılınca iki yıldız için tanınan pay, hedefin dörtte birinin yukarı yuvarlanmış değeri ile ilk hatalı dönüşün tam çevrim uzunluğundan büyük olanıdır. Bu pay da aşılırsa tek yıldız kalır.
+- Tek çıkış, köşe ve üçlü kavşak aynı yöne dört dokunuşta döner. Düz yol iki dokunuşta, dört yönlü kavşak bir dokunuşta aynı bağlantıya gelir. Örneğin hedef sekiz iken ilk kez düz yolu fazla çevirmek on hamleye kadar, köşeyi fazla çevirmek on iki hamleye kadar iki yıldız verir. Bu pay ilk kez hizayı geçen veya geri alınan ada ile sabitlenir.
+- Her denemede üç ipucu kullanılabilir. İpuçları yıldız ve ustalık rozetini etkilemez. İlk bölümde ücretsiz yönlendirme vardır. İpucu görünürken aynı ipucu için ikinci hak harcanmaz.
+- Üç geri alma hakkı vardır. Geri al, hamle sayısını değiştirmeden önceki ada konumunu geri yükler. Tekrar başlamak ücretsizdir, sayacı ve iki hakkın bakiyesini yeniler. Kişisel rekorlar korunur.
+- Her onuncu bulmacada en az bir kapalı halka bulunur. Hedef hamlede geri almadan bitirerek ustalık rozeti kazanılır. Dünya başına 100 rozet bulunur. Bu isteğe bağlı görev sonraki bölümü engellemez.
+- Aynı bölümün 1, 2, 3, 2 yıldızla bitirilmesi toplama sırasıyla 1, 1, 1, 0 ekler. En az hamle ve en çok yıldız ayrı tutulur.
+
+### Bölgeler
+
+- **Bahar** · İlk Filizler, Papatya Çayırları, Kelebek Vadisi, Çiçekli Tepeler, Saklı Dere, Kuşlar Ormanı, Şelaleler, Gökkuşağı Bahçeleri, Bulutların Üzerinde, Baharın Kalbi
+- **Sonbahar** · Kızıl Yapraklar, Meşe Korusu, Çiyli Mantarlar, Böğürtlen Yolu, Altın Başaklar, Bal Kabağı Tarlası, Göç Vakti, Kehribar Kayaları, Fenerli Patika, Sonbahar Tacı
+- **Kış** · İlk Kar, Çamlık, Kardan Dostlar, Buz Sütunları, Çobanpüskülü, Beyaz Tavşanlar, Kutup Yıldızı, Buz Fenerleri, Kuzey Işıkları, Kristal Saray
+- **Sakura** · Kiraz Tomurcukları, Bambu Patikası, Kırmızı Fenerler, Bülbül Korusu, Nilüfer Göleti, İpek Kanatlar, Mor Salkımlar, Yeşim Taşları, Gün Batımı, Sakura Kapısı
+- **Çöl** · Kum Çiçekleri, Kaktüs Vadisi, Bakır Kayalar, Gizli Pınar, Vaha Kuşları, Çöl Gülleri, Güneş Tapınağı, Yıldızlı Kumlar, Kervan Fenerleri, Kumların Tacı
+- **Tropikal** · Deniz Yıldızları, Mercan Kıyısı, Turkuaz Koy, Amber Çiçekleri, Papağan Adası, İnci Sığlığı, Yengeç Kumsalı, Mor Mercanlar, Altın Sahil, Güneşin Kalbi
+- **Büyülü Orman** · Ay Mantarları, Zümrüt Filizler, Peri Tozu, Işıltılı Kanatlar, Yaban Meyveleri, Yankı Mağarası, Fısıltı Çiçekleri, Ateşböcekleri, Gece Tavşanları, Büyülü Geçit
+- **Volkan** · Kül Tepeleri, Kor Çiçekleri, Obsidyen Geçidi, Sıcak Kaynaklar, Alev Dili, Kızıl Kristaller, Kül Kanatları, Köz Fenerleri, Lav Gölü, Yanardağın Kalbi
+- **Ay Işığı** · Gece Çiçekleri, Gümüş Hilal, Yıldız Tozu, Ay Tavşanı, Ametist Kayaları, Halkalı Gezegen, Kuyruklu Yıldız, Gölgeli Koru, Tutulma, Dolunay
+- **Gökyüzü Krallığı** · Bulut Denizi, Altın Tüyler, Gök Yakutları, Şafak Bahçesi, Güneş Kuşları, Rüzgâr Çanları, Yıldız Bahçesi, Cennet Kapısı, Gök Sarayı, Gökyüzü Tacı
+
+### Kayıt ve uyumluluk
+
+Aynı tarayıcıda her hamle, geri alma ve ipucu kullanımında son durum kaydedilir. Her bölümün yarım denemesi ayrı tutulur. Adaların yönleri, sayaç, ipuçları, geri alma hakları, son üç konum ve yıldız payı geri yüklenir. Ana ekran en son oynanan dünyaya döner. Tamamlanmış bölümden sonra açık sıradaki bölüm, bitmiş dünyadan sonra sıradaki açık ve eksik dünya seçilir. Her dünya kendi devam noktasını da korur.
+
+Kayıt anahtarı adacik-save-v2. Sonuçlar dünya başına ayrı bir kayıt, denemeler bölüm başına ayrı bir kayıt kullanır. 0.5.0 ve öncesinin on bölümü temalarıyla eşleştirilir. Oynanmış veya yarım bırakılmış bir dünyaya erişim, toplam yıldız yeni eşiğin altında olsa bile korunur. Eski anahtar silinmez. Cihaz depolaması kullanılamıyorsa oyuncuya bildirilir ve o oturum boyunca bellekte kalınır. Tarayıcı verilerinin silinmesi veya cihaz değişimi yerel kaydı taşımaz.
 
 ## 3. Neler değişti?
+
+### 0.6.0 · 10 dünya, 100 bölge ve 10.000 bulmaca
+
+- [x] Ana ekrandan indir ve Koleksiyon kaldırıldı. Bölümler, Oyna veya Devam et düğmesinin altında ortalandı. PWA ve çevrimdışı kullanım korundu.
+- [x] Dünya kartları, bölge seçimi, kilit açılma animasyonu, ilerleme çubukları, 40 kademeli dünya ödülü ve 1.000 ustalık görevi eklendi.
+- [x] Beş yeni temada üç boyutlu palmiye, mantarlar, yanardağ, ay kristalleri ve altın ağaç modellendi. Her biri için 12 açı, zemin ve menü önizlemesi üretildi. Bölgeler 100 küçük özgün çizim ve değişen gökyüzü ile ayrışır.
+- [x] Çözüm, tekillik ve tekrarsızlık kontrolleri derleme öncesinde yapılır. Görüntülerin çevrilmiş ve aynalanmış eşleri de elenir. Katalogda 12 bayt başlık ve her bölüm için sekiz bayt bulunur. Yeni yerleşimler yayımlanmadan önce kalıcı kimlikler korunmalıdır.
+- [x] Üç geri alma, cezasız ipucu, hamle hedefi, anlık yıldızlar, en iyi skor, ayrı kayıtlar ve eski sürümden geçiş devreye alındı.
 
 ### 0.5.0 · Bahar uyanıyor
 
@@ -72,6 +119,11 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 | Konum | İçerik |
 | --- | --- |
+| src/catalog.js, public/puzzles-v1.bin, scripts/generate-worlds.mjs | Doğrulanan katalog, çözüm ve üretim |
+| src/progress.js, src/play.js | Puanlama, kalıcı kayıt ve geçiş |
+| src/worlds.jsx, src/worlds.css, src/controls.jsx | Dünyalar, bölgeler ve hamle göstergesi |
+| src/region-art.js, src/regions.js, src/rewards.js | Bölge adları, küçük çizimler ve ödüller |
+| art/new-biomes.cjs, art/new-biomes.py | Yeni temaların model ve görüntü üreticileri |
 | src/main.jsx | React ekranları, dokunma alanları, ses, kayıt ve geçişler |
 | src/feedback.js ve src/sounds.js | Ses motoru, hareket eşleştirmesi, titreşim ve efekt aralıkları |
 | art/bake-audio.mjs, art/turn-sound.mjs, art/wood-sound.mjs | Seslerin üretimi ve paketlenmesi |
@@ -85,7 +137,7 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/scene.js | Görsel yükleme, dönüş, çizim önbelleği ve yaşam döngüsü |
 | src/spring.js, src/blossom.js ve src/spring-animals.js | Bahar geçişi, çiçekler, kuş ve tavşan hareketleri |
 | public/meadow0.webp, public/meadow5.webp ve public/crownbud.webp | Bahar başlangıcındaki çayırlar ve ağaç açıları |
-| src/celebrate.js | Diğer dört temanın bitiş hareketleri |
+| src/celebrate.js | Diğer dokuz temanın bitiş hareketleri |
 | src/style.css | Mobil düzen, yatay ekran ve güvenli ekran kenarları |
 | art/ | Blender model üreticileri, görsel paketleme ve çizim denemeleri |
 | public/ | WebP katmanlar, Nunito ve OFL lisansı, PWA manifesti ve simgeleri |
@@ -94,6 +146,16 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | docs/ | Bu arşivdeki dağıtıma hazır derleme |
 
 ## 5. Kontrol sonuçları
+
+### 0.6.0
+
+- [x] 67 otomatik test geçti. 10.000 bulmacanın tamamında başlangıç, tek çözüm, en az hamle, tekrar kontrolü ve üç mobil ölçüde dokunma alanları sınandı. Hedefler 4–37, ada sayıları 3–15 aralığında.
+- [x] Otomatik oynanışta her 100 bölümde kayıt yeniden açılarak 30.000 yıldıza ve 1.000 rozete ulaşıldı. Dokuz kilit, eski kayıt aktarımı, kayıt alanı hatası, üç geri alma, tekrar oynama ve puan artış farkı sınandı.
+- [x] 120 örnek bulmacada 960 kare, 50 dünya kartı durumu, 100 bölgenin çizimi ve 10 eski bulmacada iki farklı hareket ayarı test edildi. 80 durağan görüntü karşılaştırmasında ortalama kanal farkı sıfırdı.
+- [x] 780 × 956 pikselde ilk iki Bahar finalinin yerel CPU sürelerinin medyanı 7,54 ve 6,75 ms, yüzde 95 değerleri 12,55 ve 11,08 ms oldu. Bazı kareler 16,7 ms'yi aştı. Bunlar fiziksel telefon ölçümü değildir.
+- [x] Katalog 80.012 bayt, ek beş temanın 15 WebP dosyası 228.860 bayt. Üretim toplamı 1.173.895 bayt. 51 dosyalık çevrimdışı önbelleğin kurulumu, sürüm geçişi, katalog ve görseller doğrulandı.
+
+### Daha önceki sürümler
 
 - [x] 37 otomatik test geçti. Beş Bahar testi tema ayrımını, köprü zamanlamasını, hızlı hamleleri, yeşilliğin yayılışını ve farklı ekranlarda yerleşimi doğruladı. 22 test 10 bölümün çözülebilirliğini, ipuçlarını, döndürmeyi, bağlantı uçlarını, 6 farklı alan ölçüsündeki dokunma hedeflerini ve piksel sınırını kapsar. 10 test ham ses düzeylerini, kalas zamanlamalarını ve benzetilmiş ses, saat ve titreşim arabirimleriyle hızlı dokunuşları, iptalleri, ayrı ayarları ve azaltılmış hareketi kapsar.
 - [x] Her Bahar bölümünde bir yatay ve bir dikey bitiş olmak üzere 314 kare ölçüldü. Animasyon ortasında yeniden boyutlandırma, hareket azaltma, tekrar başlama ve geçici çizim alanlarının temizliği kontrol edildi. 780 × 956 pikselde iki yerel CPU ölçümünde İlk Köprü medyanı 7,66–7,68 ms, Yeşil Vadi medyanı 6,03–6,58 ms oldu. Bazı karelerde 16,7 ms aşıldı ve en uzun ölçüm 217,56 ms oldu. Fiziksel cihazda ölçüm bekliyor.
@@ -109,12 +171,23 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 ## 6. Sıradaki işler
 
+### Benim Dünyam · Gelecek sürüm
+
+- [ ] Oyuncunun tamamladığı bölümlerle büyüyen kişisel takımadayı kur. Bahar'da çiçekler ve tavşanlar, Sonbahar'da turuncu ağaçlar, Kış'ta karlı dağlar yer alsın.
+- [ ] Adaları köprülerle birleştir. Parmakla döndürme ve iki parmakla yakınlaştırmayı destekle. Dünya ödüllerinden açılan görünümler, hayvanlar ve 2.500 yıldızlık yapılar burada kullanılabilsin.
+- [ ] Her bölüm için ayrı bir ağır sahne çizmeden, yakınlığa göre ayrıntı ve yalnız görünür adaların çizimini uygula.
+
+### Kayıt ve cihaz denemeleri
+
+- [ ] İsteğe bağlı cihazlar arası bulut kaydını değerlendir. Çevrimdışı kayıt ve en iyi yıldızı koruma kuralını sürdür.
+- [ ] Ödüllü reklam veya ipucu satın almayı ileride ayrı değerlendir. 0.6.0'da ödeme, reklam ve takip yoktur.
+
 Öncelikle Bahar geçişini telefonda iki yönde kontrol et. İlk Köprü'de sol üst adaya üç kez, ardından sağ alt adaya bir kez dokununca tavşan dikey köprüyü kullanır. Yeniden oyna ile sağ alttan başla, sonra sol üst adayı üç kez döndür. Bu kez tavşan yatay köprüyü kullanmalı. Yeşil Vadi'de başka bir köprü en son kurulduğunda da aynı davranışı ve ekran yönü değişimini doğrula.
 
 1. iPhone Safari ve Android Chrome üzerinde hoparlör, kulaklık, sessiz mod ve arka plandan dönüşü dene. Titreşimi açık ve kapalı test et. İlk bölümde sol üst adaya üç defa dokun, köprü kurulduktan sonra geri al. Android'de son tahtanın titreşimini, iPhone'da dokunma anını kontrol et. Ana ekrana ekleme, uçak modunda ikinci açılış ve dikey/yatay geçişleri de dene.
 2. Orta ve düşük donanımda özellikle 10. bölümde hızlı arka arkaya hamlelerde kare süresi, giriş gecikmesi, bellek ve pil tüketimini ölç. Fiziksel cihaz ölçümü henüz yapılmadı.
 3. Yüksek kontrast ve ekran okuyucu ile yön bilgisini iyileştir. Gerçek kullanıcılarla ilk bölümün anlaşılırlığını dene.
-4. Yeni bölümler, günlük bulmaca, çözülmüş dünya önizlemeleri ve özgün ortam seslerini değerlendir.
+4. İlk 500 yıldıza ulaşma süresini oyuncularla dene. Zorluk eğrisini ve isteğe bağlı görevleri geri bildirimle değerlendir.
 5. PWA testlerinden sonra mağaza gereksinimlerine göre Android ve iOS paketleme, imzalama ve fiziksel cihaz denemeleri planla. APK veya IPA üretilmedi.
 
 ## 7. Çalıştırma ve yayın
@@ -123,6 +196,7 @@ Arşivdeki `adacik/` klasöründe Node.js 24 ile çalıştırılır.
 
 ```sh
 npm install
+npm run generate
 npm test
 npm run build
 node scripts/check-offline.mjs
@@ -146,6 +220,8 @@ blender -b -t 3 --factory-startup -P art/ground.py
 blender -b -t 3 --factory-startup -P art/trees.py -- hero 0 1 2 3 4
 blender -b -t 3 --factory-startup -P art/bridges.py -- hero x y
 npm run bake --prefix art
+node art/new-biomes.cjs
+node art/world-check.cjs
 node art/check.cjs
 node art/exercise.cjs
 node art/spring-check.cjs

@@ -1,29 +1,27 @@
 # Adacık
 
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [Proje rehberi ve yapılacaklar](ADACIK-PROJE-REHBERI.md) · [0.5.0 kaynak arşivi](ADACIK-v0.5.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Proje rehberi ve yapılacaklar](ADACIK-PROJE-REHBERI.md) · [0.6.0 kaynak arşivi](ADACIK-v0.6.0.zip)
 
-Yüzen adalara dokun, taş yolları ve dereleri birleştir. Beş temaya yayılan on bölüm, yerel kayıt ve çevrimdışı oynama desteği olan bir mobil web bulmacası.
+Adalara dokun, yolları ve su kanallarını birbirine bağla. Son bağlantıyı kurunca küçük dünyan canlansın. Adacık tek elle oynanan, süre sınırı olmayan bir mobil bulmaca oyunu.
 
-## 0.5.0 · Bahar uyanıyor
+## 0.6.0 · On dünya
 
-İlk Köprü ve Yeşil Vadi'de çayırlar sarı, ağaçlar yeni tomurcuklanmış. Son köprü kurulduğunda iki kıyıdan başlayan yeşillik diğer adalara yayılır. Çiçekler açar, kuşlar havalanır ve tavşan yeni köprüden karşıya geçer. Sonuç ve sonraki bölüm düğmesi adaları açıkta bırakır. Yeniden oyna düğmesiyle farklı bir köprüyü en sona bırakabilirsin.
-
-## Ses ve dokunuş
-
-Ada dönerken taş ve toprak sürtünür, köprü kurulurken kalaslar tek tek yerine oturur. Su kanallarında hafif bir akış duyulur. Ses ve desteklenen cihazlarda titreşim, ana menü ve oyun ekranının sağ üstünden ayrı ayrı yönetilir. iPhone'da doğrudan ada dokunuşu için sistemin tek dokunuş geri bildirimi kullanılır. Köprünün kapanış titreşimi Vibration API gerektirir.
-
-## Görünüm
-
-Ada hafifçe yükselir ve kayalığı, çimi, yolları ve ağaçlarıyla birlikte döner. Köprüler iki uçtan ortaya doğru kurulur. Hızlı dokunuşlar ve hareketi azaltma ayarı desteklenir. Blender modelleri, küçük doku dosyaları ve Canvas 2D birlikte kullanılır. WebGL gerekmez.
+- 10 dünya, 100 bölge ve 10.000 farklı bulmaca var. Bahar açık başlar. Toplamda her 500 yıldızla bir dünya daha açılır. Yıldızlar harcanmaz.
+- Her dokunuş adayı saat yönünde 90° döndürür. Hedef, geçerli en kısa çözümdür. Yıldızlar hamle sayacının yanında anlık güncellenir. Her bölümün en iyi yıldızı toplamda bir kez sayılır.
+- Her denemede üç ipucu ve üç geri alma hakkı var. İpucu yıldız götürmez. Geri almak sayacı azaltmaz. Yeniden başlatma ücretsiz ve sınırsızdır.
+- Her onuncu bölümde hedefi yakalayarak ustalık rozeti kazan. Bir dünyada 1.000, 2.000, 2.500 ve 3.000 yıldıza ulaştığında dünya kartına yeni ayrıntılar eklenir.
+- Devam et aynı cihaz ve tarayıcıdaki son kaydı açar. Çevrimdışı oynamak için önce oyunun ve önbelleğin internet bağlantısıyla yüklenmesi gerekir.
 
 ## Geliştirme
 
-GitHub Pages doğrudan bu deponun kökünden yayımlanıyor. React kaynakları, model ve ses üreticileri, hazır dosyalar, lisanslar, testler ve derlenmiş sürüm [ADACIK-v0.5.0.zip](ADACIK-v0.5.0.zip) içinde. Arşivi çıkarıp `adacik` dizininde çalıştır.
+GitHub Pages deponun kökünden yayımlanır. React kaynakları, katalog üreticisi, görsellerin ve seslerin üretim araçları, testler, hazır dosyalar ve lisanslar [ADACIK-v0.6.0.zip](ADACIK-v0.6.0.zip) içinde. Arşivi çıkardıktan sonra Node.js 24 ile `adacik` klasöründe çalıştır.
 
 ```sh
 npm install
 npm test
-npm run dev
+npm run build
+node scripts/check-offline.mjs
+npm run preview
 ```
 
-Yayın ve cihaz testleri için [proje rehberine](ADACIK-PROJE-REHBERI.md) bak.
+Hazır katalog 80.012 bayttır. Yeniden üretmek için `npm run generate` kullanılır. Telefonda yalnız seçilen bölümün sekiz baytlık kaydı açılır. Kayıt uyumluluğu, fiziksel cihaz denemeleri ve gelecekteki Benim Dünyam özelliği [proje rehberinde](ADACIK-PROJE-REHBERI.md) yer alır.
