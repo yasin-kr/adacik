@@ -1,8 +1,20 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.9.3 kaynak arşivi](ADACIK-v0.9.3.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.10.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.10.0.zip)
 
 Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.10.0 · Başarımlar, günlük görevler ve dekorlar
+
+[Çiçekli köyde dekor panelini dene](https://yasin-kr.github.io/adacik/?deneme=village) ve **Düzenle** düğmesine dokun. Bu örnek kayıtta süreli üç ödülün nasıl görüneceğini inceleyebilirsin. Kendi adan ve bulmaca ilerlemen değişmez.
+
+**Başarımlar** ekranında bir hedefe dokunarak ödülünü ve ne kadar ilerlediğini gör. Örneğin Bahar’ın ilk 100 bölümünde 200 yıldız Bronz saksıyı, 300 yıldız Altın meşeyi açar. Her kademenin ayrı bir kalıcı dekoru var. Düşük puanlı bir bölüme geri dönüp rekorunu geliştirebilirsin.
+
+**Görevler** ekranında her gün beş görev bulacaksın. Beşini bitirince 7 günlük, pazartesiden pazara yedi günü tamamlayınca ayrıca 30 günlük bir dekor kazanırsın. Haftada bir eksik günü telafi edebilirsin. Sevdiğin ödülü kartından sabitle. Aynı dekoru beşinci kez kazanınca kalıcı olur.
+
+**Benim Dünyam → Düzenle** içinde her dünyaya ait 40 ana model ve 60 ek görünüm var. Böylece 400 model ve 600 görünümü, aynı modelin seçeneklerini tek kartta toplayarak gezebilirsin. Arama kutusuna `meşe` yaz, katman simgesinden görünümlere bak veya kalbe dokunarak birini favorilerine ekle. Görev ve yarışma dekorlarını **Ödüller** sekmesinde bulabilirsin. [Bahar’ın 100 dekoru ve açılma koşulları](benim_dunyam.md#baharın-100-dekoru)
+
+Adanın adını değiştirmek için üstteki isme dokun, yeni adı yaz ve **Kaydet** düğmesine bas. Ada dönerken üç farklı hafif hışırtıdan birini, köprü birleştiğinde yumuşak bir ahşap sesi duyarsın. Bölüm sonunda kazandığın ek yıldızlar ve açtığın yeni dekorlar görünür.
 
 ## 0.9.3 · Yapboz ada
 
@@ -12,7 +24,7 @@ Oyun içinden menüye döndüğünde açılış tekrarlanmaz. Hareketi azaltma t
 
 ## 0.9.2 · Dünya müzikleri
 
-Ada dönerken hafif bir esinti, yerine otururken yumuşak bir ahşap sesi duyarsın. Her dünyanın kendine ait bir bestesi var. İlk dokunuşunla müzik başlar. Aynı dünyada bölüm değiştirirken parça devam eder. Başka bir dünyaya geçtiğinde iki melodi yumuşakça birbirine karışır.
+Her dünyanın kendine ait bir bestesi var. İlk dokunuşunla müzik başlar. Aynı dünyada bölüm değiştirirken parça devam eder. Başka bir dünyaya geçtiğinde iki melodi yumuşakça birbirine karışır.
 
 Ana ekrandaki **nota simgesine** dokun. **Dünya müzikleri** panelinde oklarla on parçayı da dinleyebilirsin. Kilitli dünyaların müzikleri de açık. Paneli kapattığında oyunun müziğine dönersin. Müzik ve efektleri ayrı ayrı %0–100 arasında ayarlayabilir, hoparlör simgesiyle tüm sesleri kapatabilirsin. Tarayıcı bu tercihleri hatırlar.
 
@@ -38,7 +50,7 @@ Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan adını ve dü
 
 ## Geliştirme
 
-[Kaynak arşivini](ADACIK-v0.9.3.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.10.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install
@@ -48,4 +60,4 @@ node scripts/check-offline.mjs
 npm run preview
 ```
 
-Hazır katalog 80.012 bayttır. Yeniden üretmek için `npm run generate` kullanılır. GitHub Pages, `dist/` içeriğini deponun kökünden sunar. Keşfet’in çevrimiçi bölümü ayrı bir hizmettir. [Yayın adımları ve cihaz testleri](ADACIK-PROJE-REHBERI.md) proje rehberinde yer alır.
+Hazır bulmaca kataloğu 80.012 bayttır. Yeniden üretmek için `npm run generate` kullanılır. GitHub Pages, `dist/` içeriğini deponun kökünden sunar. Keşfet’in çevrimiçi bölümü ayrı bir hizmettir. [Yayın adımları ve cihaz testleri](ADACIK-PROJE-REHBERI.md) proje rehberinde yer alır.

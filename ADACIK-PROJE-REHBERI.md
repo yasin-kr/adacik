@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.9.3 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.9.3 kaynak arşivi](ADACIK-v0.9.3.zip)
+**0.10.0 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.10.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.10.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
 
@@ -32,7 +32,7 @@ Yıldızlar harcanmaz. Eşikleri sırayla geçmek gerekir. Bahar'da 1.200 ve Son
 
 **Bölge seçimi** yatay kaydırılan on görselli karttan oluşur. İlk kart 1–100, son kart 901–1.000 aralığıdır. Sisli bir kartın üzerine dokunulduğunda hangi bölümün tamamlanması gerektiği görünür. Seçili kartın altında beş sayfa bulunur. Ekranda her seferinde 20 bulmaca yer alır. Örneğin 347. bölümdeki oyuncu Çiçekli Tepeler'in üçüncü sayfasına döner. Oklar yalnızca açılmış bölgeler arasında geçiş yapar.
 
-Her dünyada 100, 200, …, 900. bölümlerin ilk tamamlanışında son köprü ve canlanma animasyonundan sonra kamera uzaklaşır. Bulutların içinden sıradaki adanın görseli ve adı çıkar. Dokunarak, Geç ile veya Escape tuşuyla atlanabilen geçiş yaklaşık üç saniye sürer. Azaltılmış harekette kısa ve sabit bir görünüm kullanılır. Geçiş bittiğinde sıradaki bölüm başlar. Aynı anda yeni dünya da açılmışsa oyuncu sonuç ekranında dünyayı ya da sıradaki bölümü seçer. 1.000. bölüm dünya finalidir.
+Her dünyada 100, 200, …, 900. bölümlerin ilk tamamlanışında son köprü ve canlanma animasyonundan sonra kamera uzaklaşır. Bulutların içinden sıradaki adanın görseli ve adı çıkar. Dokunarak, Geç ile veya Escape tuşuyla atlanabilen geçiş yaklaşık üç saniye sürer. Azaltılmış harekette kısa ve sabit bir görünüm kullanılır. Geçiş bittiğinde yeni bir ödül yoksa sıradaki bölüm başlar. Yeni bir dekor açılmışsa sonuç ekranında ödül tanıtılır. Aynı anda yeni dünya da açılmışsa oyuncu sonuç ekranında dünyayı ya da sıradaki bölümü seçer. 1.000. bölüm dünya finalidir.
 
 ### Yıldız hesabı
 
@@ -63,9 +63,33 @@ Aynı tarayıcıda her hamle, geri alma ve ipucu kullanımında son durum kayded
 
 Kayıt anahtarı `adacik-save-v3`. Sonuçlar dünya başına, denemeler bölüm başına saklanır. İlk açılışta v2 veya v1 kayıtları sırayla kontrol edilir. Bahar ile geçerli biçimde açılmış dünyaların puanları ve yarım oyunları aktarılır. Erken açılmış bir dünyanın puanı, rozeti ve yarım oyunu etkin kayda girmez. Bu dünya daha sonra açıldığında ilk bölümden başlar. Eski anahtarlar cihazda yedek olarak kalır. Aktarım kesilirse sonraki açılışta yeniden denenir.
 
+0.10.0’da `adacik-hub-v1` başarım ilerlemesini, görülmemiş dekorları ve geçici kopyaların konumlarını, `adacik-missions-v1` takvimi ve süreleri saklar. Önceki kayıtların bölüm rekorları ve yerleşimleri değerlendirilir. Eski kayıttan çıkarılamayan sıralı başarımlar, örneğin art arda üç yıldız alma serisi, bu sürümden itibaren izlenir. [Kişisel ada kayıtları](benim_dunyam.md#güncel-kayıtlar) ayrı tutulur.
+
 Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca bellekte çalışır. Tarayıcı verilerini silmek yerel kayıtları kaldırır. Cihazlar arasında eşitleme henüz yoktur.
 
 ## 3. Neler değişti?
+
+### 0.10.0 · Başarımlar, görevler ve dekorasyonlar
+
+**Oyuncunun izlediği yol**
+
+1. Ana menüdeki **Başarımlar** ekranında devam eden, tamamlanan ve gizli hedefler ayrı görünür. Kademeli bir başarımda her işarete dokunarak o adımın ödülünü inceleyebilirsin. Örneğin **Kusursuz Yüz**, Bahar’ın ilk 100 bölümünde 200, 240, 270, 290 ve 300 yıldızda beş ayrı dekor açar.
+2. **Görevler** ekranındaki beş hedef, 100 seçenek arasından oyuncunun erişebildiği bölümlere ve özelliklere göre belirlenir. Her satırda ilerleme ve tamamlanınca onay işareti görünür. Beş görev 7 günlük bir dekor, aynı haftanın yedi tam günü ayrıca 30 günlük bir dekor kazandırır. Türkiye saatiyle gün 00.00’da, hafta pazartesi başlar. Haftada bir kez bugünün görevlerinden sonra eksik bir gün telafi edilebilir.
+3. Bölüm sonunda ilk denemede üç yıldız kazanan oyuncu **+3 yıldız**, iki yıldızlık rekorunu üçe çıkaran oyuncu **+1 yıldız** görür. Artış yoksa o bölümün en iyi sonucu görünür. Yeni dekorlar sırayla tanıtılır. Karta dokunarak bir sonrakine geçebilirsin. Son köprüdeki ara mesaj kaldırıldı.
+4. **Benim Dünyam → Düzenle** içinde yeni dekorun kartı görünür olduğunda kilit açılma efekti oynar. Ödüller sekmesi en soldadır. Görev süresi, kalıcı sahiplik ilerlemesi ve yarışma ödülleri buradan izlenir. Adanın adını değiştirmek için üstteki isme dokun, en fazla 22 karakter yazıp kaydet. Yerel ad değişikliği galerideki yayını otomatik güncellemez.
+
+**Katalog ve sahiplik**
+
+- On dünyanın her birinde 40 ana model ve bu modeller altında 60 ek görünüm vardır. Toplam 1.000 dünya dekorunun dağılımı dünya başına 50 başlangıç ve yıldız ödülü, 20 rozet ödülü, 10 bölge ödülü ve 20 özel başarımdır. [Bahar’ın 100 dekoru](benim_dunyam.md#baharın-100-dekoru) tek tek listelenmiştir.
+- Tüm dünyalar açıldığında 322 başarım başlığı altında 391 ayrı kalıcı ödül kademesi vardır. Bunların 300’ü dünya kataloğundaki bölge ve başarım dekorlarıdır. Kalan 91’i genel başarımlar, yarışmalar ve ek kademeler için ayrılmıştır. Görev takviminde günlük ödül için 100, haftalık ödül için 52 seçenek vardır.
+- Takvimden kazanılan aynı dekor, her tekrarda kullanım süresi kazanır ve beşincide kalıcı olur. Oyuncu daha önce kazandığı bir dekoru sonraki ödüller için sabitleyebilir. Süresi dolan kopyaların konumları saklanır. Ödülü yeniden kazanıp **Eski yerine koy** seçeneğini kullanarak boş kalan konumlara geri dönebilir.
+- Bölümün gün içindeki en iyi sonucu günlük yıldız görevine katkı verir. Genel yıldız ve dünya kilitleri için bölümün tüm zamanlardaki en iyi sonucu geçerlidir. Deneme dünyası, kişisel adanın ödül sayacını ilerletmez.
+
+**Mobil çizim ve ses**
+
+- Dekorlar model başına tek kartta gruplanır. Arama, favoriler, son 15 kullanım, yeniler, dünya ve kilit durumu seçenekleri koleksiyonu daraltır. Panel bir sayfada en fazla 24 dekor kartı oluşturur. Başarımlar listesi onar satır genişler. Kart çizimleri görünür alana yaklaşınca hazırlanır. Küçük bir ödülü göstermek için yeni bir 3B sahne açılmaz.
+- Ada dönüşünde üç ayrı çimen hışırtısı sırayla çalar. Önceki dönüş sesi hızlı hamlede kısılır. Köprüde tek ahşap temas sesi, titreşimle aynı anda, 460 milisaniyelik birleşmenin yaklaşık 327. milisaniyesinde duyulur. Başlangıçları arasında 48 milisaniyeden az fark olan köprüler tek ses kullanır. Azaltılmış harekette sesin kısa bitiş kısmı çalınır.
+- Çevrimdışı üretilen 41.300 baytlık tek MP3, üç dönüş, dört köprü ve bir bitiş sesi içerir. Dünya besteleri, dört notalı bitiş melodisi, ses ayarları ve titreşim tercihleri korunur.
 
 ### 0.9.3 · Uygulama simgesi ve hareketli açılış
 
@@ -195,12 +219,18 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | --- | --- |
 | src/catalog.js, public/puzzles-v1.bin, scripts/generate-worlds.mjs | Doğrulanan katalog, çözüm ve üretim |
 | src/progress.js, src/play.js | Puanlama, kalıcı kayıt ve geçiş |
+| src/hub.js | Bulmaca, ada, galeri ve görev sonuçlarının işlenmesi, açılmamış bildirimler ve konum kurtarma |
+| src/achievements.js, src/missions.js | Başarım kademeleri, görev takvimi, telafi ve süreli sahiplik |
+| src/Panels.jsx, src/panels.css | Başarımlar ve Görevler ekranları, ilerleme işaretleri ve ödül ayrıntıları |
+| src/PrizeArt.jsx, public/prize-art.webp | Sık kullanılan hedef ve ödül simgeleri |
 | src/worlds.jsx, src/worlds.css, src/controls.jsx | Dünyalar, bölgeler ve hamle göstergesi |
 | src/region-art.js, src/regions.js | Bölge adları ve oyun içi küçük çizimler |
 | src/region-scene.jsx, public/regions-*.webp, public/worlds-07.webp | 10 dünya ve 100 bölge için WebP görselleri |
 | src/discovery.jsx, src/discovery.css | İlk bölge geçişi ve erişilebilir atlama |
 | benim_dunyam.md | Kişisel ada kullanımı, güncel ödüller, ilerideki tasarım ve kontrol listeleri |
 | src/personal/Garden.jsx, gestures.js, model.js | Ada editörü, dokunma, erişim, yerleşim ve kayıt dönüşümü |
+| src/personal/catalogue.js, Inventory.jsx | Dünya dekorları, görünümler, sabit kimlikler, arama ve Ödüller sekmesi |
+| src/personal/DecorIcon.jsx, miniSprite.js, miniature.js | Dekor kartları ve küçük çizimlerin hazırlanması |
 | src/personal/scene.js, population.js, land.js, extension.js, landmarks.js | 3B çizim, yoğunluk, zemin, köprüler ve yeni dekorlar |
 | src/personal/Explore.jsx, examples.js, gallery.js, week.js | Galeri, örnek dünyalar, yayın istemcisi ve hafta hesabı |
 | social/worker.js, social/drizzle/0000_gallery.sql | Keşfet istekleri, oylama, arşiv ve D1 veritabanı şeması |
@@ -210,7 +240,7 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/main.jsx | React ekranları, dokunma alanları, ses, kayıt ve geçişler |
 | src/feedback.js ve src/sounds.js | Ses motoru, hareket eşleştirmesi, titreşim ve efekt aralıkları |
 | art/bake-audio.mjs, art/turn-sound.mjs, art/wood-sound.mjs | Seslerin üretimi ve paketlenmesi |
-| public/adacik-foley-02.mp3 | 24 kHz mono, altı özgün efekt içeren tek dosya |
+| public/adacik-foley-03.mp3 | 24 kHz mono, 64 kbit/sn, sekiz efekt içeren tek dosya |
 | src/music.js, src/music-player.js | Dünya sırası, parça adları, döngüler ve geçişler |
 | src/Tunes.jsx, src/tunes.css | Müzik önizlemesi ve ayrı ses denetimleri |
 | art/score.py, art/bake-music.py | Notalar, eşlikler, çalgı modelleri ve MP3 üretimi |
@@ -233,6 +263,15 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | dist/ | GitHub Pages için üretilen güncel statik dosyalar |
 
 ## 5. Kontrol sonuçları
+
+### 0.10.0
+
+- 134 otomatik test geçti. 10.000 bölümlük ilerleme, tüm dünya dekorlarının elde edilmesi, süre bitimi ve çakışmasız geri yükleme, eski kayıtlar ve farklı haftaların derece sayıları sınandı.
+- Otomatik çizim kontrolleri, yeni 1.211 dekorun 3B geometrisini ve 2B kartlarını kapsar. Ana model sayısı katalogdaki 400 aileyi ifade eder. 600 ek görünüm, bu aileler içindeki farklı biçim ve malzeme seçenekleridir. Yeni çizimler ortak parçalarla üretilir. Önceki 32 nesne de kullanılabilir.
+- Mobil Chromium testlerinde ana menü, animasyonlu açılış, görevler, başarım ayrıntıları, tekrar oynama, kart görünürken kilidin açılması, ad değiştirme ve çevrimdışı dönüş sınandı. Oylama akışı yalıtılmış iki test profiliyle denendi. Kalıcı ada kayıtları, görevler ve kişisel başarımlar tarayıcının yerel depolamasında tutulur. Sunucu haftalık dereceleri saklar.
+- Çevrimdışı paket kurulumu ve güncelleme denetimi `node scripts/check-offline.mjs` ile yapılır. Mobil ekran denemeleri için `scripts/serve.mjs` çalışırken Playwright kurulu ortamda `node art/prizes-check.cjs` ve `node art/inventory-check.cjs` kullanılır.
+- Fiziksel iPhone ve Android cihazlarda uzun oturum, pil, kare hızı, cihaz hoparlöründe ses dengesi ve klavye davranışı ayrıca sınanmalı.
+
 
 ### 0.9.3
 
@@ -301,8 +340,9 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 ### Benim Dünyam · Sıradaki işler
 
 - [ ] Fiziksel iPhone Safari ve Android Chrome'da kalabalık ada, 360° kamera, hızla art arda dekor yerleştirme, ısınma, yerel kayıt ve fotoğraf paylaşımını ölç.
-- [ ] Bahar'ın kalan yıldız ve ustalık ödüllerini, ayrı başarım geçmişini ve açılış bildirimlerini ekle. Yeni dekorları küçük gruplar hâlinde dene.
-- [ ] Hareketli hayvanlar, dokunma tepkileri, özel sesler, serbest köprü yerleştirme ve bağımsız şelale üzerinde çalış.
+- [ ] Sık kullanılan dekorları bulma süresini oyuncularla ölç. 24 kartlık sayfalarda arama, favoriler, görünüm seçimi ve süreli ödüllerin anlaşılmasını değerlendir.
+- [ ] Gün ve hafta değişimini, eksik gün telafisini, süre dolarken açık kalan editörü ve konumları dolmuş dekorların geri yüklenmesini fiziksel cihazlarda dene.
+- [ ] Hayvanların çevreye tepkileri, dokunma hareketleri, su sesleri ve adalar arasında serbest köprü yerleştirme üzerinde çalış.
 - [ ] İçerik bildirme, yayın kurtarma, oy suistimalini sınırlama ve geniş galeriler için sunucuda sayfalama ekle.
 
 ### Kayıt ve cihaz denemeleri
@@ -331,7 +371,15 @@ node scripts/check-offline.mjs
 npm run preview
 ```
 
-`npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi, benim_dunyam.md ve güncel kaynak arşivini aynı sürümle güncelle. Eski dosyaları silmeden önce açık sekmeleri ve önceki sürüme dönüş ihtiyacını dikkate al.
+`npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve `benim_dunyam.md` belgelerini aynı sürümle güncelle.
+
+[ADACIK-v0.10.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.10.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
+
+```sh
+git archive --format=zip --output=ADACIK-v0.10.0.zip HEAD -- . ':(exclude)docs'
+```
+
+Eski dosyaları silmeden önce açık sekmeleri ve önceki sürüme dönüş ihtiyacını dikkate al.
 
 ### Keşfet hizmetinin dağıtımı
 
@@ -341,7 +389,7 @@ npm run preview
 
 MP3 dosyaları arşivde hazırdır. Yeniden üretim için `libmp3lame` içeren FFmpeg gerekir.
 
-- Efektleri `npm run bake:audio` ile üret. Altı efektin başlangıçlarını ve sürelerini `src/sounds.js` belirler.
+- Efektleri `npm run bake:audio` ile üret. Sekiz efektin başlangıçlarını ve sürelerini `src/sounds.js` belirler.
 - Müzikleri üretmek için Python 3, NumPy ve SciPy kur. `npm run bake:music` komutu `python3 -B art/bake-music.py` çalıştırır. Yalnızca Sakura’yı üretmek için `npm run bake:music -- 4` kullan. Beste adı veya süresi değişirse `src/music.js` dosyasını da güncelle. MP3’ün iki ucundaki 200’er milisaniyelik pay döngü süresine dahil edilmez.
 - Ardından `npm test`, `npm run build` ve `node scripts/check-offline.mjs` çalıştır. Dosya adını değiştirirsen eski sürümü kullanan sekmeleri dikkate al. `node scripts/demo.mjs` ile üretilen tek dosyalık HTML örneği yalnızca efektleri içerir.
 

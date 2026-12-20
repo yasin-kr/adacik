@@ -1,17 +1,34 @@
 # Adacık · Benim Dünyam
 
-**0.9.3 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
-[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/)
+**0.10.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
+[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.10.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.10.0.zip)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
-> **Bir kez kazan, istediğin kadar yerleştir.** Yıldızlar, ustalık rozetleri ve haftalık dereceler kullanım hakkı açar. Aynı dekorun her yeni kopyası ücretsizdir. Bu kural haftalık ödüller için de geçerlidir.
+> **Bir dekoru ücretsiz çoğaltabilirsin.** Yıldızlar, ustalık rozetleri, başarımlar ve haftalık yarışma dereceleri kalıcı kullanım hakkı açar. Günlük ve haftalık görev dekorlarını süreleri boyunca aynı şekilde çoğaltabilirsin. Beşinci kazanımda onlar da kalıcı olur.
 
-## 0.9.3 · Oyuncu rehberi
+## 0.10.0 · Oyuncu rehberi
 
 Oyunu normal bağlantıdan açtığında yapboz adasının göründüğü tanıtım ekranına dokun. Ana menüye geçtiğinde **Benim Dünyam** düğmesi eskisi gibi yerinde. `?deneme=` ile açılan doğrudan ada bağlantıları tanıtımı atlar. Açılışta görünen ada kişisel düzenini değiştirmez.
 
 Ana menüden **Benim Dünyam → Keşfet** yolunu izleyerek hemen adaları gezebilirsin. Kendi adanı düzenlemek ve yayımlamak için Bahar’ın ilk 10 bölümünü bitir. Önceki kayıtlar sayılır. Yıldız veya rozet alt sınırı yoktur.
+
+### Adanın adını değiştir
+
+Kendi dünyanda üstteki ada adına veya yanındaki kaleme dokun. **Adanın adı** alanına en fazla 22 karakter yaz ve **Kaydet** düğmesine dokun. Düzenleme kilidi açık olmasa da ismi kaydedebilirsin. Başkasının adasını ziyaret ederken isim değiştirilemez. Adanı daha önce yayımladıysan yeni adın galeride görünmesi için **Yayınım → Yayını güncelle** yolunu izle.
+
+### Dört ekranı kullanma
+
+| Ekran | Nereden açılır? | Ne yapabilirsin? |
+| --- | --- | --- |
+| Ana menü | Açılış ekranına dokun | Görev sayacını ve bekleyen ödül işaretlerini sağda gör. |
+| Başarımlar | Ana menü | Devam eden, tamamlanan veya gizli hedefleri gör. Bir kademeye dokunarak ödülünü incele. |
+| Görevler | Ana menü | Günün beş görevini, haftanın yedi gününü, telafi hakkını ve ödüllerini izle. |
+| Dekorasyonlar | Benim Dünyam → Düzenle | Arama yap, bir modelin farklı görünümlerini incele ve favorilerine ekle. |
+
+**Ödüller** dekorasyon panelinin ilk sekmesidir. Süreli, kalıcı ve yarışma ödüllerini ayrı incele. Süresi devam eden dekoru yerleştir veya eski yerine koy.
+
+Bölümü bitirdiğinde kazandığın ek yıldızlar ve yeni dekorların görünür. Örneğin 99 Bahar yıldızından 102’ye çıktığında **+3 yıldız** ve **Meşe** ödülünü görürsün. **Düzenle → Doğa → Ağaçlar** altında Meşe kartı ekrana geldiğinde kilit açılır. O kartı görmeden paneli kapatırsan bildirim bekler. Yeni dekorları **Filtreler → Yeni** ile de bulabilirsin.
 
 ### Adanın müziği
 
@@ -49,7 +66,18 @@ Büyüme kademelerini **tüm açık dünyaların toplam yıldızı** belirler. B
 
 Tarayıcı WebGL 2 sunuyorsa adaları 3B olarak görürsün. Destek yoksa veya çizim bağlantısı kesilirse oyun aynı modellerden hazırlanmış 2B görünüme geçer. İki görünüm de aynı ada kaydını kullanır. Dokuz adayı büyütebilir, dekorları taşıyabilir, dünyayı çevirebilir, ziyaret edebilir ve fotoğraf çekebilirsin. Hafif görünümde nesneler önceden çizilmiş yönlerden gösterilir. Hareketli ayrıntılar, gölgeler ve su efektleri daha sadedir.
 
-### Mevcut 32 dekor
+### 400 ana model ve 600 ek görünüm
+
+Her dünyada **40 ana model ve 60 ek görünüm** bulunur. Dünya kataloğundaki 1.000 seçeneğin dışında genel başarım, yarışma ve görev ödülleri de vardır. Kategori görünümü aynı modelin seçeneklerini tek kartta toplar. Örneğin Bahar’da **Meşe**, **Salkım söğüt** ve **Altın meşe** aynı karttan açılır. Bir görünümü kazanmak diğerlerinin koşulunu değiştirmez.
+
+1. **Düzenle** panelini üst kenarından yukarı sürükle. Küçük, yarım veya geniş görünüm kullanabilirsin.
+2. Kartın katman simgesine dokunup modelin görünümlerini incele. Kilitli olana dokunduğunda açılış koşulunu görürsün.
+3. **Dekor ara** alanında ad, kategori, alt grup veya dünya arat. Türkçe karakterler olmadan da arayabilirsin. Örneğin `mese` araması Meşe ve Altın meşe sonuçlarını getirir.
+4. Bir kartın kalbine dokunarak o görünümü favorile. **Filtreler** içinden dünya ve kilit durumunu seçebilir, son kullandığın 15 dekoru açabilirsin. Bu favoriler Keşfet’teki oylarını etkilemez.
+5. Dekoru seçip yerleştireceğin yere dokun. Sonraki kopyalar için yıldız, rozet veya ek görev gerekmez.
+
+<details>
+<summary>0.9.3’teki 32 dekor ve eski kayıtların kapsamı</summary>
 
 | Koşul | Açılan dekorlar |
 | --- | --- |
@@ -63,13 +91,15 @@ Tarayıcı WebGL 2 sunuyorsa adaları 3B olarak görürsün. Destek yoksa veya �
 | Büyülü Orman ve Gökyüzü Krallığı | Büyülü Orman’da mantar ve Rüya ağacı, Gökyüzü Krallığı’nda şato |
 | Haftalık birincilik, ikincilik, üçüncülük | Sırasıyla Altın ağaç, Gümüş şelale ve Bronz aslan |
 
+</details>
+
 ### Kamera ve fotoğraf
 
 Tek parmakla döndür, iki parmakla veya fare tekerleğiyle yakınlaş. Çift dokunarak açıyı sıfırla. Gün doğumu, öğle, gün batımı, gece ve otomatik aydınlatma tüm takımadayı etkiler. Otomatik seçim cihazın yerel saatine göre 06.00’da gün doğumuna, 09.00’da öğleye, 17.00’de gün batımına ve 20.00’de geceye geçer. Fotoğraf modundaki ışık denemesi çıkışta geri alınır. Göz simgesi araçları gizler. Sahneye dokunarak araçları geri getirebilirsin.
 
 PNG boyutları dikeyde 900 × 1.600, karede 1.200 × 1.200 ve yatayda 1.600 × 900 pikseldir. Ada adı ve Adacık yazısı ayrı seçilir. Dosya paylaşımı destekleyen cihazlarda sistem paylaşım menüsü açılır. İndirme seçeneği de vardır. Fotoğraf çekmek veya paylaşmak adanı Keşfet’e yüklemez.
 
-> **Tasarım notu** · Aşağıdaki bölümler güncel davranışları ve sonraki sürümlerin tasarımını birlikte saklar. Bu sürümdeki dekorlar yukarıdaki 32 öğeyle sınırlıdır. Özel başarımlar, tam rozet serisi, hayvan etkileşimleri, bağımsız şelale ve elle köprü kurma hâlâ tasarım aşamasındadır.
+> **Tasarım notu** · Güncel ödüller [Bahar’ın 100 dekoru](#baharın-100-dekoru) bölümünde. Eski öneriler, ilerideki etkileşimler ve henüz yapılmamış fiziksel cihaz kontrolleri ayrıca işaretlenmiştir.
 
 ## 1. İlk ziyaret ve kişisel takımada
 
@@ -81,9 +111,9 @@ Ana menüde giriş her zaman görünür. **İlk 10 bölümü bitiren oyuncu kend
 4. Kazandığı dekorları aşağıdaki panelden alıp yerleştirir. Geçerli yerleşimden sonra kısa bir ses ve hafif titreşim hisseder.
 5. Zamanla ana adanın yüzeyini genişletir, küçük yan adalar ekler ve aralarına köprüler kurar. Bir adayı orman, bir başkasını köy, diğerini şelaleli bir bahçe yapabilir.
 
-İlk 10 bölümü birer yıldızla bitiren oyuncunun da yerleştirecek bir şeyi olmalı. İlk bölüm için planlanan **Küçük taş köprü** için ana adada küçük bir dere geçişi veya iki kıyı arasına yerleştirme önizlemesi tasarlanabilir. Başlangıç ağacını taşımak ve çoğaltmak ilk yerleştirmeyi öğretmenin başka bir yolu.
+İlk 10 bölümü birer yıldızla bitiren oyuncunun bile fidan, kaya, Sarı karahindiba ve **İlk Köprüm** başarımından gelen Mini taş köprü gibi seçenekleri olur. Dekor olarak yerleştirilen köprüler adaların arasındaki otomatik bağlantıları değiştirmez.
 
-**Huzur ilkesi.** Enerji, inşa bekleme süresi, bozulan dekorasyon, acıkan hayvan veya günlük giriş cezası yok. Bir ay ara veren oyuncu da son kaydettiği düzeni bulur.
+**Huzur ilkesi.** Enerji, inşa bekleme süresi, acıkan hayvan veya günlük giriş cezası yok. Uzun bir aradan sonra kalıcı dekorların aynı yerde durur. Süresi biten görev dekorlarının konumları yeniden kazanana kadar saklanır.
 
 ## 2. Dünyalar, bölgeler ve temalar
 
@@ -117,7 +147,109 @@ Temayı değiştirmek yerleşimi korur. Oyuncu Kış'ta Sakura ağacı, Bahar'da
 
 Yıldız her bölümün en iyi sonucundan hesaplanır. Bir bölüm sırasıyla 1, 2, 3 ve 2 yıldızla bitirildiğinde toplam artışlar 1, 1, 1 ve 0 olur. Bir eşik geçildiğinde ödül otomatik açılır. 599 yıldızdan 602'ye geçen oyuncu 600 yıldızlık kır evini alır. Kazanılan dekoru kullanmak, kaldırmak veya çoğaltmak puanı değiştirmez.
 
-### Bahar için ilk ödül taslağı
+### Bahar’ın 100 dekoru
+
+Aşağıdaki sıra katalog kimliklerini izler. **1–50** başlangıç ve yıldızlarla, **51–70** ustalık rozetleriyle, **71–80** bölge hedefleriyle, **81–100** diğer başarımlarla açılır. Her öğe bir model veya o modelin ayrı kazanılan görünümüdür.
+
+#### Başlangıç ve yıldızlar
+
+| No. | Bahar yıldızı | Dekor | No. | Bahar yıldızı | Dekor |
+| ---: | ---: | --- | ---: | ---: | --- |
+| 1 | Başlangıç | Fidan | 26 | 825 | Arı kovanı ve arılar |
+| 2 | Başlangıç | Kaya | 27 | 900 | Kuyu |
+| 3 | 10 | Sarı karahindiba | 28 | 950 | Ahşap kamelya |
+| 4 | 25 | Papatya | 29 | 1.000 | Sarmaşıklı ahşap köprü |
+| 5 | 50 | Çit | 30 | 1.100 | Meyve satış tezgâhı |
+| 6 | 75 | Lavanta kümesi | 31 | 1.200 | Değirmen |
+| 7 | 100 | Meşe | 32 | 1.300 | Salkım söğüt |
+| 8 | 125 | Kırmızı lale bahçesi | 33 | 1.400 | Taş çeşme |
+| 9 | 150 | Patika | 34 | 1.500 | Saat kulesi |
+| 10 | 175 | Kuş banyosu | 35 | 1.500 | Doğal şelale |
+| 11 | 200 | Bank | 36 | 1.600 | Yavru ördek ailesi |
+| 12 | 200 | Buğday | 37 | 1.700 | Cam çiçek serası |
+| 13 | 225 | Gül kemeri | 38 | 1.800 | Geyik ailesi |
+| 14 | 250 | Elma ağacı | 39 | 1.900 | Küçük ahşap kayık |
+| 15 | 275 | Piknik örtüsü ve sepeti | 40 | 2.000 | Büyük ağaç evi |
+| 16 | 300 | Gölet | 41 | 2.100 | Gelincik tarlası |
+| 17 | 300 | Dere | 42 | 2.200 | Mor salkımlı pergola |
+| 18 | 350 | Nilüfer kümesi | 43 | 2.300 | Beyaz kuğu çifti |
+| 19 | 400 | Tavşan | 44 | 2.400 | Çiçeklerle kaplı malikâne |
+| 20 | 450 | Çiçekli el arabası | 45 | 2.500 | Kelebek bahçesi |
+| 21 | 500 | Leylak ağacı | 46 | 2.600 | Kır düğünü alanı |
+| 22 | 550 | Dere geçiş taşları | 47 | 2.700 | Kristal kaynak suyu |
+| 23 | 600 | Kır evi | 48 | 2.800 | Gizli çiçek bahçesi |
+| 24 | 675 | Çiçek yetiştirme tezgâhı | 49 | 2.900 | Gökyüzü botanik bahçesi |
+| 25 | 750 | Çiçekli salıncak | 50 | 3.000 | Hayat Ağacı |
+
+Ayrıca 500 Bahar yıldızı Sonbahar dünyasını, 1.000 Bahar yıldızı sekiz yan ada eklemeyi açar. Arazi büyümesinde tüm açık dünyaların yıldızları birlikte sayılır. Örneğin 1.500 Bahar yıldızı hem Saat kulesini hem Doğal şelaleyi verir.
+
+#### Ustalık rozetleri
+
+| No. | Rozet | Dekor | No. | Rozet | Dekor |
+| ---: | ---: | --- | ---: | ---: | --- |
+| 51 | 1 | Kelebek | 61 | 40 | Su değirmeni |
+| 52 | 3 | Uçan uğur böcekleri | 62 | 45 | Mavi kuş sürüsü |
+| 53 | 5 | Yavrulu kuş yuvası | 63 | 50 | Beyaz geyik |
+| 54 | 7 | Rüzgâr çanı | 64 | 55 | Işıldayan çiçekler |
+| 55 | 10 | Açılıp kapanan çiçekler | 65 | 60 | Gizemli taş kapı |
+| 56 | 15 | Zıplayan sincap | 66 | 65 | Bahar yağmuru |
+| 57 | 20 | Ateşböcekleri | 67 | 75 | Gökyüzü sarmaşığı |
+| 58 | 25 | Uçuşan karahindiba tohumları | 68 | 85 | Uçan çiçek adası |
+| 59 | 30 | Sallanan hamak | 69 | 90 | Altın şelale |
+| 60 | 35 | Balık havuzu | 70 | 100 | Bahar Tapınağı |
+
+#### Bölgeler
+
+Her satır için yalnızca belirtilen 100 bölümden **240 yıldız** topla. İlk Filizler ödülü aynı zamanda Kusursuz Yüz’ün ikinci kademesidir.
+
+| No. | Bölge | Bölümler | Dekor |
+| ---: | --- | ---: | --- |
+| 71 | İlk Filizler | 1–100 | Filiz heykeli |
+| 72 | Papatya Çayırları | 101–200 | Dev papatya |
+| 73 | Kelebek Vadisi | 201–300 | Kelebek kemeri |
+| 74 | Çiçekli Tepeler | 301–400 | Çiçekli tepe |
+| 75 | Saklı Dere | 401–500 | Gizli mağara ve pınar |
+| 76 | Kuşlar Ormanı | 501–600 | Büyük kuş evi |
+| 77 | Şelaleler | 601–700 | Üç katlı şelale |
+| 78 | Gökkuşağı Bahçeleri | 701–800 | Gökkuşağı köprüsü |
+| 79 | Bulutların Üzerinde | 801–900 | Bulut salıncağı |
+| 80 | Baharın Kalbi | 901–1.000 | Baharın kalbi |
+
+#### Diğer Bahar başarımları
+
+Aşağıdaki tabloda gizli başarımların koşulları da bulunduğundan listeyi isteğe bağlı açabilirsin.
+
+<details>
+<summary>81–100 arasındaki koşullar ve ödüller</summary>
+
+| No. | Koşul | Dekor |
+| ---: | --- | --- |
+| 81 | İlk bölümü bitir | Mini taş köprü |
+| 82 | Art arda 10 farklı bölümü üç yıldızla bitir | Altın çiçek |
+| 83 | Bitirdiğin bulmacalarda 500 köprü kur | Asma köprü |
+| 84 | İlk 100 bölümün tümünü bitir | Ahşap anıt |
+| 85 | İlk 100 bölümde 270 yıldız kazan | Yıldız çeşmesi |
+| 86 | İlk 100 bölümde 300 yıldız kazan | Altın meşe |
+| 87 | Bahar temalı adalara 15 bitki yerleştir | Çiçek arabası |
+| 88 | Bahar temalı adalarda 10 farklı bitki modeli kullan | Dev mantar |
+| 89 | Bahar temalı adalarda 5 farklı hayvan modeli kullan | Hayvan kulübesi |
+| 90 | Bahar temalı adalara 25 dekor yerleştir | Mimari heykel |
+| 91 | Bahar temalı adalara 100 dekor yerleştir | Taş kemerli giriş |
+| 92 | Bahar temalı adanın 10 fotoğrafını çek | Manzara terası |
+| 93 | Bahar temalı adalara gece görünümünde 10 dekor yerleştir | Ay çiçeği |
+| 94 | Bahar temalı bir yan ada edin | İskele |
+| 95 | Sekiz yan adada da Bahar temasını kullan | Deniz feneri |
+| 96 | 500 farklı bölümü bitir | Sıcak hava balonu |
+| 97 | 500 farklı bölümü üç yıldızla bitir | Kristal çardak |
+| 98 | 1.000 bölümün tümünü bitir | Bahar sarayı |
+| 99 | 2.900 yıldız kazan | Altın kanatlı at |
+| 100 | 3.000 yıldız ve 100 ustalık rozeti kazan | Bahar ejderhası |
+
+</details>
+
+<details>
+<summary>Bahar için ilk ödül taslağı · tasarım geçmişi</summary>
+
 
 Bu çizelge uzun vadeli fikirleri korur. Güncel sürümde 1.000 Bahar yıldızı sekiz yan adayı, 1.500 yıldız saat kulesini açar. Tek seferlik 2.500 yıldız genişlemesinin yerini yukarıdaki dokuz kademeli toplam yıldız sistemi aldı.
 
@@ -146,13 +278,18 @@ Bu çizelge uzun vadeli fikirleri korur. Güncel sürümde 1.000 Bahar yıldız�
 
 500 yıldızdan sonra da önceki dünyaya dönmenin somut bir karşılığı var. Oyuncu Bahar'da tam 500 yıldızla Sonbahar'ı açtığında kır evine 100 yıldız uzakta. Evi kazanıp çoğaltarak köy kurabilir, sonraki hedefi olarak değirmeni seçebilir.
 
-Uzun vadeli hedef, on dünyaya yayılan **yaklaşık 200 tematik yıldız ödülü**. Diğer dokuz dünyanın dekor adları ve görselleri ayrı ayrı tasarlanacak. Son dünyanın ardından yeni bir dünya kilidi olmayacağı için 500 yıldız ödülü ayrıca belirlenecek. Ada genişletmesi arazi kapasitesini artırır, yerleştirilebilir dekorlardan bağımsız olarak kaydedilir.
+İlk planda on dünyaya yayılan **yaklaşık 200 tematik yıldız ödülü**, diğer dokuz dünya için ayrı tasarımlar ve son dünyaya özel bir 500 yıldız ödülü düşünülmüştü. Ada genişletmesi arazi kapasitesini artırır, yerleştirilebilir dekorlardan bağımsız olarak kaydedilir.
+
+</details>
 
 ## 4. Ustalık rozetleri
 
 Her 10. bölümde hedef hamlede, geri alma kullanmadan bitiren oyuncu o bölümün rozetini kazanır. İpucu kullanmak yıldız veya rozet kaybına yol açmaz. İlk denemede kaçan rozet tekrar oynayarak alınabilir. Aynı bölümden ikinci bir rozet kazanılmaz.
 
-Oyunda 1.000 rozet bulunur. Bahar’ın ilk rozeti kelebeği açar. Aşağıdaki on ek ödül ve diğer dünyaların rozet serileri planlanıyor.
+Oyunda 1.000 rozet bulunur. Bahar’ın ilk rozeti kelebeği açar. [Yukarıdaki 20 ödül](#ustalık-rozetleri) her dünya için aynı rozet eşiklerini kullanır. Örneğin 50 Bahar rozetiyle Beyaz geyik kazanırsın. Artık iki adada küçük sürüler kurabilirsin.
+
+<details>
+<summary>İlk 11 rozet ödülü önerisi · tasarım geçmişi</summary>
 
 | Bahar ustalık rozeti | Özel ödül |
 | ---: | --- |
@@ -168,9 +305,30 @@ Oyunda 1.000 rozet bulunur. Bahar’ın ilk rozeti kelebeği açar. Aşağıdaki
 | 90 | Altın şelale |
 | 100 | Efsanevi Bahar Tapınağı |
 
-Oyuncu bir kez **Beyaz geyik** kazandığında iki ayrı adada küçük sürüler kurabilir. Aynı dekoru yeniden yerleştirmek 50 rozet daha gerektirmez.
+</details>
 
-## 5. Gelecekteki katalog kategorileri
+## 5. Dekorasyon kategorileri
+
+Ödüller en soldadır. **Adalar** sekmesi takımadanın büyüme ve tema araçlarını açar. Diğer sekmelerde dekorların alt grupları bulunur.
+
+| Kategori | Örnekler |
+| --- | --- |
+| Ödüller | Süreli görev dekorları, kalıcı ödüller ve haftalık yarışma kupaları |
+| Doğa | Fidan, Meşe, Papatya, Dev mantar |
+| Yapılar | Kır evi, Değirmen, Kuyu |
+| Hayvanlar | Tavşan, Beyaz kuğu çifti, Kelebek |
+| Çiçekler | Sarı karahindiba, Lavanta kümesi, Altın çiçek |
+| Bahçe | Bank, Çit, Çiçekli salıncak |
+| Su | Gölet, Dere, Doğal şelale |
+| Yollar | Patika, Dere geçiş taşları, Mini taş köprü |
+| Aydınlatma | Fener, Yıldız çeşmesi, Ay çiçeği |
+| Atmosfer | Rüzgâr çanı, Bahar yağmuru |
+| Özel | Filiz heykeli, Manzara terası, Bahar ejderhası |
+
+Bir kartı veya adandaki bir dekoru hareket ettirmeden yaklaşık yarım saniye basılı tutarak **Benzer dekorlar** listesini açabilirsin. Aynı gruptaki veya biçimdeki dekorlar birlikte görünür.
+
+<details>
+<summary>Gelecek kategori önerileri · ilk taslak</summary>
 
 | Kategori | İçerik örnekleri |
 | --- | --- |
@@ -187,13 +345,15 @@ Oyuncu bir kez **Beyaz geyik** kazandığında iki ayrı adada küçük sürüle
 
 Her dekor kartında küçük bir önizleme, ad ve kilitliyse koşul yer alır. Örneğin **Ahşap kır evi · Bahar 542 / 600 ⭐**. Açık dekorlar her zaman kullanılabilir. Panelin ilk görünümünde oyuncunun yerleştirebileceği öğelere öncelik verilir.
 
+</details>
+
 ## 6. Yerleştirme ve çoğaltma
 
-**Düzenle** düğmesi ekranın altından kompakt bir panel açar. Ada görünür kalır. İlk sürüklemede nesne, parmağın kapatmayacağı kadar yukarıda görünür. Oyuncu isterse panelden öğe seçip hedef noktaya dokunarak da yerleştirebilir.
+**Düzenle** düğmesi ekranın altından yarım boy bir panel açar. Bir dekor yerleştirdiğinde panel küçülür ve ada görünür kalır. İlk sürüklemede nesne, parmağın kapatmayacağı kadar yukarıda görünür. Oyuncu isterse panelden öğe seçip hedef noktaya dokunarak da yerleştirebilir.
 
 | Hareket | Beklenen sonuç |
 | --- | --- |
-| Basılı tut ve sürükle | Dekor parmağı takip eder. Görünmez ızgara uygun yüzeyi hesaplar. |
+| Karttan adaya sürükle | Dekor parmağı takip eder. Görünmez ızgara uygun yüzeyi hesaplar. |
 | Uygun noktaya getir | Zeminde hafif yeşil bir parlama ve onay işareti görünür. |
 | Dolu veya geçersiz alana getir | Kırmızı bir iz ve engel simgesi görünür. Geçersiz bırakış eski düzeni korur. |
 | Parmağı bırak | Dekor yumuşakça yerine oturur. Ses ve titreşim açıksa kısa bir toprak sesi ve hafif bir dokunuş hissedilir. |
@@ -225,6 +385,8 @@ Değirmen kanatları, kelebekler, gece ışıkları ve ateşböcekleri şu an ç
 
 ## 8. Günün saati
 
+Aydınlatma seçenekleri kullanılabilir. Aşağıdaki kuş ve su sesleri, sonraki sürümler için ortam sesi önerileridir.
+
 | Seçim | Görsel ve işitsel yön |
 | --- | --- |
 | Gün doğumu | Şeftali tonlarında ufuk, hafif sabah sisi ve kuşlar |
@@ -245,7 +407,36 @@ Seçilen zaman, tema ve yerleşim ayrı saklanır. Gece ışıkları açıkken t
 
 Fotoğraf çekmek galeride yayın izni vermez. Paylaşımı iptal etmek fotoğrafı veya ada düzenini bozmaz.
 
-## 10. Planlanan başarımlar
+## 10. Başarımlar ve görevler
+
+### Kalıcı başarımlar
+
+Ana menüde kupa simgesini aç. **Devam eden** sekmesinde bir hedefe veya kademeye dokunarak kalan miktarı ve ödülü görürsün. Tamamlananlar onay işaretiyle ayrılır. **Gizli** sekmesi sürpriz hedefler için kısa bir ipucu verir. Bir kademeye ulaştığında dekorun otomatik açılır.
+
+**Kusursuz Yüz** yalnızca Bahar’ın ilk 100 bölümünün en iyi sonuçlarına bakar. Örneğin 239 yıldızın varsa daha önce iki yıldız aldığın bir bölümü üç yıldızla tamamlamak Filiz heykelini açar. Sonraki bölgelerde kazanılan yıldızlar bu hedefi ilerletmez.
+
+| İlk 100 bölümün yıldızları | 200 | 240 | 270 | 290 | 300 |
+| --- | --- | --- | --- | --- | --- |
+| Ödül | Bronz saksı | Filiz heykeli | Yıldız çeşmesi | Elmas fener | Altın meşe |
+
+**Mimar** için Bahar temalı adalara 25 dekor yerleştir. Aynı dekorun kopyaları sayılır. **Doğa Dostu** için aynı temada 10 farklı bitki modeli gerekir. Üç Meşe ile bir Altın meşe, Mimar için dört yerleşim, Doğa Dostu için tek model sayılır. Mevcut kopyayı taşımak yeni yerleşim kazandırmaz. Dekorun kaldırılması kazanılmış başarımı geri almaz.
+
+**Genel hedefler** dünyalar boyunca sürer. Örneğin Gezgin ile üç dünya açarak Gezgin kulübesini, Adalar Ustası ile 10.000 farklı bölüm tamamlayarak Yüzen sarayı, Yıldız Koleksiyoncusu ile 30.000 yıldız toplayarak Gökyüzü ejderhasını kazanırsın. **Koleksiyoncu** sadece dünya kataloğundan açtığın seçenekleri sayar.
+
+### Görev takvimi ve süreli ödüller
+
+- **Her gün beş görev.** Görev satırına dokununca tam olarak neyin sayıldığını görürsün. Oyun, günlük beşliyi 100 görev seçeneğinden belirler. Kendi adanı düzenlemeye başlamadan önce bulmacalarla ilerleyebilirsin. Ada açıldıktan sonra yerleştirme, tema, fotoğraf veya ziyaret gibi görevler de çıkabilir.
+- **Tekrar oynama.** Günlük yıldız görevi her bölümün o günkü en iyi sonucunu sayar. Bir bölümü bugün iki ve sonra üç yıldızla bitirdiğinde bu göreve toplam üç yıldız eklenir. Daha önce zaten üç yıldızın varsa kalıcı yıldız toplamın aynı kalır. Günlük hamle görevine her tamamlanan farklı bölümden en fazla 10 hamle sayılır.
+- **Yenilenme ve telafi.** Türkiye saatiyle her gün 00.00’da görevler yenilenir. Hafta pazartesi başlar. Bugünkü beş görevi bitirince aynı hafta kaçırdığın ilk günün kalan görevlerini tamamlayabilirsin. Haftada bir gün telafi edilebilir. Yeni hafta başlayınca önceki haftanın telafisi kapanır.
+- **Ödül süreleri.** Beş görevi tamamladığın anda 7 gün kullanabileceğin bir dekor açılır. Pazartesiden pazara yedi günü tamamlayınca ayrıca 30 günlük bir dekor kazanırsın. Ödüller kendiliğinden eklenir. Süre ödülü kazandığın anda başlar. Günlük ödül takviminde 100, haftalık ödül takviminde 52 seçenek vardır.
+- **Sabitleme.** Günlük veya haftalık ödül kartına dokunup daha önce kazandığın bir dekoru sabitle. İlgili takvimde beşinci kazanıma kadar bu dekoru hedeflersin. **Takvimi izle** ile olağan sıraya dönebilirsin. Sabitleme telafi ödülünü değiştirmez.
+- **Kalıcı sahiplik.** Aynı dekoru yeniden kazanmak kalan süresine 7 veya 30 gün ekler. Süre bitmişse yeni süre kazanım anından başlar. Beşinci kazanımda dekor kalıcı olur. **Ödüller** alanında her kazanım için bir onay işareti görünür.
+- **Süre dolduğunda.** Geçici kopyalar adadan kalkar, yerleri ve yönleri saklanır. Aynı dekoru yeniden kazanırsan **Ödüller → Eski yerine koy** boş konumları geri yükler. O yere başka bir dekor koyduysan yeni düzenin korunur.
+
+Haftalık yarışma ve haftalık görev birbirinden bağımsızdır. Görevleri tamamlamak için adanı yayımlaman veya bir yarışmada dereceye girmen gerekmez.
+
+<details>
+<summary>Planlanan ilk başarımlar · tasarım geçmişi</summary>
 
 Bazı başarımlar, oyuncu koşulu keşfedene kadar sürpriz olarak saklanabilir. Kazanılan her ödül, yıldız ve rozet dekorları gibi birden fazla kez yerleştirilebilir.
 
@@ -263,14 +454,16 @@ Bazı başarımlar, oyuncu koşulu keşfedene kadar sürpriz olarak saklanabilir
 
 Önerilen sayım kuralına göre Mimar için 25 yerleşim aynı dekorun kopyalarını içerebilir. Doğa Dostu için 10 farklı bitki türü gerekir. Bir meşe ormanı Mimar'a katkı verir, bitki çeşitliliğine tek tür ekler. Kazanılmış başarım, oyuncu daha sonra adasını yeniden düzenlediğinde korunur.
 
+</details>
+
 ## 11. Ana ekran ve kişiselleştirme
 
-Oyna veya Devam et ana eylem olarak kalır. Altında aynı hizada iki seçenek bulunur.
+Ana menüde **Görevler** simgesi günün ilerlemesini 0/5–5/5 arasında gösterir. **Başarımlar** üzerindeki nokta yeni bir başarıma, **Benim Dünyam** üzerindeki nokta henüz görmediğin bir ödüle işaret eder. Oyna veya Devam et düğmesinin altında iki seçenek bulunur.
 
 - **Bölümler** ile bulmacalara ve keşfedilen dünyalara gidilir.
 - **Benim Dünyam** ile kişisel adaya gidilir. Keşfet’e buradan ulaşılır.
 
-Editör tamamlandığında oyuncunun son kaydettiği adanın küçük bir görüntüsü ana ekrandaki sabit ada görselinin yerini alabilir. Oyuncu daha ada kurmadıysa veya önizleme yüklenemediyse mevcut ada kullanılır. Ana menüyü açmak için tüm dekorlar ve animasyonlar yüklenmez.
+İleride oyuncunun son kaydettiği adanın küçük bir görüntüsü ana ekrandaki sabit ada görselinin yerini alabilir. Oyuncu daha ada kurmadıysa veya önizleme yüklenemediyse mevcut ada kullanılır. Ana menüyü açmak için tüm dekorlar ve animasyonlar yüklenmez.
 
 ## 12. Adaları Keşfet ve haftalık oylama
 
@@ -283,6 +476,16 @@ Editör tamamlandığında oyuncunun son kaydettiği adanın küçük bir görü
 - Eşit oyda son geçerli beğenisine daha önce ulaşan ada öne geçer. Zaman da eşitse ada kimliğine göre sıralanır. Yalnızca oy alan, yayındaki oyuncu adaları dereceye girer.
 - **Şöhretler Salonu** kazananların hafta sonundaki düzenlerini gösterir. Yeni bir düzen yayımlamak arşivdeki görüntüyü değiştirmez. İlk üç derece kalıcı ve ücretsiz çoğaltılabilen dekorlar açar.
 - Bulutköy, Çiçekli, Kirazlı, Gökova, Güz Yeli, Papatya ve Ayaz, Adacık ekibinin örnekleridir. Beğenilebilirler ve **Düzenlemeyi dene** ile ayrı kayıtta düzenlenebilirler. Haftalık yarışmaya katılmazlar. Önceki hafta derece alan kimse yoksa üstte **Adacık örnekleri** başlığı görünür.
+
+### Yarışma başarımları
+
+| Başarım | Derece | Kalıcı dekor |
+| --- | --- | --- |
+| İlk Podyum | İlk üç | Bronz aslan |
+| Zirveye Bir Adım | İlk iki | Gümüş şelale |
+| Haftanın Birincisi | Birincilik | Altın ağaç |
+
+Dereceler birlikte sayılır. İlk kez birinci olduğunda ilk üç ve ilk iki koşulları da sağlanır. Farklı haftalarda yeniden dereceye girmek daha ileri hedefleri açar. **Ödüller → Yarışma** içinde dekorlarını bulabilirsin. Sıralama için galeriye bağlanman gerekir.
 
 ### Yayınını yönet
 
@@ -299,10 +502,13 @@ Oyuncu adaları, oylama ve yayın internet gerektirir. İlk çevrimdışı kurul
 ### Güncel kayıtlar
 
 - `adacik-save-v3` bulmacaları, `adacik-island-v1` kişisel adayı saklar. Ada verisi sürüm 2’ye geçerken eski ad, kamera, temalar ve iki yan adadaki dekorlar korunur. Odak, dokuz ayrı büyüme kademesi ve tema seçimi saklanır. Deneme anahtarları `adacik-island-v1-try-` ile başlar.
+- `adacik-missions-v1` aynı haftanın görevlerini, kısmi ilerlemeyi, telafi hakkını, sabitlenen ödülleri, kazanım sayılarını ve bitiş zamanlarını saklar. Gün ve hafta hesabı cihaz saatini Türkiye saatine göre değerlendirir.
+- `adacik-hub-v1` genel ve temaya göre sayaçları, üç yıldız serilerini, podyum sayılarını, görülmemiş dekorları ve süresi biten kopyaların konumlarını tutar. Önceki adalarda kayıtlı dekorlar ve yan adalar ilk değerlendirmeye girer. Başlangıç fidanı bu sayımdan çıkarılır.
+- Ada kaydının `:favorites` ve `:recent` ekli anahtarlarında favoriler ve son kullanılan 15 dekor saklanır. Her denemenin kendi listesi vardır.
 - `adacik-gallery-device-v1` anonim yayın anahtarını, `adacik-gallery-prizes-v1` kazanılan dereceleri, `adacik-discovery-stars-v1` yer imlerini tutar. Yerel kayıt kapalıyken oylama ve yayın yapılamaz.
 - Yerleşim kayıtları işlem kesinleşince yazılır. Depolama hatasında uyarı görünür ve düzen oturum boyunca bellekte kalır. `npm run build` ve `npm run preview` normal önizlemeyi başlatır. `npm run demo` bağımsız HTML üretir.
 
-### Planlanan kayıt kapsamı
+### Kayıt kapsamı ve sonraki adımlar
 
 | Kayıt | Saklanacak bilgiler |
 | --- | --- |
@@ -313,11 +519,14 @@ Oyuncu adaları, oylama ve yayın internet gerektirir. İlk çevrimdışı kurul
 | Dekor kopyası | Kopyaya özel kimlik, tür kimliği, bağlı ada, yerel konum, yön ve varsa bağlantı noktası. |
 | Önizleme | Son kaydedilen düzenin küçük kapak görseli. Gerektiğinde yeniden oluşturulur. |
 
-Editör ilk açıldığında mevcut geçerli yıldızlar ve rozetler yeniden değerlendirilir. Daha önce eşiği aşan bir oyuncu tekrar bölüm oynamadan haklarını alır. Bölüm geçmişinden kanıtlanabilen başarımlar da aynı şekilde açılır. Mevcut en iyi skorlar, geçmişte hangi sırayla oynandığını her zaman göstermez. Art arda kazanma gibi sıraya bağlı koşullar için ayrı olay kaydı gerekir.
+Oyun açıldığında mevcut geçerli yıldızlar ve rozetler yeniden değerlendirilir. Daha önce eşiği aşan bir oyuncu tekrar bölüm oynamadan haklarını alır. Bölüm geçmişinden kanıtlanabilen başarımlar da aynı şekilde açılır. Mevcut en iyi skorlar, geçmişte hangi sırayla oynandığını her zaman göstermez. Art arda kazanma gibi sıraya bağlı koşullar 0.10.0’dan itibaren ayrıca izlenir.
 
 Yerel kayıt çevrimdışı çalışır. Gelecekte kapak görseli dünya düzeninden ayrı saklanabilir. Bir dekoru taşırken her karede yazmak yerine işlem kesinleşince kayıt alınır. Yetersiz alan veya kayıt hatası açıkça bildirilir. Yeni veri doğrulanmadan önceki sağlam kayıt kaldırılmaz. Tarayıcı verilerinin silinmesi ve cihaz değişimi için gelecekte isteğe bağlı yedekleme değerlendirilebilir.
 
-### 0.9.1 mobil çizim sınırları
+### Mobil çizim sınırları
+
+- **0.10.0** · Dekor paneli 24 kartlık sayfalara ayrılır. Başarımlar önce on ek hedef gösterir, oyuncu istediğinde onar satır ekler. Ödül görselleri ortak bir WebP dosyasından veya görünür alana yaklaşan kartlar için küçük 2B çizimlerden gelir. Açılma efekti, kart görünürken oynar. Sekme arka plandaysa bekler.
+- **0.10.0** · Dönüş ve köprü efektleri cihazda sentezlenmez. Üç hışırtı, dört ahşap birleşme çeşidi ve zafer melodisi tek mono MP3 dosyasındadır. Yeni dekor yerleştirilirken aynı paketteki kısa ahşap temas sesi kullanılır.
 
 - Three.js editörü ana menüden ayrı yüklenir ve WebGL 2 gerektirir. Normal yüzey yaklaşık 1,5 milyon piksel ve 2× piksel oranıyla sınırlanır. Görünen dekor sayısı 110’u aşınca veya genel görünümde dörtten fazla yan ada varsa sınır yaklaşık 990.000 piksel ve 1,65× olur.
 - Tek ada seçildiğinde diğer adaların dekorları çizilmez. 90 ve 240 görünür dekor aşıldığında uygun modellerin ayrıntısı iki kademede azaltılır. Aynı geometrinin en az üç sabit kopyası birlikte çizilebilir. Yerleşim ve seçim bilgileri ayrı kalır.
@@ -356,6 +565,11 @@ Yerel kayıt çevrimdışı çalışır. Gelecekte kapak görseli dünya düzeni
 6. **Keşif** · Ekip örnekleri, isteğe bağlı yayın, ziyaretler, beğeniler ve dönemsel içerik.
 
 ### Kabul kontrolleri
+
+- [ ] 99 Bahar yıldızından 102’ye çıkarken **+3 yıldız** ve Meşe ödülünü kontrol et. Düzenleme panelini erken kapatıp açarak kartın kilit efektinin ilk tam görünümde oynadığını doğrula.
+- [ ] Görevlerden birini yarıda bırak. Ertesi gün beş görevi bitir, telafide eksik sayacın korunduğunu ve aynı hafta ikinci bir telafi verilmediğini doğrula.
+- [ ] İki geçici kopyadan birinin yerine yeni dekor koy. İlk ödülü tekrar kazandığında boş konumun geri geldiğini, dolu konumun korunmasını ve beşinci kazanımın kalıcı olmasını doğrula.
+- [ ] Düzenleme kilitliyken ada adını kaydet, yeniden açıp adı doğrula. Keşfet’te ziyaret edilen başka bir oyuncunun adının değiştirilemediğini kontrol et.
 
 - [x] İlk girişte menü görünür. Mevcut oyuncu ilk 10 bölümü geçtiyse düzenleyici açıldığında baştan oynamaz.
 - [x] Bahar 499 yıldızda Sonbahar kilitli, 500 yıldızda açıktır. Bahar 1.200 yıldız olsa bile Sonbahar 499 yıldızdayken Kış açılmaz.
