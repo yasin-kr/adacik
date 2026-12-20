@@ -1,6 +1,6 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.2.0 · 20 Aralık 2026**  
+**0.2.0 · 20 Aralık 2026**
 [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Kaynak arşivi](ADACIK-v0.2.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Giriş, sunucu, reklam veya analitik gerekmez. İlerleme aynı tarayıcı ve cihazda saklanır.
@@ -60,8 +60,9 @@ Ana ekranda mavi gökyüzü, iki yapraklı koyu yeşil başlık, tek bir havada 
 
 - [x] 16 otomatik test geçti. Bunlar 10 bölümün çözülebilirliğini, ipuçlarını, döndürmeyi, bağlantı uçlarını, 6 farklı alan ölçüsündeki dokunma hedeflerini ve piksel sınırını kapsar.
 - [x] 10 bölümde başlangıç, dönüş, birleşmiş durum ve kutlama için 40 Canvas çizimi üretildi. Beklenen animasyon durumu doğrulandı.
+- [x] 464540d dağıtımını GitHub Pages üzerinde denedik. İkinci bölüm önceki sürümdeki tek hamlelik kayıttan açıldı ve 8 hamlede tamamlandı. İlk bölüm 4 hamlede bitti. İki bölüm de üçer yıldız verdi. Yeniden başlama, ipucu ve geri alma kontrol edildi. Sonraki görsel düzeltmede bitki gölgelerini adanın yüzeyiyle sınırladık ve başlık harflerini biraz açtık.
 - [x] Üretim derlemesi ve çevrimdışı kurulum simülasyonu geçti. Önceki Adacık önbelleği temizlenirken aynı alan adındaki diğer uygulamaların kayıtlarının korunduğu kontrol edildi.
-- [x] HTML, JS, CSS, font, lisans, görseller, manifest ve önbellek kodu toplamı 591.487 bayt. Önceki karşılık gelen dosyalar 757.148 bayttı. Yaklaşık %22 azalma. Bu hesap ZIP, proje belgeleri ve geçmiş sürümden kalmış kullanılmayan dosyaları dışarıda bırakır. İlk açılışta ağdan aktarılan sıkıştırılmış veri miktarı farklı olabilir.
+- [x] HTML, JS, CSS, font, lisans, görseller, manifest ve önbellek kodu toplamı 591.549 bayt. Önceki karşılık gelen dosyalar 757.148 bayttı. Yaklaşık %22 azalma. Bu hesap ZIP, proje belgeleri ve geçmiş sürümden kalmış kullanılmayan dosyaları dışarıda bırakır. İlk açılışta ağdan aktarılan sıkıştırılmış veri miktarı farklı olabilir.
 
 ## 6. Sıradaki işler
 

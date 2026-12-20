@@ -1,5 +1,5 @@
-const CACHE = 'adacik-2a88e134f28b7178';
-const FILES = ["./Nunito-OFL.txt","./Nunito.woff","./app-7H37OJ7C.js","./app-Y53O2KKT.css","./bridge-x.webp","./bridge-y.webp","./chunk-JAHOA4ND.js","./chunk-OJZ6SVF2.js","./clouds.webp","./hero.webp","./icon-192.png","./icon-512.png","./icon.png","./index.html","./land0.webp","./land1.webp","./land2.webp","./land3.webp","./land4.webp","./land5.webp","./manifest.webmanifest","./tree0.webp","./tree1.webp","./tree2.webp","./tree3.webp","./tree4.webp"];
+const CACHE = 'adacik-1bb738a19a42ea8a';
+const FILES = ["./Nunito-OFL.txt","./Nunito.woff","./app-7GOFP6MG.css","./app-KAWGLF2V.js","./bridge-x.webp","./bridge-y.webp","./chunk-JAHOA4ND.js","./chunk-VQD3ZVSQ.js","./clouds.webp","./hero.webp","./icon-192.png","./icon-512.png","./icon.png","./index.html","./land0.webp","./land1.webp","./land2.webp","./land3.webp","./land4.webp","./land5.webp","./manifest.webmanifest","./tree0.webp","./tree1.webp","./tree2.webp","./tree3.webp","./tree4.webp"];
 const SCOPE = self.registration.scope;
 const SHELL = new URL('./index.html', SCOPE).href;
 const ASSETS = new Set(FILES.map(path => new URL(path, SCOPE).href));
