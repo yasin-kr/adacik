@@ -1,11 +1,74 @@
 # Adacık · Benim Dünyam
 
-**0.12.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
-[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.12.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip)
+**0.13.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
+[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.13.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
 > **Bir dekoru ücretsiz çoğaltabilirsin.** Yıldızlar, ustalık rozetleri, başarımlar ve haftalık yarışma dereceleri kalıcı kullanım hakkı açar. Günlük ve haftalık görev dekorlarını süreleri boyunca aynı şekilde çoğaltabilirsin. Beşinci kazanımda onlar da kalıcı olur.
+
+<a id="yolculuk"></a>
+
+## 0.13.0 · Ada yolculuğum
+
+[Ada yolculuğum](https://yasin-kr.github.io/adacik/?deneme=yolculuk) · [Filiz’in isteği](https://yasin-kr.github.io/adacik/?deneme=filiz) · [Keşif haritası](https://yasin-kr.github.io/adacik/?deneme=kesif) · [Atlas döndü](https://yasin-kr.github.io/adacik/?deneme=atlas) · [Minik Gökyüzü Ejderhası](https://yasin-kr.github.io/adacik/?deneme=ejderha) · [Adacık Plus](https://yasin-kr.github.io/adacik/?deneme=plus)
+
+**Ana menü → Yolculuk** her oyuncuya açık. Sakinler içindeki Adada yaşam ekranından da ulaşılır. Yolculuk sayacı yalnızca ana oyundaki farklı tamamlanmış bölümleri sayar. Daha iyi bir sonuç yıldızını artırabilir. Durak sayacına aynı bölüm ikinci kez eklenmez. Yeni oyuncular için açılış sırası aşağıda.
+
+| Tamamlanan bölüm | Yeni olanak |
+| ---: | --- |
+| 1 | İlk dekor |
+| 5 | Günlük beş bulmaca görevi ve haftalık ilerleme |
+| 10 | Benim Dünyam’ı düzenleme ve Filiz |
+| 12 | Hediyeler ve posta |
+| 15 | Yol arkadaşlığı ve Filiz’in isteği |
+| 20 | Çınar ve isteği |
+| 25 | Evcil dostlar ve Dost mağazası |
+| 30 | Ev tasarımı, Masal Evleri ve Plus denemesi |
+| 40 | Fındık ve anı albümü |
+| 50 | Adaları keşfet ve ziyaret et |
+| 60 | Atlas, isteği ve ilk keşif rotası |
+| 75 | Gece ışığı ve gece fotoğrafı |
+| 100 | Haftalık yarışma için adanı yayımlama |
+| 150 | Kolye ve atkı |
+| 200 | Birlikte etkinlikler. Bazı etkinlikler için ayrıca üçüncü dostluk seviyesi gerekir. |
+| 300 | Açtığın diğer dünyalardan misafir sakinler |
+| 500 | Minik Gökyüzü Ejderhası |
+| 1.000 | Kalıcı Ustalık anıtı |
+
+Önceki sürümdeki erişim korunur. Örneğin 0.12’de ilk on bölümü bitiren oyuncu eski sakinlerini, evlerini ve dostlarını kullanmaya devam eder. Yeni harita 60 farklı bölüm gerektirir.
+
+### Sakinlerin bulmaca istekleri
+
+**Yolculuk → Dost istekleri** bölümünden portreye dokun veya yatay kaydır. **Birlikte oyna** seçtiğin sakini yol arkadaşı yapar. Tamamladığın ana bölüm o sakin için bir defa sayılır. Daha önce oynadığın bir bölümü istek için tekrar seçebilirsin. Çınar’la önce iki yıldız aldığın bölümü üç yıldıza çıkardığında isteğe sayılır. İpucu serbesttir.
+
+| Sakin | İstek | Kalıcı dekor |
+| --- | --- | --- |
+| Filiz | Birlikte 5 farklı bölümü tamamla | Filiz’in kelebekleri |
+| Çınar | Birlikte 3 farklı bölümü üç yıldızla bitir | Çınar’ın kayığı |
+| Atlas | Birlikte bitirdiğin farklı bölümlerde 10 bağlantı kur | Atlas’ın feneri |
+
+Her istek tek seferliktir. **Ödülleri al** düğmesi dekorla birlikte ilgili sakine 15 dostluk puanı verir. Bir sakinin dostluk puanı 900’ü geçmez. İsteğin hazırsa ana menüde pusulanın yanında işaret görürsün.
+
+### Keşif haritası ve Atlas’ın dönüşü
+
+Haritadaki adayı seçip **Keşfe başla** düğmesine dokun. Tamamlanan son bulmaca sonraki rotayı açar. Bulmaca sayacına dokunarak önceki bir bulmacayı yeniden oynayabilirsin. Her bulmacanın denemesi ayrı tutulur. Kaldığın konum, kullandığın ipuçları, geri alma hakları ve en iyi yıldız sayısı korunur. Keşiflerin ana yıldız toplamına, ustalık rozetlerine ve günlük görevlere etkisi yoktur.
+
+| Rota | Ek bulmaca | Atlas’ın getirdiği dekor |
+| --- | ---: | --- |
+| Çiçek Vadisi | 5 | Vadi kemeri |
+| Gizli Orman | 10 | Sisli orman ağacı |
+| Kristal Mağarası | 15 | Ametist kümesi |
+| Bulut Denizi | 20 | Bulut balonu |
+| Kayıp Krallık | 25 | Kayıp saray |
+
+Bir rotanın ödülü bir defa alınır. Atlas’a 10 dostluk puanı eklenir. Ödül ekranından çıkarsan haritadan tekrar açabilirsin. Dekorları **Benim Dünyam → Düzenle → Ödüller** içinde bulursun. Bu dokuz ek dekor dünya başına 100 seçenek içeren ana katalogdan ayrı tutulur. Her birini boş alana istediğin kadar yerleştirebilirsin.
+
+### Evcil dostlar ve önizlemeler
+
+Mağazada Ay Kedisi, Yıldız Baykuşu, Minik Gökyüzü Ejderhası, Tekboynuz ve Gökyüzü Balinası bulunur. Kalıcı aksesuar için bir dost sahiplenip onu etkinleştir. Seçtiğin görünüm adanda belirir. Kazandığın ejderhayı ücretsiz kullanabilir veya kaldırabilirsin.
+
+Plus denemesiyle üç dostu birlikte gör. Aksesuarlar içinde altın tacı, Masal Evleri’nde farklı ev modellerini dene. Önizlemeyi bitirince kalıcı düzenin korunur. Fiyatlar örnektir. Abonelik, satın alma ve ödüllü reklam bağlantısı yoktur. Geçici denemeler galeriye gönderilmez.
 
 <a id="dostlar"></a>
 
@@ -509,8 +572,8 @@ Ana menüde kupa simgesini aç. **Devam eden** sekmesinde bir hedefe veya kademe
 
 ### Görev takvimi ve süreli ödüller
 
-- **Her gün beş görev.** Görev satırına dokununca tam olarak neyin sayıldığını görürsün. Oyun, günlük beşliyi 100 görev seçeneğinden belirler. Kendi adanı düzenlemeye başlamadan önce bulmacalarla ilerleyebilirsin. Ada açıldıktan sonra yerleştirme, tema, fotoğraf veya ziyaret gibi görevler de çıkabilir.
-- **Tekrar oynama.** Günlük yıldız görevi her bölümün o günkü en iyi sonucunu sayar. Bir bölümü bugün iki ve sonra üç yıldızla bitirdiğinde bu göreve toplam üç yıldız eklenir. Daha önce zaten üç yıldızın varsa kalıcı yıldız toplamın aynı kalır. Günlük hamle görevine her tamamlanan farklı bölümden en fazla 10 hamle sayılır.
+- **Her gün beş görev.** Görev satırına dokununca tam olarak neyin sayıldığını görürsün. Oyun, günlük beşliyi 100 görev seçeneğinden belirler. Beşinci bölümden itibaren tüm görevler ana bulmacalarda ilerler. Dekor yerleştirme, ekim, ziyaret ve fotoğraf şartı yoktur.
+- **Tekrar oynama.** Günlük yıldız görevi her bölümün o günkü en iyi sonucunu sayar. Bir bölümü bugün iki ve sonra üç yıldızla bitirdiğinde bu göreve toplam üç yıldız eklenir. Daha önce zaten üç yıldızın varsa kalıcı yıldız toplamın aynı kalır. Günlük hamle görevine her farklı bölümden hedefi aşmadan en fazla 10 hamle sayılır.
 - **Yenilenme ve telafi.** Türkiye saatiyle her gün 00.00’da görevler yenilenir. Hafta pazartesi başlar. Bugünkü beş görevi bitirince aynı hafta kaçırdığın ilk günün kalan görevlerini tamamlayabilirsin. Haftada bir gün telafi edilebilir. Yeni hafta başlayınca önceki haftanın telafisi kapanır.
 - **Ödül süreleri.** Beş görevi tamamladığın anda 7 gün kullanabileceğin bir dekor açılır. Pazartesiden pazara yedi günü tamamlayınca ayrıca 30 günlük bir dekor kazanırsın. Ödüller kendiliğinden eklenir. Süre ödülü kazandığın anda başlar. Günlük ödül takviminde 100, haftalık ödül takviminde 52 seçenek vardır.
 - **Sabitleme.** Günlük veya haftalık ödül kartına dokunup daha önce kazandığın bir dekoru sabitle. İlgili takvimde beşinci kazanıma kadar bu dekoru hedeflersin. **Takvimi izle** ile olağan sıraya dönebilirsin. Sabitleme telafi ödülünü değiştirmez.

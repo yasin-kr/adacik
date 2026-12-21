@@ -1,8 +1,21 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.12.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.13.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip)
 
 Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.13.0 · Yolculuk ve keşifler
+
+Ana menüde sol üstteki pusuladan **Yolculuk** ekranını aç. **Ada yolculuğum** üzerindeki oklarla 18 durak arasında gez. Üstteki liste simgesinden birini seçebilirsin. Kalıcı ilerleme, tamamladığın farklı ana bölümlerin sayısına bağlı.
+
+[Ada yolculuğum](https://yasin-kr.github.io/adacik/?deneme=yolculuk) · [Filiz’in isteği](https://yasin-kr.github.io/adacik/?deneme=filiz) · [Keşif haritası](https://yasin-kr.github.io/adacik/?deneme=kesif) · [Atlas döndü](https://yasin-kr.github.io/adacik/?deneme=atlas) · [Minik Gökyüzü Ejderhası](https://yasin-kr.github.io/adacik/?deneme=ejderha) · [Adacık Plus](https://yasin-kr.github.io/adacik/?deneme=plus)
+
+Bu altı bağlantı örnek ilerlemeyle açılır. Örnek bulmacalar ana kaydına yazılmaz. Kendi ilerlemen için [normal oyuna gir](https://yasin-kr.github.io/adacik/).
+
+- **15, 20 ve 60 bölümde** Filiz, Çınar ve Atlas ile bulmaca istekleri açılır. İsteği seç, birlikte oyna ve hediyeni al. Her biri 15 dostluk puanı ve kalıcı bir dekor kazandırır.
+- **60 bölümde** beş rotalı harita açılır. Her rotanın sonunda Atlas bir dekor getirir. Rotayı ilerletmek için toplam 75 ek bulmacayı sırayla çöz. Ekim, hasat ve bekleme süresi yok.
+- **150 bölümde** kolye ve atkı, **500 bölümde** Minik Gökyüzü Ejderhası, **1.000 bölümde** Ustalık anıtı kalıcı açılır. [Bütün açılış koşullarını gör](benim_dunyam.md#yolculuk).
+- Mağaza ve Plus ekranlarındaki fiyatlar örnektir. Deneme için ödeme bilgisi istenmez, üyelik başlamaz. Üç dostu birlikte gör, altın tacı veya bir Masal Evi’ni dene. Bunlar yıldız ve puan kazandırmaz.
 
 ## 0.12.0 · Adada yaşam
 
@@ -20,9 +33,9 @@ Yukarıdaki denemeler Bulutköy’ün gündüz örneğini kullanır. Kalıcı ad
 
 Aynı köyü iki ayrı kayıtta gezebilirsin. Gündüz Filiz çiçekleri sular, Çınar balık tutar, Fındık kitap okur, Atlas meyve taşır. Gece Filiz ateşböceklerini izler, Çınar göletin başında fener yakar, Fındık bankta uyuklar ve Atlas feneriyle eve döner. **Günün saati** düğmesiyle kendi düzenini de iki ışıkta görebilirsin.
 
-Bahar’ın ilk 10 bölümünü bitirince bu dört sakin kendi adana gelir. **Benim Dünyam → Sakinler** içinden birini seç. **Adada bul** ile yakından izle. Adını, kıyafetini ve yaşadığı adayı değiştirip **Kaydet** düğmesine dokun. Bir sakini dinlendirdiğinde seçimleri korunur.
+Yeni oyuncuların adasına Filiz 10, Çınar 20, Fındık 40 ve Atlas 60 farklı bölüm tamamlandığında gelir. **Benim Dünyam → Sakinler** içinden birini seç. **Adada bul** ile yakından izle. Adını, kıyafetini ve yaşadığı adayı değiştirip **Kaydet** düğmesine dokun. Bir sakini dinlendirdiğinde seçimleri korunur.
 
-Her yeni dünyada bir sakin daha davet edebilirsin. Takımadanda 13 farklı sakin, her adada aynı anda en fazla dört kişi yaşayabilir. Yer açmak için birini başka bir adaya taşıyabilir veya dinlendirebilirsin. [Sakinler ve günlük rutinleri](benim_dunyam.md#ada-sakinleri)
+300 bölümün ardından keşfettiğin diğer dünyalardan sakin davet edebilirsin. Takımadanda 13 farklı sakin, her adada aynı anda en fazla dört kişi yaşayabilir. Yer açmak için birini başka bir adaya taşıyabilir veya dinlendirebilirsin. [Sakinler ve günlük rutinleri](benim_dunyam.md#ada-sakinleri)
 
 ## 0.10.0 · Başarımlar, günlük görevler ve dekorlar
 
@@ -30,7 +43,7 @@ Her yeni dünyada bir sakin daha davet edebilirsin. Takımadanda 13 farklı saki
 
 **Başarımlar** ekranında bir hedefe dokunarak ödülünü ve ne kadar ilerlediğini gör. Örneğin Bahar’ın ilk 100 bölümünde 200 yıldız Bronz saksıyı, 300 yıldız Altın meşeyi açar. Her kademenin ayrı bir kalıcı dekoru var. Düşük puanlı bir bölüme geri dönüp rekorunu geliştirebilirsin.
 
-**Görevler** ekranında her gün beş görev bulacaksın. Beşini bitirince 7 günlük, pazartesiden pazara yedi günü tamamlayınca ayrıca 30 günlük bir dekor kazanırsın. Haftada bir eksik günü telafi edebilirsin. Sevdiğin ödülü kartından sabitle. Aynı dekoru beşinci kez kazanınca kalıcı olur.
+Beş farklı bölümü tamamlayınca **Görevler** ekranında her gün beş bulmaca hedefi bulacaksın. Beşini bitirince 7 günlük, pazartesiden pazara yedi günü tamamlayınca ayrıca 30 günlük bir dekor kazanırsın. Haftada bir eksik günü telafi edebilirsin. Sevdiğin ödülü kartından sabitle. Aynı dekoru beşinci kez kazanınca kalıcı olur.
 
 **Benim Dünyam → Düzenle** içinde her dünyaya ait 40 ana model ve 60 ek görünüm var. Böylece 400 model ve 600 görünümü, aynı modelin seçeneklerini tek kartta toplayarak gezebilirsin. Arama kutusuna `meşe` yaz, katman simgesinden görünümlere bak veya kalbe dokunarak birini favorilerine ekle. Görev ve yarışma dekorlarını **Ödüller** sekmesinde bulabilirsin. [Bahar’ın 100 dekoru ve açılma koşulları](benim_dunyam.md#baharın-100-dekoru)
 
@@ -70,7 +83,7 @@ Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan herkes adanın
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

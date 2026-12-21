@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.12.0 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.12.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip)
+**0.13.0 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.13.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
 
@@ -69,6 +69,17 @@ Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca b
 
 ## 3. Neler değişti?
 
+### 0.13.0 · Bulmaca odaklı yolculuk
+
+[Ada yolculuğum](https://yasin-kr.github.io/adacik/?deneme=yolculuk) · [Filiz’in isteği](https://yasin-kr.github.io/adacik/?deneme=filiz) · [Keşif haritası](https://yasin-kr.github.io/adacik/?deneme=kesif) · [Atlas döndü](https://yasin-kr.github.io/adacik/?deneme=atlas) · [Minik Gökyüzü Ejderhası](https://yasin-kr.github.io/adacik/?deneme=ejderha) · [Adacık Plus](https://yasin-kr.github.io/adacik/?deneme=plus)
+
+- [18 durak, üç istek ve beş rota](benim_dunyam.md#yolculuk) tanımlandı. Ana oyunda 10.000, keşif haritasında ek 75 bulmaca var. Yeni ekranlar ana menünün sol üstündeki pusuladan açılır.
+- `src/routes/gates.js` ve `expeditions.js` erişim ve ödül kurallarını yönetir. `adacik-routes-v1` ilk açılışta önceki erişimi saptayıp kaydeder. Her denemenin anahtarı `adacik-routes-v1:<rota>:<sıra>` biçimindedir. İki sıra numarası sıfırdan başlar. Keşiflerin 10001–10075 kimlikleri ana bölümlerin kayıtlarına yazılmaz.
+- Rota ve istek ödülleri kalıcı kataloğa eklenir. `life.credits` her ödülün dostluk katkısını bir kez işler. Yarım kalan kayıt sonraki açılışta denetlenir. Geçici mağaza ve Plus denemeleri oturum belleğindedir. Kazanılan ejderhanın ve normal aksesuarların seçimi yerel olarak saklanır.
+- `Path.jsx`, `Map.jsx` ve `Shop.jsx` altı mobil ekranı oluşturur. Ekranların kodu ve `puzzles.js` gerektiğinde ayrı yüklenir. Altı sıkıştırılmış WebP toplam 1.093.366 bayttır. Çevrimdışı kurulum bunları önbelleğe alır. Yeni 3B dostlar birer çizim çağrısı, en çok 10 kemik ve model başına 5.000’den az üçgen kullanır. Görüş dışındaki dostların hareketleri atlanır. Ortak sahne saati, düşük hareket tercihi ve 2B görünüm korunur.
+- Günlük 100 seçeneğin tamamı normal bulmacalarda kazanılır. Eski ada ve ziyaret hedeflerinin kazanılmış ilerlemesi yeni hedeflere taşınır. Takvim, telafi ve süreli ödüller korunur.
+- Satış ve reklam hizmetleri bağlı değildir. Ücretli içerik ekranları yalnızca örnek fiyat ve ücretsiz deneme sunar. Mağaza hesabı, ürünler ve doğrulama akışı hazır olmadan tahsilat yapılmaz.
+
 ### 0.12.0 · Arkadaşlık ve yolculuk
 
 [Adada yaşam](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Filiz’le 19. bölüm](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [İlk dostum](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=pets)
@@ -97,7 +108,7 @@ Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca b
 **Oyuncunun izlediği yol**
 
 1. Ana menüdeki **Başarımlar** ekranında devam eden, tamamlanan ve gizli hedefler ayrı görünür. Kademeli bir başarımda her işarete dokunarak o adımın ödülünü inceleyebilirsin. Örneğin **Kusursuz Yüz**, Bahar’ın ilk 100 bölümünde 200, 240, 270, 290 ve 300 yıldızda beş ayrı dekor açar.
-2. **Görevler** ekranındaki beş hedef, 100 seçenek arasından oyuncunun erişebildiği bölümlere ve özelliklere göre belirlenir. Her satırda ilerleme ve tamamlanınca onay işareti görünür. Beş görev 7 günlük bir dekor, aynı haftanın yedi tam günü ayrıca 30 günlük bir dekor kazandırır. Türkiye saatiyle gün 00.00’da, hafta pazartesi başlar. Haftada bir kez bugünün görevlerinden sonra eksik bir gün telafi edilebilir.
+2. **Görevler** ekranındaki beş hedef, 100 bulmaca seçeneği arasından oyuncunun erişebildiği bölümlere göre belirlenir. Her satırda ilerleme ve tamamlanınca onay işareti görünür. Beş görev 7 günlük bir dekor, aynı haftanın yedi tam günü ayrıca 30 günlük bir dekor kazandırır. Türkiye saatiyle gün 00.00’da, hafta pazartesi başlar. Haftada bir kez bugünün görevlerinden sonra eksik bir gün telafi edilebilir.
 3. Bölüm sonunda ilk denemede üç yıldız kazanan oyuncu **+3 yıldız**, iki yıldızlık rekorunu üçe çıkaran oyuncu **+1 yıldız** görür. Artış yoksa o bölümün en iyi sonucu görünür. Yeni dekorlar sırayla tanıtılır. Karta dokunarak bir sonrakine geçebilirsin. Son köprüdeki ara mesaj kaldırıldı.
 4. **Benim Dünyam → Düzenle** içinde yeni dekorun kartı görünür olduğunda kilit açılma efekti oynar. Ödüller sekmesi en soldadır. Görev süresi, kalıcı sahiplik ilerlemesi ve yarışma ödülleri buradan izlenir. Adanın adını değiştirmek için üstteki isme dokun, en fazla 22 karakter yazıp kaydet. Yerel ad değişikliği galerideki yayını otomatik güncellemez.
 
@@ -291,6 +302,14 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 ## 5. Kontrol sonuçları
 
+### 0.13.0
+
+21 Aralık 2026 tarihinde 184 otomatik test geçti. Çevrimdışı kurulum ve önbellek geçişi doğrulandı. Mobil Chromium’da hem 2B görünümde hem yazılımsal WebGL ile yarım kalan keşif, tekrar, ödül, Filiz ve ejderha akışları oynandı. Fiziksel cihazda kare süresi, pil tüketimi ve ısınma henüz ölçülmedi.
+
+- `npm test` ile ana ve ek bulmaca çözümleri, puanlar, kayıt geçişi ve ödül haklarını denetle. Keşiflerde döndürme ve yansıtma dahil eşdeğer yerleşimler kontrol edilir.
+- `npm run build` ardından `node scripts/check-offline.mjs` ile çevrimdışı açılışı, önbellek geçişini ve isteğe bağlı müzik yüklemesini kontrol et.
+- `node scripts/serve.mjs` çalışırken Playwright ve Chromium ile `node art/routes-check.cjs` çalıştır. Geçici profilde 25. bölüm, yarım kalan keşif, ilk beş bulmaca, Atlas’ın ödülü, tekrar oynama, Filiz’in isteği, envanter, kalıcı ejderha ve Plus denemesi kontrol edilir. `FLAT=1` ile 2B yolu da dene. Mevcut ada ve dost akışları için `art/life-check.cjs` ve `art/friends-check.cjs` kullanılabilir.
+
 ### 0.12.0
 
 - 161 otomatik test geçti. Eski ada kaydı, hediye tüketimi, posta, seviye sınırları, hayvanlar, ev geometrisi, dokunma tepkileri ve paylaşım gizliliği doğrulandı. Çevrimdışı paket kontrolü geçti.
@@ -416,10 +435,10 @@ npm run preview
 
 `npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve `benim_dunyam.md` belgelerini aynı sürümle güncelle.
 
-[ADACIK-v0.12.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
+[ADACIK-v0.13.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
 
 ```sh
-git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.12.0.zip HEAD -- . ':(exclude)docs'
+git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.13.0.zip HEAD -- . ':(exclude)docs'
 ```
 
 Yerel önizleme açıkken Playwright ve Chromium kurulu bir ortamda `node art/life-check.cjs` ile 3B denemeyi çalıştır. `FLAT=1 node art/life-check.cjs` komutu aynı akışı WebGL kapalıyken dener. Betik varsayılan olarak 4173 bağlantı noktasını kullanır. Farklı bir sunucu için `PORT`, tarayıcının dosya yolu için `CHROMIUM` ayarlanabilir.
