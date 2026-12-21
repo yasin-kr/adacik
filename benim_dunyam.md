@@ -1,11 +1,19 @@
 # Adacık · Benim Dünyam
 
-**0.15.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
-[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.15.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip)
+**0.16.0 · Tasarım ve geliştirme rehberi · 22 Aralık 2026**
+[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.16.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.16.0.zip)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
-> **Bir dekoru ücretsiz çoğaltabilirsin.** Yıldızlar, ustalık rozetleri, başarımlar ve haftalık yarışma dereceleri kalıcı kullanım hakkı açar. Günlük ve haftalık görev dekorlarını süreleri boyunca aynı şekilde çoğaltabilirsin. Beşinci kazanımda onlar da kalıcı olur.
+> **Bir dekoru ücretsiz çoğaltabilirsin.** Yıldızlar, ustalık rozetleri, başarımlar ve haftalık yarışma dereceleri kalıcı kullanım hakkı açar. Günlük ve haftalık görev dekorlarını süreleri boyunca aynı şekilde çoğaltabilirsin. Beş sahiplik yıldızında onlar da kalıcı olur.
+
+## 0.16.0 · Adanı koru ve sevdiğin dekoru kalıcı yap
+
+- **Ayarlar → Oyun yedeği** ile ada adını, sekiz yan adadaki düzeni, sakinleri, ödülleri ve bulmacaları birlikte sakla. Dosyayı veya bulut kurtarma kodunu başka bir güvenli yerde tut. Kurtarma kodu ve yayın yönetim anahtarı dosyaya girmez. Kişisel adanı yedeklediğinde Keşfet’te yayımlanmaz.
+- **Hedefler → Günlük görevler** içinde daha önce aldığın süreli bir dekoru seç. Dekor kartındaki **Hedef seç** de aynı işlemi yapar. Kalp işareti ise sadece aradığın dekorları filtreler. Haftada beş tam gün bir kalıcılık yıldızı verir. Süresi biten dekoru da hedefleyebilirsin. Ek yıldız süreyi uzatmaz. Beşinci yıldızda dekor süresiz açılır. Seçimsiz en fazla bir yıldız bekler.
+- **Keşfet → Favoriler** eski yayınları son adalar listesinden bağımsız getirir. Kaldırılan yayın geçici olarak erişilemez görünür. Oyuncunun kaydettiği favori kendiliğinden silinmez. Önceki haftaların sonuçları açıldığında yüklenir.
+- **Tüm adalar** görünümünde uzaktaki küçük doğal ayrıntılar daha az üçgenle çizilir. Seçili ada ve fotoğraf modu ayrıntıyı korur. Görüntü sabitken ve oyun arka plandayken çizim yükü azaltılır. Bu işlem kayıtlı dekorları değiştirmez.
+- **Son ödüller** Hedefler içinde son 24 farklı ödülü gösterir. Bu sınır envanterde sahip olduğun dekor sayısını etkilemez.
 
 <a id="yolculuk"></a>
 
@@ -24,7 +32,7 @@ Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek baş
 
 [Ada yolculuğum](https://yasin-kr.github.io/adacik/?deneme=yolculuk) · [Filiz’in isteği](https://yasin-kr.github.io/adacik/?deneme=filiz) · [Keşif haritası](https://yasin-kr.github.io/adacik/?deneme=kesif) · [Atlas döndü](https://yasin-kr.github.io/adacik/?deneme=atlas) · [Minik Gökyüzü Ejderhası](https://yasin-kr.github.io/adacik/?deneme=ejderha) · [Adacık Plus](https://yasin-kr.github.io/adacik/?deneme=plus)
 
-**Ana menü → Yolculuk** her oyuncuya açık. Sakinler içindeki Adada yaşam ekranından da ulaşılır. Yolculuk sayacı yalnızca ana oyundaki farklı tamamlanmış bölümleri sayar. Daha iyi bir sonuç yıldızını artırabilir. Durak sayacına aynı bölüm ikinci kez eklenmez. Yeni oyuncular için açılış sırası aşağıda.
+**Ana menü → Hedefler → Yolculuk** her oyuncuya açık. Sakinler içindeki Adada yaşam ekranından da ulaşılır. Yolculuk sayacı yalnızca ana oyundaki farklı tamamlanmış bölümleri sayar. Daha iyi bir sonuç yıldızını artırabilir. Durak sayacına aynı bölüm ikinci kez eklenmez. Yeni oyuncular için açılış sırası aşağıda.
 
 | Tamamlanan bölüm | Yeni olanak |
 | ---: | --- |
@@ -59,7 +67,7 @@ Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek baş
 | Çınar | Birlikte 3 farklı bölümü üç yıldızla bitir | Çınar’ın kayığı |
 | Atlas | Birlikte bitirdiğin farklı bölümlerde 10 bağlantı kur | Atlas’ın feneri |
 
-Her istek tek seferliktir. **Ödülleri al** düğmesi dekorla birlikte ilgili sakine 15 dostluk puanı verir. Bir sakinin dostluk puanı 900’ü geçmez. İsteğin hazırsa ana menüde pusulanın yanında işaret görürsün.
+Her istek tek seferliktir. **Ödülleri al** düğmesi dekorla birlikte ilgili sakine 15 dostluk puanı verir. Bir sakinin dostluk puanı 900’ü geçmez. İsteğin hazırsa Hedefler içinde Yolculuk yanında işaret görürsün.
 
 ### Keşif haritası ve Atlas’ın dönüşü
 
@@ -181,9 +189,9 @@ Kendi dünyanda üstteki ada adına veya yanındaki kaleme dokun. **Adanın adı
 
 | Ekran | Nereden açılır? | Ne yapabilirsin? |
 | --- | --- | --- |
-| Ana menü | Açılış ekranına dokun | Görev sayacını ve bekleyen ödül işaretlerini sağda gör. |
-| Başarımlar | Ana menü | Devam eden, tamamlanan veya gizli hedefleri gör. Bir kademeye dokunarak ödülünü incele. |
-| Görevler | Ana menü | Üç görevi, tamamladığın günleri ve sıradaki üç ödülü izle. |
+| Ana menü | Açılış ekranına dokun | Hedefler’i ve Ayarlar’ı aç. |
+| Başarımlar | Ana menü → Hedefler | Devam eden, tamamlanan veya gizli hedefleri gör. Bir kademeye dokunarak ödülünü incele. |
+| Görevler | Ana menü → Hedefler | Üç görevi, tamamladığın günleri ve sıradaki üç ödülü izle. |
 | Dekorasyonlar | Benim Dünyam → Düzenle | Arama yap, bir modelin farklı görünümlerini incele ve favorilerine ekle. |
 
 **Ödüller** dekorasyon panelinin ilk sekmesidir. Süreli, kalıcı ve yarışma ödüllerini ayrı incele. Süresi devam eden dekoru yerleştir veya eski yerine koy.
@@ -569,7 +577,7 @@ Fotoğraf çekmek galeride yayın izni vermez. Paylaşımı iptal etmek fotoğra
 
 ### Kalıcı başarımlar
 
-Ana menüde kupa simgesini aç. **Devam eden** sekmesinde bir hedefe veya kademeye dokunarak kalan miktarı ve ödülü görürsün. Tamamlananlar onay işaretiyle ayrılır. **Gizli** sekmesi sürpriz hedefler için kısa bir ipucu verir. Bir kademeye ulaştığında dekorun otomatik açılır.
+Ana menüde Hedefler → Başarımlar’ı aç. **Devam eden** sekmesinde bir hedefe veya kademeye dokunarak kalan miktarı ve ödülü görürsün. Tamamlananlar onay işaretiyle ayrılır. **Gizli** sekmesi sürpriz hedefler için kısa bir ipucu verir. Bir kademeye ulaştığında dekorun otomatik açılır.
 
 **Kusursuz Yüz** yalnızca Bahar’ın ilk 100 bölümünün en iyi sonuçlarına bakar. Örneğin 239 yıldızın varsa daha önce iki yıldız aldığın bir bölümü üç yıldızla tamamlamak Filiz heykelini açar. Sonraki bölgelerde kazanılan yıldızlar bu hedefi ilerletmez.
 
@@ -653,12 +661,12 @@ Bazı başarımlar, oyuncu koşulu keşfedene kadar sürpriz olarak saklanabilir
 
 ## 11. Ana ekran ve kişiselleştirme
 
-Ana menüde **Görevler** simgesi günün ilerlemesini 0/3–3/3 arasında gösterir. **Başarımlar** üzerindeki nokta yeni bir başarıma, **Benim Dünyam** üzerindeki nokta henüz görmediğin bir ödüle işaret eder. Oyna veya Devam et düğmesinin altında iki seçenek bulunur.
+Hedefler’de **Günlük görevler** sayacı günün ilerlemesini 0/3–3/3 arasında gösterir. **Başarımlar** üzerindeki nokta yeni bir başarıma, **Benim Dünyam** üzerindeki nokta henüz görmediğin bir ödüle işaret eder. Oyna veya Devam et düğmesinin altında iki seçenek bulunur.
 
 - **Bölümler** ile bulmacalara ve keşfedilen dünyalara gidilir.
 - **Benim Dünyam** ile kişisel adaya gidilir. Keşfet’e buradan ulaşılır.
 
-İleride oyuncunun son kaydettiği adanın küçük bir görüntüsü ana ekrandaki sabit ada görselinin yerini alabilir. Oyuncu daha ada kurmadıysa veya önizleme yüklenemediyse mevcut ada kullanılır. Ana menüyü açmak için tüm dekorlar ve animasyonlar yüklenmez.
+Oyuncu kendi adasından çıkınca son görünümün küçük bir kopyası ana ekrandaki sabit ada görselinin yerini alır. Geçici dekorların süresi dolduğunda veya yedek yüklenince eski görüntü bırakılır. Oyuncu daha ada kurmadıysa veya önizleme yüklenemediyse mevcut ada kullanılır. Ana menüyü açmak için tüm dekorlar ve animasyonlar yüklenmez.
 
 ## 12. Adaları Keşfet ve haftalık oylama
 
@@ -718,7 +726,7 @@ Oyuncu adaları, oylama ve yayın internet gerektirir. İlk çevrimdışı kurul
 
 Oyun açıldığında mevcut geçerli yıldızlar ve rozetler yeniden değerlendirilir. Daha önce eşiği aşan bir oyuncu tekrar bölüm oynamadan haklarını alır. Bölüm geçmişinden kanıtlanabilen başarımlar da aynı şekilde açılır. Mevcut en iyi skorlar, geçmişte hangi sırayla oynandığını her zaman göstermez. Art arda kazanma gibi sıraya bağlı koşullar 0.10.0’dan itibaren ayrıca izlenir.
 
-Yerel kayıt çevrimdışı çalışır. Gelecekte kapak görseli dünya düzeninden ayrı saklanabilir. Bir dekoru taşırken her karede yazmak yerine işlem kesinleşince kayıt alınır. Yetersiz alan veya kayıt hatası açıkça bildirilir. Yeni veri doğrulanmadan önceki sağlam kayıt kaldırılmaz. Tarayıcı verilerinin silinmesi ve cihaz değişimi için gelecekte isteğe bağlı yedekleme değerlendirilebilir.
+Yerel kayıt çevrimdışı çalışır. Kapak görseli dünya düzeninden ayrı saklanır. Bir dekoru taşırken her karede yazmak yerine işlem kesinleşince kayıt alınır. Yetersiz alan veya kayıt hatası açıkça bildirilir. Yeni veri doğrulanmadan önceki sağlam kayıt kaldırılmaz. Tarayıcı verilerinin silinmesi ve cihaz değişimi için gelecekte isteğe bağlı yedekleme değerlendirilebilir.
 
 ### Mobil çizim sınırları
 

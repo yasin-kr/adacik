@@ -1,9 +1,34 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.15.0 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.15.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip)
+**0.16.0 · 22 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.16.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.16.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.16.0 · Kayıt, ödüller, oynanış ve mobil arayüz
+
+### Oyunu taşıma ve geri alma
+
+1. Ana menüden Ayarlar → Oyun yedeği’ni aç. Dosyaya kaydet seçeneği çevrimdışı da çalışır. JSON dosyası şifresizdir. Güvenli bir yerde sakla.
+2. Buluta kaydet ile cihazda 32 karakterlik bir kod üretilir. Bu kodu cihaz dışında sakla, istersen otomatik yedeklemeyi aç ve kaydı onayla. Son yedek zamanını kontrol et. Taşımadan hemen önce Şimdi yedekle’yi kullan. Kodunu başkalarıyla paylaşma. Sunucudan sıfırlanamaz.
+3. Yeni cihazda Dosyadan yükle veya Kodla yükle’yi seç. Özeti kontrol ederek onayla. Bu işlem eski kaydın yerini alır. İki cihazın ilerlemesi birleştirilmez. Gerekirse aynı ekrandan Önceki kayda dön. Yeni cihazda otomatik yedeklemeyi ayrıca aç.
+4. Cihaz bağlantısını kesmek yalnızca bu cihazda saklanan kodu kaldırır. Bulut yedeğini silmek sunucu kopyasını kaldırır. Bu işlemler oynanan bölümleri telefondan silmez. Keşfet’teki yayın anahtarı cihazlar arasında aktarılmaz.
+
+### Uygulama ayrıntıları
+
+- `src/backup.js` yalnızca oyunun izin verilen anahtarlarını taşır. Yarım bölüm, dünyalar, ada düzeni, görevler, ödüller, yolculuk, başarımlar ve ayarlar korunur. Boyut, biçim ve bütünlük denetlenir. Hata veya kesintide önceki kayıt geri yüklenir. Kayıt yazılamadıysa uyarı gösterilir.
+- `src/cloud.js` içeriği cihazda AES-GCM ile şifreler. İsteğe bağlı otomatik kopya yalnızca değişiklik varsa ve oyun görünürken gönderilir. Sunucu, ayrı bir erişim belirtecinin özetini, şifreli içeriği, sürümü ve zamanı tutar. `social/cloud.js` eski sürümün üzerine yazmayı reddeder. Çakışmada otomatik gönderim durur. Yerel kopyayı dosyaya alıp uzaktaki kaydı kontrol et. Deneme modları özel kayda dokunmaz.
+- 5/7 tamamlandığında, haftalık ödüle ek olarak seçilen süreli dekora tek yıldız gelir. 1/5’te başlayan dekor dört başarılı haftada kalıcı olabilir. Seçim yapılmadıysa en fazla bir yıldız bekler. Süre, ayrı ödül sırası ve 7/7 kalıcı ödülü korunur. [Takvim](GOREV-TAKVIMI.md) ve [başarımlar](BASARIMLAR.md) kaynak kurallardan üretilir.
+- İpucu kalan dönüşü 3 → 2 → 1 olarak gösterir. Aynı yönlendirme ek hak tüketmez. Yeniden açılışta da korunur. Dört yönlü simetrik ada hamle veya geri alma geçmişi oluşturmaz. Seri ekranı aynı döngüdeki ödenmiş hakları ayırt eder. Galeri, favorileri eski yayınlar dahil 12’şer ister. Haftalık arşiv ihtiyaç olduğunda yüklenir.
+- Hedefler içinde görevler, başarımlar, yolculuk ve son 24 farklı ödül var. Birden çok ödül aynı kartta toplanır. Oyuncu kişisel adasından dönerken küçük bir görünüm kaydedilir. Ana menüde 3B sahne kurulmaz. Tanıtım adası ve süresi dolan dekorlar için eski kapak kullanılmaz.
+
+### Doğrulama ve bakım
+
+- 229 otomatik test geçti. `npm test`, `npm run build` ve `node scripts/check-offline.mjs` çalıştırıldı. Mobil Chromium’da `art/upgrade-check.cjs` iki cihazı, kesintiyi, dosya yüklemeyi ve geri almayı yerel veritabanı ile sınar. Görev, başarım, giriş, müzik, yolculuk ve ödül senaryoları da geçti. Canlı hizmette yalnızca geçici test kaydı oluşturuldu, okundu, güncellendi ve silindi. Silme sonrası 404 doğrulandı.
+- İlk çevrimdışı kurulum 109 dosya ve 7.279.464 bayttan 86 dosya ve 3.015.212 bayta indi. Bu, sıkıştırılmamış dosya boyutudur. Ek içerikler iki arka plan isteğiyle kademeli yüklenir. Veri tasarrufu açıkken isteğe bağlı indirilir. Tüm ek içerikler hazır olmadan çevrimdışına geçildiğinde bazı ekranlar bağlantı isteyebilir. Müzik parçaları ilk dinlemede indirilir.
+- `art/island-budget.cjs` ile 390 × 844, DPR 3, Chromium yazılım çizimi, 180 dekor ve sekiz yan ada. Uzak planda gündüz üçgen sayısı 318.378’den 248.191’e, gece 320.714’ten 250.527’ye indi. Çizim çağrıları 89’dan 83’e ve 93’ten 87’ye indi. Fotoğraf ve seçili ada ayrıntıları korundu.
+- Fiziksel iPhone ve Android’de uzun oturum, pil, sıcaklık ve çevrimdışı dönüş ölçümleri bekliyor. Mobil tarayıcı emülasyonu bu değerleri ölçmez.
+- Yayın sırası önce [Keşfet ve yedek hizmeti](https://adacik-kesfet.theyasin522757.chatgpt.site), sonra Pages köküdür. Aynı derlemeden `node scripts/social-build.mjs <hedef>` çalıştır. Galeri tablolarını koru. `0001_private_saves.sql` iki yeni tablo ve bir indeks ekler. Kaynak arşivini, beş rehberi ve `dist/` içeriğini sürümle birlikte yayımla. Eski sekmeler için önceki sürümün numaralı dosyalarını koru.
 
 ## 0.15.0 · Başarımlar
 
@@ -92,15 +117,15 @@ Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca b
 - Oyuncu beş farklı bölüm bitirdikten sonra her gün üç görev alır. İki bulmaca hedefinin yanında erişilebilen ada etkileşimlerinden biri gelir. Ada henüz kapalıysa üçüncü görev de ana bulmacalardan gelir. Görev ve haftalık ödül satırları ek pencere açmaz. Günün ödülü, sahiplik yıldızları ve kısa yardım korunur.
 - 100 görev şablonu üç kademeye dağıtılır. Kademe, bitirilmiş farklı bölüm sayısına göre 5, 500 ve 5.000’de değişir. 365 günün 1.095 hedefi, ilk günü 21 Aralık 2026 olan döngüden belirlenir. İlk iki hedefin birleşimi bir döngü içinde tekrarlanmaz. 365 gün dolunca görev sırası otomatik değişir. Her gün için yalnızca o günün seçimi üretilir. Başvuru tablosunu yeniden üretmek için `node scripts/mission-guide.mjs` çalıştır.
 - Türkiye saatiyle gün 00.00’da ve hafta pazartesi başlar. Sürekli yoklama yapılmaz. Ana menü ve görev ekranı gün sınırında ve görünür olduğunda yenilenir. Olaylar da kendi işlem anında tarihlenir. Aynı bölüm her hedefe en iyi günlük katkısı kadar ilerleme verir. Genel yıldızlar, geçmiş başarımlar ve önceki günün etkinlikleri bugünkü sayaçlara aktarılmaz.
-- Ödüller günün üç görevi, haftanın beş tam günü ve yedi tam gününün sonunda ayrı ayrı verilir. Üç grup için seçenek sayısı sırasıyla 100, 52 ve 52’dir. İlk iki grupta her dekor beşinci kazanımda, son grupta ilk kazanımda kalıcı olur. Eşitlikte katalog sırası geçerlidir. Tamamlanan gruplar ek ipucu ve geri alma hakları verir. Oyun önce ücretsiz hakları kullanır ve en fazla 64 ek dönüşün ada numarasını tutar.
+- Ödüller günün üç görevi, haftanın beş tam günü ve yedi tam gününün sonunda ayrı ayrı verilir. Üç grup için seçenek sayısı sırasıyla 100, 52 ve 52’dir. İlk iki grupta dekor beş sahiplik yıldızında, son grupta ilk kazanımda kalıcı olur. Eşitlikte katalog sırası geçerlidir. Tamamlanan gruplar ek ipucu ve geri alma hakları verir. Oyun önce ücretsiz hakları kullanır ve en fazla 64 ek dönüşün ada numarasını tutar.
 - Aynı yerel kayıt anahtarı korunur. Sürüm 2’ye geçişte kazanılmış ödüller, süreler, haftanın gerçek tam günleri ve aynı güne ait eşleşen hedefler korunur. Eski telafi gününün ödülü kalır, o gün kusursuz haftaya eklenmez. Farklı bir göreve dönüşen yarım hedefler sıfırdan başlar.
-- Son koleksiyon Efsanevi Ada Ustası unvanını açar. Ada yeniden yayımlanırsa Keşfet servisine yalnızca unvan işareti eklenir. Günlük geçmiş, sahiplik ve bonus bakiyesi cihazda kalır. Sunucu çevrimdışı başarımı doğrulamaz. Unvan oylamayı ve sıralamayı değiştirmez.
+- Son koleksiyon Efsanevi Ada Ustası unvanını açar. Ada yeniden yayımlanırsa Keşfet servisine yalnızca unvan işareti eklenir. Günlük geçmiş, sahiplik ve bonus bakiyesi galeriye gönderilmez. Sunucu çevrimdışı başarımı doğrulamaz. Unvan oylamayı ve sıralamayı değiştirmez.
 
 ### 0.13.0 · Bulmaca odaklı yolculuk
 
 [Ada yolculuğum](https://yasin-kr.github.io/adacik/?deneme=yolculuk) · [Filiz’in isteği](https://yasin-kr.github.io/adacik/?deneme=filiz) · [Keşif haritası](https://yasin-kr.github.io/adacik/?deneme=kesif) · [Atlas döndü](https://yasin-kr.github.io/adacik/?deneme=atlas) · [Minik Gökyüzü Ejderhası](https://yasin-kr.github.io/adacik/?deneme=ejderha) · [Adacık Plus](https://yasin-kr.github.io/adacik/?deneme=plus)
 
-- [18 durak, üç istek ve beş rota](benim_dunyam.md#yolculuk) tanımlandı. Ana oyunda 10.000, keşif haritasında ek 75 bulmaca var. Yeni ekranlar ana menünün sol üstündeki pusuladan açılır.
+- [18 durak, üç istek ve beş rota](benim_dunyam.md#yolculuk) tanımlandı. Ana oyunda 10.000, keşif haritasında ek 75 bulmaca var. Ana menüde Hedefler → Yolculuk ile açılır.
 - `src/routes/gates.js` ve `expeditions.js` erişim ve ödül kurallarını yönetir. `adacik-routes-v1` ilk açılışta önceki erişimi saptayıp kaydeder. Her denemenin anahtarı `adacik-routes-v1:<rota>:<sıra>` biçimindedir. İki sıra numarası sıfırdan başlar. Keşiflerin 10001–10075 kimlikleri ana bölümlerin kayıtlarına yazılmaz.
 - Rota ve istek ödülleri kalıcı kataloğa eklenir. `life.credits` her ödülün dostluk katkısını bir kez işler. Yarım kalan kayıt sonraki açılışta denetlenir. Geçici mağaza ve Plus denemeleri oturum belleğindedir. Kazanılan ejderhanın ve normal aksesuarların seçimi yerel olarak saklanır.
 - `Path.jsx`, `Map.jsx` ve `Shop.jsx` altı mobil ekranı oluşturur. Ekranların kodu ve `puzzles.js` gerektiğinde ayrı yüklenir. Altı sıkıştırılmış WebP toplam 1.093.366 bayttır. Çevrimdışı kurulum bunları önbelleğe alır. Yeni 3B dostlar birer çizim çağrısı, en çok 10 kemik ve model başına 5.000’den az üçgen kullanır. Görüş dışındaki dostların hareketleri atlanır. Ortak sahne saati, düşük hareket tercihi ve 2B görünüm korunur.
@@ -134,7 +159,7 @@ Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca b
 
 **Oyuncunun izlediği yol**
 
-1. Ana menüdeki **Başarımlar** ekranında devam eden, tamamlanan ve gizli hedefler ayrı görünür. Kademeli bir başarımda her işarete dokunarak o adımın ödülünü inceleyebilirsin. Örneğin **Kusursuz Yüz**, Bahar’ın ilk 100 bölümünde 200, 240, 270, 290 ve 300 yıldızda beş ayrı dekor açar.
+1. Ana menüdeki **Hedefler → Başarımlar** ekranında devam eden, tamamlanan ve gizli hedefler ayrı görünür. Kademeli bir başarımda her işarete dokunarak o adımın ödülünü inceleyebilirsin. Örneğin **Kusursuz Yüz**, Bahar’ın ilk 100 bölümünde 200, 240, 270, 290 ve 300 yıldızda beş ayrı dekor açar.
 2. **Görevler** ekranı 0.14.0 ile yenilendi. Güncel koşulları ve [13 koleksiyonu](benim_dunyam.md#kusursuz) inceleyebilirsin.
 3. Bölüm sonunda ilk denemede üç yıldız kazanan oyuncu **+3 yıldız**, iki yıldızlık rekorunu üçe çıkaran oyuncu **+1 yıldız** görür. Artış yoksa o bölümün en iyi sonucu görünür. Yeni dekorlar sırayla tanıtılır. Karta dokunarak bir sonrakine geçebilirsin. Son köprüdeki ara mesaj kaldırıldı.
 4. **Benim Dünyam → Düzenle** içinde yeni dekorun kartı görünür olduğunda kilit açılma efekti oynar. Ödüller sekmesi en soldadır. Görev süresi, kalıcı sahiplik ilerlemesi ve yarışma ödülleri buradan izlenir. Adanın adını değiştirmek için üstteki isme dokun, en fazla 22 karakter yazıp kaydet. Yerel ad değişikliği galerideki yayını otomatik güncellemez.
@@ -242,7 +267,7 @@ Tarayıcı her oyuncu için yerelde rastgele bir anahtar üretir. Hizmet bu anah
 - [x] Yatay ve dikey köprülerin farklı tahta aralıkları için ayrı vuruşlar hazırlandı. Derelerde su akışı ve küçük kabarcıklar duyulur. Son köprü tamamlanınca dört notalık bitiş melodisi çalar.
 - [x] Efektler çevrimdışı olarak fiziksel ses modellemesiyle üretildi. Telefon tek bir mono MP3 dosyasını kullanır. Kayıtlı sesleri çalmak için Web Audio açılır, bir kez çözülen ses bellekte yeniden kullanılır. Başarılı yüklemeden sonra her hamlede tekrar indirme yapılmaz.
 - [x] Aynı anda kurulan köprüler tek ses paylaşır. En fazla dört ses planlanır. Hızlı dönüş veya geri alma yarım kalan bağlantının sesini ve bekleyen titreşimini iptal eder. Uygulama arka plana geçtiğinde efektler kesilir. Ses motoru boşta 1,9 saniye sonra uykuya alınır.
-- [x] Ses ve titreşim ayrı ayrı kaydedilir. Ana menü ve oyun ekranının sağ üstündeki telefon simgesi uygun dokunmatik cihazlarda görünür. Hareketi azaltma açıkken ilk kullanımda titreşim kapalıdır ve kısa sesler kullanılır.
+- [x] Ses ve titreşim ayrı ayrı kaydedilir. Titreşim anahtarı uygun dokunmatik cihazlarda Ayarlar içinde görünür. Hareketi azaltma açıkken ilk kullanımda titreşim kapalıdır ve kısa sesler kullanılır.
 - [x] Vibration API sunan dokunmatik cihazlarda hamlede 9 ms ve kalaslar birleştiğinde 13 ms titreşim istenir. Tekrarlı titreşimler arasında en az 90 ms bırakılır. Cihaz ve sistem ayarları gerçek hissi belirler.
 - [x] iPhone'da destekleyen WebKit sürümlerinde ada alanına doğrudan dokunulduğunda yerel anahtar denetimi bir kez geri bildirim verebilir. Bu yolda zamanlanmış ikinci bir köprü titreşimi yoktur. Ses ve bulmaca, titreşim desteğinden bağımsızdır. Fiziksel cihaz doğrulaması bekliyor.
 
@@ -442,7 +467,7 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 ### Kayıt ve cihaz denemeleri
 
-- [ ] İsteğe bağlı cihazlar arası bulut kaydını değerlendir. Çevrimdışı kayıt ve en iyi yıldızı koruma kuralını sürdür.
+- [x] İsteğe bağlı şifreli bulut yedeği ve dosya aktarımı eklendi.
 - [ ] Ödüllü reklam veya ipucu satın almayı ileride ayrı değerlendir. 0.9.0’da ödeme ve reklam yoktur.
 
 Öncelikle Bahar geçişini telefonda iki yönde kontrol et. İlk Köprü'de sol üst adaya üç kez, ardından sağ alt adaya bir kez dokununca tavşan dikey köprüyü kullanır. Yeniden oyna ile sağ alttan başla, sonra sol üst adayı üç kez döndür. Bu kez tavşan yatay köprüyü kullanmalı. Yeşil Vadi'de başka bir köprü en son kurulduğunda da aynı davranışı ve ekran yönü değişimini doğrula.
@@ -468,10 +493,10 @@ npm run preview
 
 `npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve `benim_dunyam.md` belgelerini aynı sürümle güncelle.
 
-[ADACIK-v0.15.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
+[ADACIK-v0.16.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.16.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
 
 ```sh
-git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.15.0.zip HEAD -- . ':(exclude)docs'
+git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.16.0.zip HEAD -- . ':(exclude)docs'
 ```
 
 Yerel önizleme açıkken Playwright ve Chromium kurulu bir ortamda `node art/life-check.cjs` ile 3B denemeyi çalıştır. `FLAT=1 node art/life-check.cjs` komutu aynı akışı WebGL kapalıyken dener. Betik varsayılan olarak 4173 bağlantı noktasını kullanır. Farklı bir sunucu için `PORT`, tarayıcının dosya yolu için `CHROMIUM` ayarlanabilir.

@@ -1,8 +1,19 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.15.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.16.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.16.0.zip)
 
-Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş dönebilen adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.16.0 · 22 Aralık 2026
+
+**Telefon değiştirmeden önce** ana menüde Ayarlar → Oyun yedeği’ni aç. Dosyaya kaydet ile bir kopya indirip güvenli bir yerde sakla. Dosya şifresizdir. Alternatif olarak Buluta kaydet’i seç, kurtarma kodunu cihazın dışında sakla ve yedeklemeyi onayla. Otomatik yedekleme isteğe bağlıdır. İlk yedeğin tamamlandığını kontrol et. Kod kaybolursa sunucudan geri alınamaz.
+
+Yeni telefonda aynı menüden Dosyadan yükle veya Kodla yükle’yi seç. Bölüm, yıldız ve ada bilgilerini kontrol edip yüklemeyi onayla. Yedek mevcut kaydın yerini alır. Yanlış seçimde Önceki kayda dön’ü kullan. Keşfet’teki yayınını yönetme yetkisi eski cihazında kalır.
+
+- **Hedefler** altında Günlük görevler, Başarımlar, Yolculuk ve Son ödüller bulunur. Ayarlar üzerinden ses, müzik ve desteklenen telefonlarda titreşimi değiştirebilirsin.
+- **Kalıcı dekor** için daha önce kazandığın geçici bir ödülü seç. Haftada beş tam gün sana bir ek sahiplik yıldızı verir. 1/5 ile başladığında dört başarılı haftada 5/5’e ulaşırsın. [Ödül takvimi](GOREV-TAKVIMI.md)
+- **İpucu** seçili adada kaç çeyrek dönüş kaldığını gösterir. Tek yönlendirme için bir hak gider. Dört yönü aynı adaya dokunmak hamle harcamaz.
+- **Benim Dünyam** çıkışta küçük bir kapak görseli hazırlar. Uzak adalardaki çizim yükü azaltıldı. Keşfet’te favorilerini güncel listenin dışında da görebilirsin.
 
 ## 0.15.0 · Başarımlar ve yol arkadaşları
 
@@ -24,7 +35,7 @@ Her gün üç görevi bitirince 7 günlük bir dekor kazanırsın. Haftanın her
 
 ## 0.13.0 · Yolculuk ve keşifler
 
-Ana menüde sol üstteki pusuladan **Yolculuk** ekranını aç. **Ada yolculuğum** üzerindeki oklarla 18 durak arasında gez. Üstteki liste simgesinden birini seçebilirsin. Kalıcı ilerleme, tamamladığın farklı ana bölümlerin sayısına bağlı.
+Ana menüde **Hedefler → Yolculuk** ekranını aç. **Ada yolculuğum** üzerindeki oklarla 18 durak arasında gez. Üstteki liste simgesinden birini seçebilirsin. Kalıcı ilerleme, tamamladığın farklı ana bölümlerin sayısına bağlı.
 
 [Ada yolculuğum](https://yasin-kr.github.io/adacik/?deneme=yolculuk) · [Filiz’in isteği](https://yasin-kr.github.io/adacik/?deneme=filiz) · [Keşif haritası](https://yasin-kr.github.io/adacik/?deneme=kesif) · [Atlas döndü](https://yasin-kr.github.io/adacik/?deneme=atlas) · [Minik Gökyüzü Ejderhası](https://yasin-kr.github.io/adacik/?deneme=ejderha) · [Adacık Plus](https://yasin-kr.github.io/adacik/?deneme=plus)
 
@@ -89,7 +100,7 @@ Parçalar dinledikçe indirilir. Çevrimdışı kurulum tamamlandıktan sonra bi
 
 **Başka adaları görmek için** ilk bölümden itibaren Benim Dünyam içindeki Keşfet’i aç. Beğenilerin o haftanın sıralamasına katılır. Türkiye saatiyle pazartesi 00.00’da yeni oylama başlar. Önceki haftanın en çok beğenilen üç oyuncu adası bir hafta boyunca sergilenir. Adacık örnekleri ayrı etiketlenir ve yarışmaya katılmaz.
 
-Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan herkes adanın düzenini, etkin sakinlerin adlarını, evlerini ve seçili evcil dostunun görünümünü görebilir. İsimlerde kişisel bilgi kullanma. Değişiklikleri **Yayını güncelle** ile gönderir, **Yayından kaldır** ile geri çekersin. Tarayıcı verilerini silersen yerel ilerlemeni ve yayınını yönetmek için gereken anonim anahtarı kaybedersin. [Kayıt, oylama ve yayın ayrıntıları](benim_dunyam.md#12-adaları-keşfet-ve-haftalık-oylama)
+Kendi adan sen yayımlayana kadar galeride görünmez. Şifreli yedek almak adanı yayımlamaz. Yayımlarsan herkes adanın düzenini, etkin sakinlerin adlarını, evlerini ve seçili evcil dostunun görünümünü görebilir. İsimlerde kişisel bilgi kullanma. Değişiklikleri **Yayını güncelle** ile gönderir, **Yayından kaldır** ile geri çekersin. Tarayıcı verilerini silersen yerel ilerlemeni ve yayınını yönetmek için gereken anonim anahtarı kaybedersin. [Kayıt, oylama ve yayın ayrıntıları](benim_dunyam.md#12-adaları-keşfet-ve-haftalık-oylama)
 
 ## 10 dünya, 100 bölge, 10.000 bulmaca
 
@@ -101,7 +112,7 @@ Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan herkes adanın
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.16.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

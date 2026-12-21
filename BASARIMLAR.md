@@ -1,6 +1,6 @@
 # Adacık · Başarımlar ve ödüller
 
-**0.15.0 · 21 Aralık 2026**
+**0.16.0 · 22 Aralık 2026**
 
 [Oyuna gir](https://yasin-kr.github.io/adacik/) · [Köprüler](https://yasin-kr.github.io/adacik/?deneme=kopruler) · [Ustalık](https://yasin-kr.github.io/adacik/?deneme=ustalik) · [Seri rozetleri](https://yasin-kr.github.io/adacik/?deneme=istikrar) · [Saray adası](https://yasin-kr.github.io/adacik/?deneme=efsane) · [Final](https://yasin-kr.github.io/adacik/?deneme=final)
 
@@ -8,8 +8,8 @@
 
 ## Oyuncu akışı
 
-1. Ana menüde Başarımlar’ı aç. Bulmaca, Ustalık ve İstikrar hedefleri ayrı sekmelerde. Diğer sekmesi önceki dünya, ada ve topluluk hedeflerini listeler. Hedefe dokunarak basamakları inceleyebilirsin.
-2. Ödüller otomatik açılır. İpucu ve geri alma ödülleri ek haklarına yazılır. Kalıcı dekoru yeniden kazanman gerekmez. Birden fazla kez yerleştirebilirsin.
+1. Ana menüde Hedefler → Başarımlar’ı aç. Bulmaca, Ustalık ve İstikrar hedefleri ayrı sekmelerde. Diğer sekmesi önceki dünya, ada ve topluluk hedeflerini listeler. Hedefe dokunarak basamakları inceleyebilirsin.
+2. Ödüller otomatik açılır. Aynı bölümde birden fazla ödül aldıysan karttaki diğer ödüllere dokun. Son 24 farklı ödülü Hedefler → Son ödüller ekranında da bulabilirsin. İpucu ve geri alma ödülleri ek haklarına yazılır. Kalıcı dekoru yeniden kazanman gerekmez. Birden fazla kez yerleştirebilirsin.
 3. Profilim → Köprülerim ekranında modeli seç, kurulma animasyonunu izle ve Kullan’a dokun. Kilitli modelleri de önizleyebilirsin. Seçilen model bütün kara bulmacalarında geçerlidir. Su kanalları ve kişisel adandaki köprüler aynı kalır.
 4. Profilim’de unvan, çerçeve, gökyüzü ve ada ışığını ayrı ayrı değiştirebilirsin. Birlikte oynadığın sakinin aksesuarlarını Benim Dünyam → Sakinler → Kıyafet ekranında seçebilirsin.
 
@@ -20,13 +20,14 @@
 - Filiz 15. farklı ana bölümde katılmayı teklif eder. Sonradan da seçilebilir. Her sakin için her beş farklı ana bölümde bir yolculuk paketi açılır. Başarım sayacı aynı bulmacayı farklı sakinlerle tekrar bitirince artmaz.
 - Kesintisiz Ustalık’ta iki yıldız alınca seriyi korumak isteyip istemediğin sorulur. Bir yıldız mevcut seriyi sıfırlar. En iyi seri ve ödüller kalır. Kurtarma yıldız puanını yükseltmez.
 - İstikrar için her gün Türkiye saatiyle 00.00’dan sonra tek bir ana bölümü tamamlamak yeterli. Tekrarlar da sayılır. Keşif bulmacaları ayrı izlenir. Bir gün kaçırdığında ertesi gün bölüm bitirip izlemeyi tamamlarsan seri korunur. Daha uzun aradan sonra yeni bir seri başlar.
+- Günlük seri aynı 30 günlük döngüde kesilirse daha önce alınan 3, 7 ve 14 günlük ek haklar tekrar vaat edilmez. 30 günü tamamlayıp yeni döngüye başladığında bu hakları yeniden kazanabilirsin.
 - Her 30 günün ardından yeni döngü başlar. İlk 12 tamamlayışın her biri ayrı bir kalıcı rozet kazandırır. Kazandığın süsler ve rozetler silinmez. Bu seri, üç görevli [günlük takvimden](GOREV-TAKVIMI.md) bağımsız işler.
 - Ustalık Müzesi ilk 30 günlük seride veya 100 ustalık rozetinde açılır. Yerleştirdikten sonra içine girerek koleksiyonunu inceleyebilirsin. Seviye, her 100 ustalık rozetinden gelen kademe ile 30 günlük rozet sayısının yüksek olanıdır. Üst sınır 12.
 - Yüzen Saray sekiz düzenlenebilir yan adaya eklenen özel bir adadır. 30.000 yıldızda ejderhanın yeni görünümü açılır. Mutlak Ustalık üç koşul birlikte tamamlanınca bir kez oynar. Profilim’den yeniden izleyebilirsin.
 
 ## Teknik notlar
 
-Ana kayıtlar cihazda kalır. Eski kayıtlardaki tamamlanmış bulmacalar, en iyi yıldızlar, ustalık ve mevcut seri bilgileri kullanılır. Geçmişte hangi puanın yükseltildiği veya hangi bölümde kimin eşlik ettiği kayıtta yoksa geçmişe dönük tahmin yapılmaz. Eski oyuncuların kazanılmış dekorları korunur.
+Başarımlar, köprü seçimi ve seriler cihazda saklanır. Ayarlar → Oyun yedeği ile dosyaya veya isteğe bağlı şifreli bulut kopyasına da alınır. Eski kayıtlardaki tamamlanmış bulmacalar, en iyi yıldızlar, ustalık ve mevcut seri bilgileri kullanılır. Geçmişte hangi puanın yükseltildiği veya hangi bölümde kimin eşlik ettiği kayıtta yoksa geçmişe dönük tahmin yapılmaz. Eski oyuncuların kazanılmış dekorları korunur.
 
 Reklam ağı bağlı olmadığında Adacık’ın dokuz saniyelik tanıtımı gösterilir. Yalnızca görünür süresi sayılır. Reklam geliri oluşmaz. Yerel uygulama gerçek bir sağlayıcı bağladığında adacikRewarded.show çağrısı tamamlanma sonucunu döndürmelidir. Yarım bırakılan veya başarısız gösterim hak vermez. Bu istemci kaydı, sunucu taraflı reklam doğrulaması sağlamaz.
 
