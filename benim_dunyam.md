@@ -1,13 +1,24 @@
 # Adacık · Benim Dünyam
 
-**0.14.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
-[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.14.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip)
+**0.15.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
+[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.15.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
 > **Bir dekoru ücretsiz çoğaltabilirsin.** Yıldızlar, ustalık rozetleri, başarımlar ve haftalık yarışma dereceleri kalıcı kullanım hakkı açar. Günlük ve haftalık görev dekorlarını süreleri boyunca aynı şekilde çoğaltabilirsin. Beşinci kazanımda onlar da kalıcı olur.
 
 <a id="yolculuk"></a>
+
+## 0.15.0 · Yolculuktan adaya
+
+[Ödül listesi](BASARIMLAR.md) · [Yüzen Saray ve müze örneği](https://yasin-kr.github.io/adacik/?deneme=efsane)
+
+- Birlikte oynadığın her sakin için tamamladığınız farklı bulmacalar saklanır. Her beş farklı bölümde Yolculuk hediyeleri alanına bir paket gelir. İpucu ve geri alma hakları, pusula rozeti, yolculuk feneri ve gün batımı hatırası kazanabilirsin. Geciken paketler kaybolmaz.
+- Sakinler → Kıyafet içindeki yolculuk ödülleri karaktere özeldir. Fular, çanta, şapka ve dostluk aksesuarları ada ve bulmacada görünür. Dostluk on seviyedir. Son seviyede ilerleme korunur.
+- Müze 100 ustalık rozetinde veya ilk 30 günlük seride açılır. Ödüller’den yerleştir, ona dokunup koleksiyonunu gez. Birden fazla yerleştirilen müze aynı başarımları gösterir.
+- 10.000 farklı ana bölümle açılan Yüzen Saray ayrı bir adadır. Saraya odaklanabilir, onu fotoğraflayabilir ve tüm adalara dönebilirsin. Sekiz yan ada ve ana ada düzenleme için kalır.
+- 20.000 yıldızda Profilim’den Samanyolu’nu seçebilirsin. 30.000 yıldızda Evcil dostlar bölümünden ejderhanın minik ve efsanevi görünümleri arasında geçiş yapabilirsin. Mutlak Ustalık tamamlandığında profil çerçevesi, unvan, ada ışığı, kupa ve tekrar izlenebilen final açılır.
+- Paylaşım anında seçilmiş unvan ve çerçeve, saray ve efektler de fotoğrafta veya ziyarette görünebilir. Müze yerleştirilmişse ziyaretçiler rozetleri, en iyi seriyi ve unvanları görebilir. Özel mesajlar, yolculuk geçmişi ve kalan haklar paylaşılmaz.
 
 ## 0.13.0 · Ada yolculuğum
 

@@ -1,8 +1,18 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.14.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.15.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip)
 
 Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.15.0 · Başarımlar ve yol arkadaşları
+
+[Bulmaca](https://yasin-kr.github.io/adacik/?deneme=basarimlar) · [Köprülerim](https://yasin-kr.github.io/adacik/?deneme=kopruler) · [Ustalık](https://yasin-kr.github.io/adacik/?deneme=ustalik) · [İstikrar](https://yasin-kr.github.io/adacik/?deneme=istikrar) · [Saray ve müze](https://yasin-kr.github.io/adacik/?deneme=efsane) · [Final](https://yasin-kr.github.io/adacik/?deneme=final)
+
+Bulmaca sekmesindeki yedi hedefin toplam 52 kademesi var. **Profilim → Köprülerim** ile klasik ahşap köprüye ek olarak on bir modelden birini seç. 15. bölümde Filiz’i davet edebilir, her beş farklı ortak bulmacada bir hediye alabilirsin.
+
+İstikrar için her gün bir ana bölüm bitirmen yeterli. Her 30 günde yeni bir rozet kazanırsın. Bir gün kaçırdığında veya üç yıldız serinde iki yıldız aldığında isteğe bağlı kurtarma sunulur. Şu an Adacık’ın kendi tanıtımı oynatılıyor. Reklam ağı bağlı değil.
+
+[Ödül tablosu ve kurallar](BASARIMLAR.md) · Denemeler kişisel ilerlemeni etkilemez. Final bağlantısı oyunun sonunu gösterir.
 
 ## 0.14.0 · Üç görev ve kusursuz hafta
 
@@ -91,7 +101,7 @@ Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan herkes adanın
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

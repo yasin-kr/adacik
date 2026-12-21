@@ -1,9 +1,25 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.14.0 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.14.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip)
+**0.15.0 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.15.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.15.0 · Başarımlar
+
+[Ödüller ve koşullar](BASARIMLAR.md) · [Köprüleri incele](https://yasin-kr.github.io/adacik/?deneme=kopruler) · [Örnek dünyayı gez](https://yasin-kr.github.io/adacik/?deneme=efsane)
+
+- Bulmaca, Ustalık ve İstikrar yenilendi. Diğer bölümünde dünya, ada ve topluluk hedefleri korunuyor. Profilim, Tamamlanan ve Gizli kısayolları var.
+- `src/honourItems.js` eşik ve ödül kimliklerini tanımlar. `src/honours.js` sayaçları, serileri, geçmiş kayıt geçişini ve kalıcı seçimleri yönetir. `adacik-honours-v1` anahtarı mevcut kayıtları tamamlar. İlk okumada ana bölüm rekorlarından gerçek bağlantılar hesaplanır. İlerleme sırasında bir bölümün tekrar sayılması bit dizileriyle önlenir.
+- `src/hub.js` yerleştirilebilir ödülleri ve profili ayırır. Eski oyuncuların kullanımdan kalkan ödülleri korunur. Ödül başına kimlik kaydı ek hakların yeniden yüklemede tekrar verilmesini önler.
+- Köprüler tek bir küçük önizleme sayfasını paylaşır. Oyun sadece seçili modelin iki yönünü çözer. Model yüklenemezse klasik köprüye döner. Kişisel dünya, 3B oluşturucu ve final ayrı yüklenir. Hareket azaltma ayarı finali atlayıp oyuncunun kendi adasını gösterir.
+- `src/Recovery.jsx` görünür sekmede dokuz saniye süren tanıtımı veya isteğe bağlı yerel reklam sağlayıcısını kullanır. `window.adacikRewarded.show({placement})` yalnızca tamamlanan gösterimde `{earned:true}` döndürmelidir. Kapanma, hata ve zaman aşımı hak vermez. Gerçek yayıncı bağlantısı ve gelir ölçümü bekliyor.
+- Galeri hizmeti herkese açık görünümü izin verilen alanlarla sınırlar. İsim, çerçeve ve müze verileri paylaşım ekranında açıklanır. Ham başarım kayıtları ve günlük ilerleme gönderilmez.
+
+### Kontrol ve sonraki işler
+
+- `npm test`, `npm run build`, `node scripts/check-offline.mjs` ve `node scripts/honour-guide.mjs` çalıştır. Yerel sunucu açıkken Playwright ile `node art/honour-check.cjs`, `node art/prizes-check.cjs`, `node art/task-check.cjs` kullan. `FLAT=1` ile düşük donanım çizimini de dene.
+- Sırada dünya ve bölge başarımlarının tekrarsız eşiklerini belirleme, ardından ada ve topluluk hedefleri var. Reklam sağlayıcısına geçmeden önce gerçek iPhone ve Android cihazlarda arka plana alma, kayıt geri yükleme ve pil kullanımını ölç.
 
 ## 1. Görsel yön
 
@@ -452,10 +468,10 @@ npm run preview
 
 `npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve `benim_dunyam.md` belgelerini aynı sürümle güncelle.
 
-[ADACIK-v0.14.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
+[ADACIK-v0.15.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.15.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
 
 ```sh
-git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.14.0.zip HEAD -- . ':(exclude)docs'
+git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.15.0.zip HEAD -- . ':(exclude)docs'
 ```
 
 Yerel önizleme açıkken Playwright ve Chromium kurulu bir ortamda `node art/life-check.cjs` ile 3B denemeyi çalıştır. `FLAT=1 node art/life-check.cjs` komutu aynı akışı WebGL kapalıyken dener. Betik varsayılan olarak 4173 bağlantı noktasını kullanır. Farklı bir sunucu için `PORT`, tarayıcının dosya yolu için `CHROMIUM` ayarlanabilir.
