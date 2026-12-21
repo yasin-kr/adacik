@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.10.0 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.10.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.10.0.zip)
+**0.11.0 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.11.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.11.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
 
@@ -68,6 +68,16 @@ Kayıt anahtarı `adacik-save-v3`. Sonuçlar dünya başına, denemeler bölüm 
 Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca bellekte çalışır. Tarayıcı verilerini silmek yerel kayıtları kaldırır. Cihazlar arasında eşitleme henüz yoktur.
 
 ## 3. Neler değişti?
+
+### 0.11.0 · Benim Dünyam’da ada sakinleri
+
+[Bulutköy’de gündüz](https://yasin-kr.github.io/adacik/?deneme=gunduz) ve [Bulutköy’de gece](https://yasin-kr.github.io/adacik/?deneme=gece) aynı yerleşimin iki ayrı denemesidir. Kişisel adadan ve birbirlerinden bağımsız kaydedilirler. **Deneme alanı → Bu örneği sıfırla** seçeneği sadece açık denemeyi yeniler.
+
+- Bahar’ın ilk on bölümünü bitirince bahçıvan Filiz, balıkçı Çınar, kitap kurdu Fındık ve gezgin Atlas adaya gelir. Sonraki dokuz dünya birer sakin açar. Her sakin kurulmuş adalardan herhangi birine taşınabilir. Takımada genelinde 13, ada başına dört etkin sakin sınırı vardır.
+- **Sakinler** panelinde oyuncu bir sakini bulabilir, adını ve kıyafetini değiştirebilir, evini seçebilir, dinlendirebilir veya yeniden çağırabilir. Bir sakine dokununca kamera yaklaşır. İsim etiketi profilini açar. Ziyaretçi ismi ve o anki etkinliği görebilir.
+- **Günün saati** aydınlatma ile rutinleri birlikte değiştirir. Gündüz çiçek sulama, balık tutma, okuma ve meyve taşıma görülür. Gece ateşböceklerini izleme, fener ışığında gölete bakma, uyuklama ve eve dönüş görülür. Fotoğraf ışığı geçicidir. [Oyuncu rehberi ve davet koşulları](benim_dunyam.md#ada-sakinleri)
+- İki çizim yolu aynı hareket planını kullanır. WebGL 2'de her sakinin hareketli parçaları tek bir iskeletli modelde birleşir. Canvas 2D görünümü karakterleri eklem hareketleriyle çizer. Düzenleme sırasında sakinler gizlenir. WebGL önceki kareyi bitirmeden yeni bir ortam karesi göndermez. İşlem kuyruğu uzarsa ekranın çizim tamponu en çok 550.000 piksele düşer. Fotoğraf çözünürlüğü bu sınıra bağlı değildir. Ortam efektleri görünür alana ve sayıca sınırlı nesnelere göre çalışır.
+- Ada kaydının sürümü 2 olarak kalır. Eski kayıtlarda eksik `residents` alanı varsayılan sakinlere karşılık gelir. Kayda yalnızca değişen karakterlerin kimliği, adı, kıyafeti, yaşadığı ada ve etkinliği girer. Anlık konum ve animasyon kareleri kayda yazılmaz.
 
 ### 0.10.0 · Başarımlar, görevler ve dekorasyonlar
 
@@ -136,7 +146,7 @@ Canlı oyunu WebGL kapalı tarayıcıda açarken görülen 3B başlatma hatası 
 
 ### Keşfet hizmeti ve veriler
 
-Tarayıcı her oyuncu için yerelde rastgele bir anahtar üretir. Hizmet bu anahtarın SHA-256 özetini kullanır. Bir tarayıcı kimliğinin bir etkin yayını olabilir. Düzenleme veya fotoğraf çekimi yayını değiştirmez. Kullanıcı yeniden yayımladığında güncel ada adı, temalar, saat seçimi, arazi ölçüleri ve dekor yerleşimi görünür. Sunucu kamera konumunu, fotoğrafı veya bulmaca kaydını yayında saklamaz. Yerel anahtar silinirse eski yayını yönetmek için hesap kurtarma yoktur.
+Tarayıcı her oyuncu için yerelde rastgele bir anahtar üretir. Hizmet bu anahtarın SHA-256 özetini kullanır. Bir tarayıcı kimliğinin bir etkin yayını olabilir. Düzenleme veya fotoğraf çekimi yayını değiştirmez. **Yayımla** veya **Yayını güncelle** seçeneği ada adını, temaları, saat seçimini, arazi ölçülerini, dekor yerleşimini ve özelleştirilmiş sakin kayıtlarını herkese açar. Dinlendirilen sakinlerin adları, kıyafetleri ve ada tercihleri cihazda kalır. Sunucu kamera konumunu, fotoğrafı veya bulmaca kaydını yayında saklamaz. Yerel anahtar silinirse eski yayını yönetmek için hesap kurtarma yoktur.
 
 - `GET /api/gallery` hizmet adını, ISO yılını ve haftayı döndürür. `POST` işlemleri `list`, `publish`, `vote` ve `remove`. Adı en çok 22 karakter olan, 1–512 geçerli dekorlu dünyalar yayımlanır. İstek gövdesinin üst sınırı 64.000 bayttır.
 - Sunucu önceki haftanın sonuçlarını yeni haftadaki ilk listeleme veya değişiklik isteğinde kaydeder. Aynı tarayıcı bir adaya haftada bir geçerli oy verebilir, oyunu geri çekebilir. Kendi yayınına oy veremez. Eşitlikte aynı oy sayısına daha erken ulaşan, ardından ada kimliği sıralamasında önce gelen kazanır.
@@ -229,6 +239,10 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/discovery.jsx, src/discovery.css | İlk bölge geçişi ve erişilebilir atlama |
 | benim_dunyam.md | Kişisel ada kullanımı, güncel ödüller, ilerideki tasarım ve kontrol listeleri |
 | src/personal/Garden.jsx, gestures.js, model.js | Ada editörü, dokunma, erişim, yerleşim ve kayıt dönüşümü |
+| src/personal/residents.js, Residents.jsx, residents.css, public/folk.webp | 13 sakin, açılma ve kapasite kuralları, profil paneli ve portreler |
+| src/personal/folkLife.js, folkModels.js, folkFlat.js | Etkinlik seçimi, yerleşim, kamera, 3B modeller ve 2B çizimler |
+| src/personal/wildlife.js | Çevredeki hayvanlar, yapraklar, duman, su ve ışık efektleri |
+| art/life-check.cjs | Playwright ile sakinlerin ve örnek adaların mobil ekran kontrolleri |
 | src/personal/catalogue.js, Inventory.jsx | Dünya dekorları, görünümler, sabit kimlikler, arama ve Ödüller sekmesi |
 | src/personal/DecorIcon.jsx, miniSprite.js, miniature.js | Dekor kartları ve küçük çizimlerin hazırlanması |
 | src/personal/scene.js, population.js, land.js, extension.js, landmarks.js | 3B çizim, yoğunluk, zemin, köprüler ve yeni dekorlar |
@@ -263,6 +277,14 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | dist/ | GitHub Pages için üretilen güncel statik dosyalar |
 
 ## 5. Kontrol sonuçları
+
+### 0.11.0
+
+- 142 otomatik test geçti. Önceki ada kayıtları, on üç sakinin ilerleme koşulları, dört kişilik kapasite, kayıt doğrulama, köprü yüksekliği, geçici çiçeklik ve gölet ile yayın gizliliği sınandı.
+- 13 sakin ve dörder kıyafetten oluşan 52 seçenekte iskelet hareketleri kontrol edildi. Her karakter tek bir iskeletli ağ kullanır. Temas gölgesi ayrıca çizilir. Hareketli çevre ayrıntıları en fazla dört ek toplu çizim çağrısı kullanır.
+- Mobil Chromium’da WebGL 2 ve Canvas 2D ile gündüz ve gece, doğrudan sakine dokunma, kıyafet, taşıma, davet, dinlendirme, fotoğraf ışığı ve deneme kayıtlarının yalıtımı geçti. Sakin profili 320 × 568, 390 × 844 ve yatay 844 × 390 pencerelerde sınandı.
+- Sekiz yan adada büyütme, tema ve kayıt, üç PNG oranı, çevrimdışı açılış, menü, görevler, envanter ve müzik akışları kontrol edildi. İki yalıtılmış mobil profil ve geçici veritabanıyla yayın, oy, ziyaret, arşiv ve yayından kaldırma denendi. Canlı galeriye test adası gönderilmedi.
+- Fiziksel iPhone ve Android cihazlarda uzun oturumun kare süresi, ısınma ve pil ölçümleri bekliyor.
 
 ### 0.10.0
 
@@ -342,7 +364,8 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 - [ ] Fiziksel iPhone Safari ve Android Chrome'da kalabalık ada, 360° kamera, hızla art arda dekor yerleştirme, ısınma, yerel kayıt ve fotoğraf paylaşımını ölç.
 - [ ] Sık kullanılan dekorları bulma süresini oyuncularla ölç. 24 kartlık sayfalarda arama, favoriler, görünüm seçimi ve süreli ödüllerin anlaşılmasını değerlendir.
 - [ ] Gün ve hafta değişimini, eksik gün telafisini, süre dolarken açık kalan editörü ve konumları dolmuş dekorların geri yüklenmesini fiziksel cihazlarda dene.
-- [ ] Hayvanların çevreye tepkileri, dokunma hareketleri, su sesleri ve adalar arasında serbest köprü yerleştirme üzerinde çalış.
+- [ ] On üç sakini farklı adalara dağıtıp gündüz ve gece görünümünde pil tüketimini ve kare sürelerini fiziksel cihazlarda karşılaştır. Eski ada kaydı, tam kapasitedeki adaya davet, dinlendirme ve yeniden çağırmayı da dene.
+- [ ] Dokunmaya tepki veren ağaç ve salıncak, kameranın uzaklığına göre değişen su sesi ve serbest köprü yerleştirme seçeneklerini değerlendir.
 - [ ] İçerik bildirme, yayın kurtarma, oy suistimalini sınırlama ve geniş galeriler için sunucuda sayfalama ekle.
 
 ### Kayıt ve cihaz denemeleri
@@ -373,11 +396,13 @@ npm run preview
 
 `npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve `benim_dunyam.md` belgelerini aynı sürümle güncelle.
 
-[ADACIK-v0.10.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.10.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
+[ADACIK-v0.11.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.11.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
 
 ```sh
-git archive --format=zip --output=ADACIK-v0.10.0.zip HEAD -- . ':(exclude)docs'
+git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.11.0.zip HEAD -- . ':(exclude)docs'
 ```
+
+Yerel önizleme açıkken Playwright ve Chromium kurulu bir ortamda `node art/life-check.cjs` ile 3B denemeyi çalıştır. `FLAT=1 node art/life-check.cjs` komutu aynı akışı WebGL kapalıyken dener. Betik varsayılan olarak 4173 bağlantı noktasını kullanır. Farklı bir sunucu için `PORT`, tarayıcının dosya yolu için `CHROMIUM` ayarlanabilir.
 
 Eski dosyaları silmeden önce açık sekmeleri ve önceki sürüme dönüş ihtiyacını dikkate al.
 

@@ -1,17 +1,53 @@
 # Adacık · Benim Dünyam
 
-**0.10.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
-[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.10.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.10.0.zip)
+**0.11.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
+[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.11.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.11.0.zip)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
 > **Bir dekoru ücretsiz çoğaltabilirsin.** Yıldızlar, ustalık rozetleri, başarımlar ve haftalık yarışma dereceleri kalıcı kullanım hakkı açar. Günlük ve haftalık görev dekorlarını süreleri boyunca aynı şekilde çoğaltabilirsin. Beşinci kazanımda onlar da kalıcı olur.
 
-## 0.10.0 · Oyuncu rehberi
+## 0.11.0 · Oyuncu rehberi
 
 Oyunu normal bağlantıdan açtığında yapboz adasının göründüğü tanıtım ekranına dokun. Ana menüye geçtiğinde **Benim Dünyam** düğmesi eskisi gibi yerinde. `?deneme=` ile açılan doğrudan ada bağlantıları tanıtımı atlar. Açılışta görünen ada kişisel düzenini değiştirmez.
 
 Ana menüden **Benim Dünyam → Keşfet** yolunu izleyerek hemen adaları gezebilirsin. Kendi adanı düzenlemek ve yayımlamak için Bahar’ın ilk 10 bölümünü bitir. Önceki kayıtlar sayılır. Yıldız veya rozet alt sınırı yoktur.
+
+### Ada sakinleri
+
+**[Bulutköy’de gündüz](https://yasin-kr.github.io/adacik/?deneme=gunduz)** ve **[Bulutköy’de gece](https://yasin-kr.github.io/adacik/?deneme=gece)** aynı köyle başlar. Bu iki denemenin her birinde farklı kıyafetler ve yerleşimler deneyebilirsin. Değiştirdiğin bir yerleşimi iki ışıkta da görmek için aynı denemede kalıp **Günün saati** düğmesine dokun. Kendi adan ve bölüm ilerlemen denemelerden etkilenmez.
+
+İlk on Bahar bölümünü tamamlayınca dört sakin ana adana gelir. Daha önce tamamladıysan tekrar oynaman gerekmez. **Benim Dünyam → Sakinler** içinden hem sakinleri hem de kilitli profillerin açılma koşullarını görebilirsin.
+
+| İlk sakin | Uğraşı | Gündüz | Gece |
+| --- | --- | --- | --- |
+| Filiz | Bahçıvan | Çiçekleri sular. | Ateşböceklerini izler. |
+| Çınar | Balıkçı | Gölette balık tutar. | Fener ışığında göleti seyreder. |
+| Fındık | Kitap kurdu | Bankta kitap okur. | Bankta uyuklar. |
+| Atlas | Gezgin | Meyve toplar, köprü varsa meyve taşır. | Feneriyle eve döner. |
+
+1. Bir sakine dokunarak yakından izle. Adının yazdığı etikete dokunup profilini aç. Listeden **Adada bul** düğmesiyle de sakine yaklaşabilirsin.
+2. **Sakinin adı** alanına en fazla 16 karakter yaz. **Kıyafet** için Özgün, Gök mavisi, Gül veya Bal seç. **Yaşadığı ada** bölümünde ana adayı ya da kurduğun yan adalardan birini seçip **Kaydet** düğmesine dokun.
+3. Bir adada aynı anda en fazla dört sakin yaşayabilir. Yeni birini çağırmak için dolu adadan birini taşı veya **Dinlendir** düğmesine dokun. Daha sonra **Davet edebilirsin** listesinden profilini açıp **Davet et** seçeneğine dokun. Adı ve kıyafeti korunur. Bekleme süresi ve ücret yoktur.
+4. **Düzenle** sırasında dekorları rahatça seçebilmen için sakinler gizlenir. İzlemeye geçince geri gelirler. Bir adaya odaklandıysan diğer sakinleri görmek için **Tümü** seçeneğine dokun. Çift dokunarak kamera açısını sıfırla.
+
+Sonraki her dünyada bir sakin daha açılır. Yeni sakinleri sen davet edersin. Geldikleri dünyanın temasından bağımsız olarak istediğin adada yaşayabilirler. Örneğin Kış’ı açınca Ayaz’ı Bahar’daki göletine çağırabilirsin. Temaları açmak için gereken yıldızlar harcanmaz.
+
+| Dünya | Davet edilebilir sakin | Uğraşı |
+| --- | --- | --- |
+| Sonbahar | Yaprak | Kitap kurdu |
+| Kış | Ayaz | Balıkçı |
+| Sakura | Kiraz | Bahçıvan |
+| Çöl | Kumru | Gezgin |
+| Tropikal | Mercan | Balıkçı |
+| Büyülü Orman | Benek | Bahçıvan |
+| Volkan | Kor | Gezgin |
+| Ay Işığı | Hilal | Kitap kurdu |
+| Gökyüzü Krallığı | Bulut | Gezgin |
+
+[Her dünyanın açılma koşulu](#2-dünyalar-bölgeler-ve-temalar) aynı zamanda bu sakini ne zaman davet edebileceğini belirler. 13 sakinin tümünü birlikte ağırlamak için en az dört ada gerekir. Sakinler dekor hakkı kullanmaz ve bulmaca yıldızlarını etkilemez.
+
+Çınar, adanda varsa göletin veya derenin kıyısını seçer. Filiz çiçeklere, Fındık ağaçlara yakın oturmaya çalışır. Adada çiçek ya da gölet yoksa yeterli boşlukta küçük bir çiçeklik veya gölet görünebilir. Bunlar etkinlik sırasında görünür, dekor listene eklenmez. Atlas’ı köprüde görmek için yan ada kurduktan sonra **Tümü** görünümünü seç.
 
 ### Adanın adını değiştir
 
@@ -38,10 +74,12 @@ Nota simgesinden **Dünya müzikleri** panelini açıp on parçayı dinleyebilir
 
 Parçalar ilk dinlemede indirilir. Çevrimdışı kurulumdan sonra tarayıcının önbelleğe aldığı parçalar bağlantısız da çalar. Arka plana geçtiğinde müzik duraklar. Tek dosyalık `Benim-Dunyam.html` örneği efektleri içerir. Müzikleri dinlemek için oyun bağlantısını veya aşağıdaki denemeleri aç.
 
-### Dört ayrı deneme
+### Altı ayrı deneme
 
 | Deneme | Ne yapabilirsin? |
 | --- | --- |
+| [Bulutköy · Gündüz](https://yasin-kr.github.io/adacik/?deneme=gunduz) | Filiz’i yakından izle, farklı kıyafetleri ve sakinleri dene. |
+| [Bulutköy · Gece](https://yasin-kr.github.io/adacik/?deneme=gece) | Çınar’ı fener ışığında bul, köyün gece fotoğrafını çek. |
 | [Başlangıç adası](https://yasin-kr.github.io/adacik/?deneme=start) | İlk ağaçla başla, adana isim ver ve ilk dekorunu yerleştir. |
 | [Çiçekli](https://yasin-kr.github.io/adacik/?deneme=village) | Gelişmiş köyü aç, Düzenle’ye dokun ve evlerin yerini değiştir. |
 | [Ayaz](https://yasin-kr.github.io/adacik/?deneme=ayaz) | Gece ışıklarında bir kadraj seçip fotoğraf çek. |
@@ -105,7 +143,7 @@ PNG boyutları dikeyde 900 × 1.600, karede 1.200 × 1.200 ve yatayda 1.600 × 9
 
 Ana menüde giriş her zaman görünür. **İlk 10 bölümü bitiren oyuncu kendi adasını kurabilir.** Üç yıldız veya ustalık rozeti şartı aranmaz. Önceden bu bölümleri tamamlayan oyuncu da doğrudan içeri girer.
 
-1. Bulutların arasında yemyeşil, çevresinde açık renk kayalıklar bulunan tek bir ada görünür. İlk bakışta küçük ve sevimli görünür, yaklaşınca geniş bir boş çayır ve tek bir küçük ağaç ortaya çıkar.
+1. Bulutların arasında yemyeşil, çevresinde açık renk kayalıklar bulunan tek bir ada görünür. Başlangıçta çayırın tek kalıcı dekoru küçük bir ağaçtır. İlk on bölümden sonra izleme sırasında dört sakin de görünür.
 2. Oyuncu adasına ad verir. Daha sonra ismi değiştirebilir.
 3. Tek parmakla adayı 360° döndürür. İki parmakla yakınlaşır veya uzaklaşır. Çift dokunuşla başlangıç açısına döner.
 4. Kazandığı dekorları aşağıdaki panelden alıp yerleştirir. Geçerli yerleşimden sonra kısa bir ses ve hafif titreşim hisseder.
@@ -365,23 +403,19 @@ Her dekor kartında küçük bir önizleme, ad ve kilitliyse koşul yer alır. �
 
 Duvar ve ev gibi katı nesneler çakışmaz. İleride serbestçe kurulacak köprüler için iki geçerli kıyı gerekecek. Şelale ada kenarına, salıncak uygun bir dala tutunur. Bir bağlantı noktası taşındığında bağlı nesnelerin yeni yerleri önizlenir. İptal veya geçersiz hareket hiçbir öğeyi kaybettirmez.
 
-## 7. Yaşayan ada için planlanan davranışlar
+## 7. Yaşayan ada
 
-Değirmen kanatları, kelebekler, gece ışıkları ve ateşböcekleri şu an çalışır. Aşağıdaki tablo bu hareketlerin ilerideki etkileşimlerini de içerir.
+Adanı izlerken sakinlerin neler yaptığını görebilirsin. Dekor yerleştirdiğinde çevredeki uygun noktalar yeniden belirlenir. Çiçeklerin, ağaçların ve göletin çevresine yaklaşırsan ayrıntıları daha kolay görebilirsin.
 
-| Nesne | Davranış |
+| Çevre | 3B görünümde neler olur? |
 | --- | --- |
-| Tavşan | Çiçeklerin arasında dolaşır, arada durup etrafına bakar. |
-| Kuşlar | Uçup ağaçlara konar. |
-| Kelebekler | Yakındaki çiçeklerin çevresinde uçar. |
-| Yel değirmeni | Kanatları rüzgârla döner. |
-| Kır evi | Bacadan hafif duman çıkar. Gece pencereler aydınlanır. |
-| Gölet | Balıklar suyun altında yüzer. |
-| Şelale | Kamera yaklaştıkça su sesi duyulur. |
-| Salıncak | Dokunulduğunda sallanır ve yavaşça durur. |
-| Ağaç | Dokunulduğunda birkaç yaprak düşer. |
+| Çiçekler ve ağaçlar | Uygun bir yol varsa tavşan dolaşır. Gündüz kelebekler, gece ateşböcekleri görülür. |
+| Ağaçlar | Dallar hafifçe sallanır. Yapraklar süzülür. Uygun ağaçlara kuşlar konar. |
+| Yel değirmeni | Kanatları döner. |
+| Kır evi | Bacadan duman çıkar. Karanlıkta pencereler ve fenerler aydınlanır. |
+| Gölet ve şelale | Balıklar yüzer, su yüzeyinde halkalar oluşur. Şelalede su akışı görünür. |
 
-İzleme sırasında ağaca dokunmak yaprakları harekete geçirir. Düzenleme sırasında aynı dokunuş ağacı seçer. Çok sayıda kopyanın animasyonları farklı anlarda başlar. Yan yana beş tavşanın aynı anda zıplaması veya her birinin ayrı ses çıkarması engellenir.
+Ortamda görünen hayvanlar envanterine eklenmez ve dekor kopyası sayılmaz. Çok uzak bir açıdan bakıldığında küçük hareketler azaltılır. Ağaçtan dokunuşla yaprak düşürme, salıncağı elle sallama ve yaklaştıkça artan su sesi gelecek sürümler için önerilerdir.
 
 ## 8. Günün saati
 
@@ -489,7 +523,7 @@ Dereceler birlikte sayılır. İlk kez birinci olduğunda ilk üç ve ilk iki ko
 
 ### Yayınını yönet
 
-1. **Yayımla → Herkese açık yayımla** ile o andaki dünyanı paylaş. Ada adını ve düzenini herkes görebilir. Adında kişisel bilgi kullanma. Yayımlamak için en az 1, en çok 512 dekor gerekir. Yerel editörde bir dekor türünü çoğaltırken bu yayın sınırı uygulanmaz.
+1. **Yayımla → Herkese açık yayımla** ile o andaki dünyanı paylaş. Adanın düzeni ve adıyla birlikte etkin sakinlere verdiğin adlar, kıyafetler, yaşadıkları adalar ve etkinlik durumları da yayımlanır. Dinlendirdiğin sakinlerin adları, kıyafetleri ve ada tercihleri cihazında kalır. Kişisel bilgi kullanma. Yayımlamak için en az 1, en çok 512 dekor gerekir. Yerel editörde bir dekor türünü çoğaltırken bu yayın sınırı uygulanmaz.
 2. Adanı daha sonra değiştirirsen güncel düzeni göndermek için **Yayınım → Yayını güncelle** seçeneğini kullan. Bir tarayıcı kimliğinin aynı anda bir yayını olabilir.
 3. **Yayından kaldır** ile yayını ve arşivdeki yerleşimi kaldırabilirsin. Cihazındaki dünya ve kazanılmış dereceler korunur. O haftanın beğenileri silinir. Önceki haftaların oy kayıtları saklanır.
 
@@ -502,6 +536,7 @@ Oyuncu adaları, oylama ve yayın internet gerektirir. İlk çevrimdışı kurul
 ### Güncel kayıtlar
 
 - `adacik-save-v3` bulmacaları, `adacik-island-v1` kişisel adayı saklar. Ada verisi sürüm 2’ye geçerken eski ad, kamera, temalar ve iki yan adadaki dekorlar korunur. Odak, dokuz ayrı büyüme kademesi ve tema seçimi saklanır. Deneme anahtarları `adacik-island-v1-try-` ile başlar.
+- Ada kaydındaki `residents` yalnızca varsayılan ayarları değişen sakinlerin kimliğini, adını, kıyafetini, yaşadığı adayı ve etkin olup olmadığını saklar. Eksik alanlar eski kayıtları geçersiz kılmaz. Her hareketin konumu sahnede yeniden hesaplanır. Gündüz ve gece denemelerinin anahtarları `adacik-island-v1-try-gunduz` ve `adacik-island-v1-try-gece` olarak ayrılır.
 - `adacik-missions-v1` aynı haftanın görevlerini, kısmi ilerlemeyi, telafi hakkını, sabitlenen ödülleri, kazanım sayılarını ve bitiş zamanlarını saklar. Gün ve hafta hesabı cihaz saatini Türkiye saatine göre değerlendirir.
 - `adacik-hub-v1` genel ve temaya göre sayaçları, üç yıldız serilerini, podyum sayılarını, görülmemiş dekorları ve süresi biten kopyaların konumlarını tutar. Önceki adalarda kayıtlı dekorlar ve yan adalar ilk değerlendirmeye girer. Başlangıç fidanı bu sayımdan çıkarılır.
 - Ada kaydının `:favorites` ve `:recent` ekli anahtarlarında favoriler ve son kullanılan 15 dekor saklanır. Her denemenin kendi listesi vardır.
@@ -525,6 +560,8 @@ Yerel kayıt çevrimdışı çalışır. Gelecekte kapak görseli dünya düzeni
 
 ### Mobil çizim sınırları
 
+- **0.11.0** · Her adada en fazla dört etkin sakin bulunur. Bir profili açarken ayrı bir 3B sahne oluşturulmaz. Portreler ortak `folk.webp` dosyasından gelir. Her 3B karakterin hareketli gövdesi tek çizim çağrısı kullanır. Hafif görünüm aynı hareket planını 2B çizimle gösterir.
+- **0.11.0** · Yakın planda hayvanlar ve çevre efektleri için sınırlı sayıda nesne seçilir. Örneğin aynı anda en çok iki gölette balıklar gösterilir. Oyun, hareketler sırasında her kareyi kaydetmez.
 - **0.10.0** · Dekor paneli 24 kartlık sayfalara ayrılır. Başarımlar önce on ek hedef gösterir, oyuncu istediğinde onar satır ekler. Ödül görselleri ortak bir WebP dosyasından veya görünür alana yaklaşan kartlar için küçük 2B çizimlerden gelir. Açılma efekti, kart görünürken oynar. Sekme arka plandaysa bekler.
 - **0.10.0** · Dönüş ve köprü efektleri cihazda sentezlenmez. Üç hışırtı, dört ahşap birleşme çeşidi ve zafer melodisi tek mono MP3 dosyasındadır. Yeni dekor yerleştirilirken aynı paketteki kısa ahşap temas sesi kullanılır.
 
@@ -554,10 +591,12 @@ Yerel kayıt çevrimdışı çalışır. Gelecekte kapak görseli dünya düzeni
 | 2 · Gelişmiş dünya | Birden fazla kır evi, şelale, tavşanlar, ana adaya köprülerle bağlı yan adalar. Dekor paneli açık, yeni bir ağaç yerleştiriliyor. | Panel adayı örtmeden çoğaltma, konum ve uygun yüzey anlaşılabiliyor mu? |
 | 3 · Gece dünyası | Aynı köyün ışıklı evleri, ateşböcekleri, yıldızlı gökyüzü ve suya vuran ışıklar. Fotoğraf modu ve temiz 9:16 kadraj. | Oyuncu gece düzenini, imza seçimini ve kaydedeceği görüntüyü ayırt edebiliyor mu? |
 | 4 · Efsanevi dünya | Merkezde köy, çevresinde sekiz farklı ada ve merkezden çıkan köprüler. | Genel görünümden bir adaya geçildiğinde küçük dekorları seçmek kolay mı? |
+| 5 · Bulutköy gündüz | Çiçek sulayan Filiz, gölet, bank ve köprüde hareket | Telefon ekranında her karaktere dokunup profilini bulmak kolay mı? |
+| 6 · Bulutköy gece | Fenerler ve ateşböcekleri arasında aynı sakinler | Karanlıkta karakterler ve etkinlikleri ayırt edilebiliyor mu? |
 
 ## 15. Uygulama sırası ve kabul kontrolleri
 
-1. **Görsel yön** · Dört denemeyi telefon ekranında karşılaştır. İlk ada, gelişmiş yerleşim, gece ve genel görünümde kamera ölçeğini kontrol et.
+1. **Görsel yön** · Altı denemeyi telefon ekranında karşılaştır. İlk ada, gelişmiş yerleşim, gece ve genel görünümde kamera ölçeğini kontrol et.
 2. **Ada editörü** · İsim, kamera, başlangıç adası, görünmez ızgara, taşıma, döndürme, çoğaltma, kaldırma ve kayıt.
 3. **Kazanımlar** · Bahar tabloları, geriye dönük yıldız ve rozet hesabı, başarım kaydı ve dekor paneli.
 4. **Genişleme** · Yan adalar, arazi genişletmesi, köprüler, diğer dokuz tema ve temalar arası dekor kullanımı.
@@ -566,6 +605,10 @@ Yerel kayıt çevrimdışı çalışır. Gelecekte kapak görseli dünya düzeni
 
 ### Kabul kontrolleri
 
+- [x] 0.11.0 ile eski kayıt açıldığında ilk dört sakin geldi. Yerleşimler, özel ada adı ve bulmaca ilerlemesi korundu.
+- [x] Filiz’in adı ve kıyafeti değiştirildi, yan adaya taşındı ve kayıt yeniden yüklendi. Dinlendirme ve tekrar davet etme denendi. Dolu adaya beşinci davet engellendi.
+- [ ] Bulutköy denemelerinde ayrı kayıtları, saat değişimini ve dört rutini kontrol et. Sıfırlamanın yalnızca açık denemeyi etkilediğini doğrula.
+- [ ] Hareketi azaltma seçeneğiyle ve WebGL kapalıyken sakin seçimini, ekran döndürmeyi ve fotoğraf kadrajını dene.
 - [ ] 99 Bahar yıldızından 102’ye çıkarken **+3 yıldız** ve Meşe ödülünü kontrol et. Düzenleme panelini erken kapatıp açarak kartın kilit efektinin ilk tam görünümde oynadığını doğrula.
 - [ ] Görevlerden birini yarıda bırak. Ertesi gün beş görevi bitir, telafide eksik sayacın korunduğunu ve aynı hafta ikinci bir telafi verilmediğini doğrula.
 - [ ] İki geçici kopyadan birinin yerine yeni dekor koy. İlk ödülü tekrar kazandığında boş konumun geri geldiğini, dolu konumun korunmasını ve beşinci kazanımın kalıcı olmasını doğrula.
