@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.13.0 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.13.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip)
+**0.14.0 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.14.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
 
@@ -69,6 +69,17 @@ Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca b
 
 ## 3. Neler değişti?
 
+### 0.14.0 · Görevler ve ödüller
+
+[Görev ekranını dene](https://yasin-kr.github.io/adacik/?deneme=gorevler) · [365 günlük plan ve tüm ödüller](GOREV-TAKVIMI.md) · [Kusursuz hafta koleksiyonları](benim_dunyam.md#kusursuz)
+
+- Oyuncu beş farklı bölüm bitirdikten sonra her gün üç görev alır. İki bulmaca hedefinin yanında erişilebilen ada etkileşimlerinden biri gelir. Ada henüz kapalıysa üçüncü görev de ana bulmacalardan gelir. Görev ve haftalık ödül satırları ek pencere açmaz. Günün ödülü, sahiplik yıldızları ve kısa yardım korunur.
+- 100 görev şablonu üç kademeye dağıtılır. Kademe, bitirilmiş farklı bölüm sayısına göre 5, 500 ve 5.000’de değişir. 365 günün 1.095 hedefi, ilk günü 21 Aralık 2026 olan döngüden belirlenir. İlk iki hedefin birleşimi bir döngü içinde tekrarlanmaz. 365 gün dolunca görev sırası otomatik değişir. Her gün için yalnızca o günün seçimi üretilir. Başvuru tablosunu yeniden üretmek için `node scripts/mission-guide.mjs` çalıştır.
+- Türkiye saatiyle gün 00.00’da ve hafta pazartesi başlar. Sürekli yoklama yapılmaz. Ana menü ve görev ekranı gün sınırında ve görünür olduğunda yenilenir. Olaylar da kendi işlem anında tarihlenir. Aynı bölüm her hedefe en iyi günlük katkısı kadar ilerleme verir. Genel yıldızlar, geçmiş başarımlar ve önceki günün etkinlikleri bugünkü sayaçlara aktarılmaz.
+- Ödüller günün üç görevi, haftanın beş tam günü ve yedi tam gününün sonunda ayrı ayrı verilir. Üç grup için seçenek sayısı sırasıyla 100, 52 ve 52’dir. İlk iki grupta her dekor beşinci kazanımda, son grupta ilk kazanımda kalıcı olur. Eşitlikte katalog sırası geçerlidir. Tamamlanan gruplar ek ipucu ve geri alma hakları verir. Oyun önce ücretsiz hakları kullanır ve en fazla 64 ek dönüşün ada numarasını tutar.
+- Aynı yerel kayıt anahtarı korunur. Sürüm 2’ye geçişte kazanılmış ödüller, süreler, haftanın gerçek tam günleri ve aynı güne ait eşleşen hedefler korunur. Eski telafi gününün ödülü kalır, o gün kusursuz haftaya eklenmez. Farklı bir göreve dönüşen yarım hedefler sıfırdan başlar.
+- Son koleksiyon Efsanevi Ada Ustası unvanını açar. Ada yeniden yayımlanırsa Keşfet servisine yalnızca unvan işareti eklenir. Günlük geçmiş, sahiplik ve bonus bakiyesi cihazda kalır. Sunucu çevrimdışı başarımı doğrulamaz. Unvan oylamayı ve sıralamayı değiştirmez.
+
 ### 0.13.0 · Bulmaca odaklı yolculuk
 
 [Ada yolculuğum](https://yasin-kr.github.io/adacik/?deneme=yolculuk) · [Filiz’in isteği](https://yasin-kr.github.io/adacik/?deneme=filiz) · [Keşif haritası](https://yasin-kr.github.io/adacik/?deneme=kesif) · [Atlas döndü](https://yasin-kr.github.io/adacik/?deneme=atlas) · [Minik Gökyüzü Ejderhası](https://yasin-kr.github.io/adacik/?deneme=ejderha) · [Adacık Plus](https://yasin-kr.github.io/adacik/?deneme=plus)
@@ -77,7 +88,7 @@ Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca b
 - `src/routes/gates.js` ve `expeditions.js` erişim ve ödül kurallarını yönetir. `adacik-routes-v1` ilk açılışta önceki erişimi saptayıp kaydeder. Her denemenin anahtarı `adacik-routes-v1:<rota>:<sıra>` biçimindedir. İki sıra numarası sıfırdan başlar. Keşiflerin 10001–10075 kimlikleri ana bölümlerin kayıtlarına yazılmaz.
 - Rota ve istek ödülleri kalıcı kataloğa eklenir. `life.credits` her ödülün dostluk katkısını bir kez işler. Yarım kalan kayıt sonraki açılışta denetlenir. Geçici mağaza ve Plus denemeleri oturum belleğindedir. Kazanılan ejderhanın ve normal aksesuarların seçimi yerel olarak saklanır.
 - `Path.jsx`, `Map.jsx` ve `Shop.jsx` altı mobil ekranı oluşturur. Ekranların kodu ve `puzzles.js` gerektiğinde ayrı yüklenir. Altı sıkıştırılmış WebP toplam 1.093.366 bayttır. Çevrimdışı kurulum bunları önbelleğe alır. Yeni 3B dostlar birer çizim çağrısı, en çok 10 kemik ve model başına 5.000’den az üçgen kullanır. Görüş dışındaki dostların hareketleri atlanır. Ortak sahne saati, düşük hareket tercihi ve 2B görünüm korunur.
-- Günlük 100 seçeneğin tamamı normal bulmacalarda kazanılır. Eski ada ve ziyaret hedeflerinin kazanılmış ilerlemesi yeni hedeflere taşınır. Takvim, telafi ve süreli ödüller korunur.
+- Bu sürümün yalnızca bulmacalardan oluşan görev listesi 0.14.0’da yerini üç günlük hedefe bıraktı.
 - Satış ve reklam hizmetleri bağlı değildir. Ücretli içerik ekranları yalnızca örnek fiyat ve ücretsiz deneme sunar. Mağaza hesabı, ürünler ve doğrulama akışı hazır olmadan tahsilat yapılmaz.
 
 ### 0.12.0 · Arkadaşlık ve yolculuk
@@ -108,7 +119,7 @@ Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca b
 **Oyuncunun izlediği yol**
 
 1. Ana menüdeki **Başarımlar** ekranında devam eden, tamamlanan ve gizli hedefler ayrı görünür. Kademeli bir başarımda her işarete dokunarak o adımın ödülünü inceleyebilirsin. Örneğin **Kusursuz Yüz**, Bahar’ın ilk 100 bölümünde 200, 240, 270, 290 ve 300 yıldızda beş ayrı dekor açar.
-2. **Görevler** ekranındaki beş hedef, 100 bulmaca seçeneği arasından oyuncunun erişebildiği bölümlere göre belirlenir. Her satırda ilerleme ve tamamlanınca onay işareti görünür. Beş görev 7 günlük bir dekor, aynı haftanın yedi tam günü ayrıca 30 günlük bir dekor kazandırır. Türkiye saatiyle gün 00.00’da, hafta pazartesi başlar. Haftada bir kez bugünün görevlerinden sonra eksik bir gün telafi edilebilir.
+2. **Görevler** ekranı 0.14.0 ile yenilendi. Güncel koşulları ve [13 koleksiyonu](benim_dunyam.md#kusursuz) inceleyebilirsin.
 3. Bölüm sonunda ilk denemede üç yıldız kazanan oyuncu **+3 yıldız**, iki yıldızlık rekorunu üçe çıkaran oyuncu **+1 yıldız** görür. Artış yoksa o bölümün en iyi sonucu görünür. Yeni dekorlar sırayla tanıtılır. Karta dokunarak bir sonrakine geçebilirsin. Son köprüdeki ara mesaj kaldırıldı.
 4. **Benim Dünyam → Düzenle** içinde yeni dekorun kartı görünür olduğunda kilit açılma efekti oynar. Ödüller sekmesi en soldadır. Görev süresi, kalıcı sahiplik ilerlemesi ve yarışma ödülleri buradan izlenir. Adanın adını değiştirmek için üstteki isme dokun, en fazla 22 karakter yazıp kaydet. Yerel ad değişikliği galerideki yayını otomatik güncellemez.
 
@@ -116,7 +127,7 @@ Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca b
 
 - On dünyanın her birinde 40 ana model ve bu modeller altında 60 ek görünüm vardır. Toplam 1.000 dünya dekorunun dağılımı dünya başına 50 başlangıç ve yıldız ödülü, 20 rozet ödülü, 10 bölge ödülü ve 20 özel başarımdır. [Bahar’ın 100 dekoru](benim_dunyam.md#baharın-100-dekoru) tek tek listelenmiştir.
 - Tüm dünyalar açıldığında 322 başarım başlığı altında 391 ayrı kalıcı ödül kademesi vardır. Bunların 300’ü dünya kataloğundaki bölge ve başarım dekorlarıdır. Kalan 91’i genel başarımlar, yarışmalar ve ek kademeler için ayrılmıştır. Görev takviminde günlük ödül için 100, haftalık ödül için 52 seçenek vardır.
-- Takvimden kazanılan aynı dekor, her tekrarda kullanım süresi kazanır ve beşincide kalıcı olur. Oyuncu daha önce kazandığı bir dekoru sonraki ödüller için sabitleyebilir. Süresi dolan kopyaların konumları saklanır. Ödülü yeniden kazanıp **Eski yerine koy** seçeneğini kullanarak boş kalan konumlara geri dönebilir.
+- Takvimden kazanılan aynı dekor, her tekrarda kullanım süresi kazanır ve beşincide kalıcı olur. Sıradaki ödül her kazanımda otomatik seçilir. Süresi dolan kopyaların konumları saklanır. Ödülü yeniden kazanıp **Eski yerine koy** seçeneğini kullanarak boş kalan konumlara geri dönebilir.
 - Bölümün gün içindeki en iyi sonucu günlük yıldız görevine katkı verir. Genel yıldız ve dünya kilitleri için bölümün tüm zamanlardaki en iyi sonucu geçerlidir. Deneme dünyası, kişisel adanın ödül sayacını ilerletmez.
 
 **Mobil çizim ve ses**
@@ -254,7 +265,9 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/catalog.js, public/puzzles-v1.bin, scripts/generate-worlds.mjs | Doğrulanan katalog, çözüm ve üretim |
 | src/progress.js, src/play.js | Puanlama, kalıcı kayıt ve geçiş |
 | src/hub.js | Bulmaca, ada, galeri ve görev sonuçlarının işlenmesi, açılmamış bildirimler ve konum kurtarma |
-| src/achievements.js, src/missions.js | Başarım kademeleri, görev takvimi, telafi ve süreli sahiplik |
+| src/achievements.js, src/missions.js | Başarım kademeleri, günlük katkı, sahiplik, ödül ve bonus kayıtları |
+| src/missionCalendar.js, scripts/mission-guide.mjs | Üç zorluk kademesi, 365 günlük döngü ve takvim çıktısı |
+| src/perfect.js | 13 koleksiyon, 52 kalıcı dekor ve Efsanevi Ada Ustası anıtı |
 | src/Panels.jsx, src/panels.css | Başarımlar ve Görevler ekranları, ilerleme işaretleri ve ödül ayrıntıları |
 | src/PrizeArt.jsx, public/prize-art.webp | Sık kullanılan hedef ve ödül simgeleri |
 | src/worlds.jsx, src/worlds.css, src/controls.jsx | Dünyalar, bölgeler ve hamle göstergesi |
@@ -301,6 +314,10 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | dist/ | GitHub Pages için üretilen güncel statik dosyalar |
 
 ## 5. Kontrol sonuçları
+
+### 0.14.0
+
+193 otomatik test geçti. 261 haftalık ödül akışı, beşinci kazanım, süre dolması, eski kayıtlar, ek hakların tüketimi, çevrimdışı açılış ve önbellek geçişi doğrulandı. Beş oyuncu profiliyle 730 ardışık gün oynatıldı. Mobil Chromium kontrollerinde 320 ve 390 piksel genişlikte ve yatay ekranda görevler, yardım, sahiplik, ödüller ve fotoğraf çekimi denendi. Fiziksel telefon performansı ayrıca ölçülmeli.
 
 ### 0.13.0
 
@@ -402,7 +419,7 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 - [ ] Fiziksel iPhone Safari ve Android Chrome'da kalabalık ada, 360° kamera, hızla art arda dekor yerleştirme, ısınma, yerel kayıt ve fotoğraf paylaşımını ölç.
 - [ ] Sık kullanılan dekorları bulma süresini oyuncularla ölç. 24 kartlık sayfalarda arama, favoriler, görünüm seçimi ve süreli ödüllerin anlaşılmasını değerlendir.
-- [ ] Gün ve hafta değişimini, eksik gün telafisini, süre dolarken açık kalan editörü ve konumları dolmuş dekorların geri yüklenmesini fiziksel cihazlarda dene.
+- [ ] Fiziksel cihazda gün ve hafta değişimini, 5 ve 7 günlük ödülleri, süre dolarken açık kalan editörü ve konumları dolmuş dekorların geri yüklenmesini kontrol et.
 - [ ] On üç sakini farklı adalara dağıtıp gündüz ve gece görünümünde pil tüketimini ve kare sürelerini fiziksel cihazlarda karşılaştır. Eski ada kaydı, tam kapasitedeki adaya davet, dinlendirme ve yeniden çağırmayı da dene.
 - [ ] Dokunmaya tepki veren ağaç ve salıncak, kameranın uzaklığına göre değişen su sesi ve serbest köprü yerleştirme seçeneklerini değerlendir.
 - [ ] İçerik bildirme, yayın kurtarma, oy suistimalini sınırlama ve geniş galeriler için sunucuda sayfalama ekle.
@@ -435,10 +452,10 @@ npm run preview
 
 `npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve `benim_dunyam.md` belgelerini aynı sürümle güncelle.
 
-[ADACIK-v0.13.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
+[ADACIK-v0.14.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
 
 ```sh
-git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.13.0.zip HEAD -- . ':(exclude)docs'
+git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.14.0.zip HEAD -- . ':(exclude)docs'
 ```
 
 Yerel önizleme açıkken Playwright ve Chromium kurulu bir ortamda `node art/life-check.cjs` ile 3B denemeyi çalıştır. `FLAT=1 node art/life-check.cjs` komutu aynı akışı WebGL kapalıyken dener. Betik varsayılan olarak 4173 bağlantı noktasını kullanır. Farklı bir sunucu için `PORT`, tarayıcının dosya yolu için `CHROMIUM` ayarlanabilir.

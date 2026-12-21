@@ -1,8 +1,16 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.13.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.14.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip)
 
 Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.14.0 · Üç görev ve kusursuz hafta
+
+[Görev ekranını dene](https://yasin-kr.github.io/adacik/?deneme=gorevler) · [365 günlük plan ve tüm ödüller](GOREV-TAKVIMI.md) · [13 koleksiyonu gör](benim_dunyam.md#kusursuz)
+
+Her gün üç görevi bitirince 7 günlük bir dekor kazanırsın. Haftanın herhangi beş gününü tamamlarsan 30 günlük ikinci bir dekor açılır. Yedi günü de tamamlarsan ayrıca **kalıcı bir dekor** alırsın.
+
+Ödül sırası sana aittir. Ara verdiğinde sıradaki ödül değişmez. Bir dekorun süresi dolsa da sahiplik yıldızları saklanır. Aynı dekoru beşinci kez kazandığında hep senin olur. Deneme bağlantısında günün ödülüne dokunarak 2/5 örneğini görebilirsin. Deneme, kişisel kaydını değiştirmez.
 
 ## 0.13.0 · Yolculuk ve keşifler
 
@@ -43,7 +51,7 @@ Yeni oyuncuların adasına Filiz 10, Çınar 20, Fındık 40 ve Atlas 60 farklı
 
 **Başarımlar** ekranında bir hedefe dokunarak ödülünü ve ne kadar ilerlediğini gör. Örneğin Bahar’ın ilk 100 bölümünde 200 yıldız Bronz saksıyı, 300 yıldız Altın meşeyi açar. Her kademenin ayrı bir kalıcı dekoru var. Düşük puanlı bir bölüme geri dönüp rekorunu geliştirebilirsin.
 
-Beş farklı bölümü tamamlayınca **Görevler** ekranında her gün beş bulmaca hedefi bulacaksın. Beşini bitirince 7 günlük, pazartesiden pazara yedi günü tamamlayınca ayrıca 30 günlük bir dekor kazanırsın. Haftada bir eksik günü telafi edebilirsin. Sevdiğin ödülü kartından sabitle. Aynı dekoru beşinci kez kazanınca kalıcı olur.
+Beş farklı bölümü tamamladığında **Görevler** açılır. İki bulmacanın yanında kendi adanda yapabileceğin kısa bir iş çıkar. Adan henüz açılmadıysa üç hedef de bulmacadır.
 
 **Benim Dünyam → Düzenle** içinde her dünyaya ait 40 ana model ve 60 ek görünüm var. Böylece 400 model ve 600 görünümü, aynı modelin seçeneklerini tek kartta toplayarak gezebilirsin. Arama kutusuna `meşe` yaz, katman simgesinden görünümlere bak veya kalbe dokunarak birini favorilerine ekle. Görev ve yarışma dekorlarını **Ödüller** sekmesinde bulabilirsin. [Bahar’ın 100 dekoru ve açılma koşulları](benim_dunyam.md#baharın-100-dekoru)
 
@@ -83,7 +91,7 @@ Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan herkes adanın
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

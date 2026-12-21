@@ -1,7 +1,7 @@
 # Adacık · Benim Dünyam
 
-**0.13.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
-[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.13.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.13.0.zip)
+**0.14.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
+[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.14.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.14.0.zip)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
@@ -18,7 +18,7 @@ Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek baş
 | Tamamlanan bölüm | Yeni olanak |
 | ---: | --- |
 | 1 | İlk dekor |
-| 5 | Günlük beş bulmaca görevi ve haftalık ilerleme |
+| 5 | Günlük üç görev, haftalık ödül ve kusursuz hafta koleksiyonu |
 | 10 | Benim Dünyam’ı düzenleme ve Filiz |
 | 12 | Hediyeler ve posta |
 | 15 | Yol arkadaşlığı ve Filiz’in isteği |
@@ -172,7 +172,7 @@ Kendi dünyanda üstteki ada adına veya yanındaki kaleme dokun. **Adanın adı
 | --- | --- | --- |
 | Ana menü | Açılış ekranına dokun | Görev sayacını ve bekleyen ödül işaretlerini sağda gör. |
 | Başarımlar | Ana menü | Devam eden, tamamlanan veya gizli hedefleri gör. Bir kademeye dokunarak ödülünü incele. |
-| Görevler | Ana menü | Günün beş görevini, haftanın yedi gününü, telafi hakkını ve ödüllerini izle. |
+| Görevler | Ana menü | Üç görevi, tamamladığın günleri ve sıradaki üç ödülü izle. |
 | Dekorasyonlar | Benim Dünyam → Düzenle | Arama yap, bir modelin farklı görünümlerini incele ve favorilerine ekle. |
 
 **Ödüller** dekorasyon panelinin ilk sekmesidir. Süreli, kalıcı ve yarışma ödüllerini ayrı incele. Süresi devam eden dekoru yerleştir veya eski yerine koy.
@@ -572,12 +572,49 @@ Ana menüde kupa simgesini aç. **Devam eden** sekmesinde bir hedefe veya kademe
 
 ### Görev takvimi ve süreli ödüller
 
-- **Her gün beş görev.** Görev satırına dokununca tam olarak neyin sayıldığını görürsün. Oyun, günlük beşliyi 100 görev seçeneğinden belirler. Beşinci bölümden itibaren tüm görevler ana bulmacalarda ilerler. Dekor yerleştirme, ekim, ziyaret ve fotoğraf şartı yoktur.
-- **Tekrar oynama.** Günlük yıldız görevi her bölümün o günkü en iyi sonucunu sayar. Bir bölümü bugün iki ve sonra üç yıldızla bitirdiğinde bu göreve toplam üç yıldız eklenir. Daha önce zaten üç yıldızın varsa kalıcı yıldız toplamın aynı kalır. Günlük hamle görevine her farklı bölümden hedefi aşmadan en fazla 10 hamle sayılır.
-- **Yenilenme ve telafi.** Türkiye saatiyle her gün 00.00’da görevler yenilenir. Hafta pazartesi başlar. Bugünkü beş görevi bitirince aynı hafta kaçırdığın ilk günün kalan görevlerini tamamlayabilirsin. Haftada bir gün telafi edilebilir. Yeni hafta başlayınca önceki haftanın telafisi kapanır.
-- **Ödül süreleri.** Beş görevi tamamladığın anda 7 gün kullanabileceğin bir dekor açılır. Pazartesiden pazara yedi günü tamamlayınca ayrıca 30 günlük bir dekor kazanırsın. Ödüller kendiliğinden eklenir. Süre ödülü kazandığın anda başlar. Günlük ödül takviminde 100, haftalık ödül takviminde 52 seçenek vardır.
-- **Sabitleme.** Günlük veya haftalık ödül kartına dokunup daha önce kazandığın bir dekoru sabitle. İlgili takvimde beşinci kazanıma kadar bu dekoru hedeflersin. **Takvimi izle** ile olağan sıraya dönebilirsin. Sabitleme telafi ödülünü değiştirmez.
-- **Kalıcı sahiplik.** Aynı dekoru yeniden kazanmak kalan süresine 7 veya 30 gün ekler. Süre bitmişse yeni süre kazanım anından başlar. Beşinci kazanımda dekor kalıcı olur. **Ödüller** alanında her kazanım için bir onay işareti görünür.
+<a id="kusursuz"></a>
+
+### 0.14.0 · Günlük görevler ve kusursuz hafta
+
+[Görev ekranını dene](https://yasin-kr.github.io/adacik/?deneme=gorevler) · [365 günlük plan ve tüm ödüller](GOREV-TAKVIMI.md)
+
+- **Günün üç görevi** beş farklı bölümden sonra açılır. İki hedef ana bulmacalarla ilgilidir. Benim Dünyam açıksa üçüncü görev kısa bir ada etkileşimidir. Ada henüz kapalıysa bir bulmaca hedefi daha gelir.
+- **Kısa etkileşimler** arasında bir sakine selam vermek, hediye vermek, fotoğraf çekmek, başka bir temaya geçmek, evcil dosta dokunmak ve bir adayı ziyaret etmek vardır. Seçili bir yol arkadaşın varsa onunla bir bölüm bitirme görevi de gelebilir. Hediye stoğu, tema seçenekleri ve açılmış özellikler dikkate alınır. Ziyaret için örnek adalar da sayılır.
+- **Bugünün ilerlemesi** yalnızca bugün yaptığın işlemlerle artar. Bir bölümü bugün önce iki, ardından üç yıldızla bitirirsen günlük göreve üç yıldız eklenir. Genel yıldız toplamın yalnızca önceki rekorunu geçtiğinde artar. Keşif rotaları ana bölüm görevlerini ilerletmez. İpucu kullanmak görevi bozmaz.
+- **Günler** Türkiye saatiyle gece yarısında yenilenir. Hafta pazartesi başlar. Haftalık ödül için beş günün art arda gelmesi gerekmez. İki gün kaçırabilirsin.
+- **Ekranda** günün ödülüne dokunarak büyük görseli ve sahiplik yıldızlarını görürsün. Görev satırları ve haftalık kartlar doğrudan ilerlemeyi gösterir. Soru işareti üç ödülün koşullarını açıklar.
+
+| Hedef | Ödül | O gruptaki tüm dekorlar kalıcı olduğunda |
+| --- | --- | --- |
+| Bugün 3/3 görev | 100 dekordan biri, 7 gün | 1 ipucu |
+| Haftada 5 gün | 52 dekordan biri, 30 gün | 3 ipucu ve 3 geri alma |
+| Haftada 7 gün | İlave 1 kalıcı koleksiyon dekoru | 5 ipucu ve 5 geri alma |
+
+**Sıradaki ödül** kazanır kazanmaz görünür. Her grubun sırası ayrı ilerler. Oynamadığın gün sırayı değiştirmez. Önce hiç kazanmadığın dekorlar, sonra en az yıldızı olanlar sırayla gelir. Örneğin Çiçekli bisikleti iki kez kazanmışsan, üçüncü kez karşına geldiğinde iki yıldızı doludur. Kullanım süresi dolmuş olsa bile bu yıldızlar silinmez. Beşinci yıldızla dekor kalıcı olur. Görev yıldızları bulmaca yıldızlarından ayrıdır.
+
+**Kusursuz haftaların** art arda gelmesi gerekmez. Her dördüncü kusursuz haftada bir set tamamlanır. **Benim Dünyam → Düzenle → Ödüller → Kusursuz hafta** yolunu izle.
+
+| Kusursuz hafta | Koleksiyon | Kazanım sırası |
+| ---: | --- | --- |
+| 1–4 | Ay Bahçesi | Ay ağacı · Yıldız göleti · Hilal kapısı · Yıldızlı gece köşkü |
+| 5–8 | Ejderha Vadisi | Ejderha yumurtası · Kristal ejderha yuvası · Kanatlı heykel · Ejderha kulesi |
+| 9–12 | Bulut Krallığı | Altın bulut salıncağı · Gök köprüsü · Uçan çeşme · Bulut sarayı |
+| 13–16 | Sakura Rüyası | Pembe köprü · Japon feneri · Çiçekli koi göleti · Sakura tapınağı |
+| 17–20 | Peri Ormanı | Orman perisi evi · Parıltılı mantar · Büyülü kuyu · Peri ağacı |
+| 21–24 | Kayıp Krallık | Antik sütun · Taş muhafız · Kraliyet çeşmesi · Kayıp kale |
+| 25–28 | Kristal Kış | Buz heykeli · Kar küresi · Kristal çam · Buz sarayı |
+| 29–32 | Okyanus Efsanesi | İnci kabuğu · İnci mercan ağacı · Yunus çeşmesi · Su tapınağı |
+| 33–36 | Kelebekler Vadisi | Altın kelebek kemeri · Renkli çalı · Çiçekli köprü · Kelebek köşkü |
+| 37–40 | Anka Diyarı | Ateş çiçeği · Altın yumurta · Anka heykeli · Anka tapınağı |
+| 41–44 | Kozmik Ada | Yüzen gezegen · Yıldız taşı · Galaksi kapısı · Gözlemevi |
+| 45–48 | Gökkuşağı | Renkli çeşme · Prizma köprüsü · Işıklı ağaç · Prizma kulesi |
+| 49–52 | Adalar Efsanesi | Altın köprü · Kraliyet tacı · Efsanevi heykel · Gökyüzü tahtı |
+
+52 kusursuz haftanın sonunda **Efsanevi Ada Ustası** unvanı, altın çerçeve, hareketli taç ve özel anıt açılır. Başarımlar ve adanda bu unvanı görebilirsin. Keşfet’te eski bir yayını güncellemek için adanı yeniden yayımla. Unvan görseldir ve oylamayı etkilemez.
+
+**Bonus hakları** ana bölümlerde ve keşiflerde ortaktır. Her türde önce bölümün üç ücretsiz hakkı kullanılır. Kullanmadığın bonuslar saklanır. Yeniden başlatmak ücretsizdir ve harcanmış bonusları geri getirmez.
+
+- **Kalıcı sahiplik.** Yeni kazanımda süren devam ediyorsa 7 veya 30 gün eklenir. Süre bitmişse yeni süre kazanım anından başlar.
 - **Süre dolduğunda.** Geçici kopyalar adadan kalkar, yerleri ve yönleri saklanır. Aynı dekoru yeniden kazanırsan **Ödüller → Eski yerine koy** boş konumları geri yükler. O yere başka bir dekor koyduysan yeni düzenin korunur.
 
 Haftalık yarışma ve haftalık görev birbirinden bağımsızdır. Görevleri tamamlamak için adanı yayımlaman veya bir yarışmada dereceye girmen gerekmez.
@@ -605,7 +642,7 @@ Bazı başarımlar, oyuncu koşulu keşfedene kadar sürpriz olarak saklanabilir
 
 ## 11. Ana ekran ve kişiselleştirme
 
-Ana menüde **Görevler** simgesi günün ilerlemesini 0/5–5/5 arasında gösterir. **Başarımlar** üzerindeki nokta yeni bir başarıma, **Benim Dünyam** üzerindeki nokta henüz görmediğin bir ödüle işaret eder. Oyna veya Devam et düğmesinin altında iki seçenek bulunur.
+Ana menüde **Görevler** simgesi günün ilerlemesini 0/3–3/3 arasında gösterir. **Başarımlar** üzerindeki nokta yeni bir başarıma, **Benim Dünyam** üzerindeki nokta henüz görmediğin bir ödüle işaret eder. Oyna veya Devam et düğmesinin altında iki seçenek bulunur.
 
 - **Bölümler** ile bulmacalara ve keşfedilen dünyalara gidilir.
 - **Benim Dünyam** ile kişisel adaya gidilir. Keşfet’e buradan ulaşılır.
@@ -651,7 +688,7 @@ Oyuncu adaları, oylama ve yayın internet gerektirir. İlk çevrimdışı kurul
 - 0.12.0 sürümünde ada kaydındaki isteğe bağlı `life` alanı arkadaşlıkları, evleri, hayvanları, posta kutusunu, hediye stoğunu ve anı tarihlerini taşır. Paylaşımda yalnız etkin sakinlerin kalıcı evleri ile seçili hayvanın türü, görünür takip ilişkisi, adası ve minderi gönderilir. Puanlar, evcil hayvan isimleri, favoriler, diğer hayvanlar, stoklar, mektuplar ve anılar cihazda kalır.
 - `adacik-save-v3` bulmacaları, `adacik-island-v1` kişisel adayı saklar. Ada verisi sürüm 2’ye geçerken eski ad, kamera, temalar ve iki yan adadaki dekorlar korunur. Odak, dokuz ayrı büyüme kademesi ve tema seçimi saklanır. Deneme anahtarları `adacik-island-v1-try-` ile başlar.
 - Ada kaydındaki `residents` yalnızca varsayılan ayarları değişen sakinlerin kimliğini, adını, kıyafetini, yaşadığı adayı ve etkin olup olmadığını saklar. Eksik alanlar eski kayıtları geçersiz kılmaz. Her hareketin konumu sahnede yeniden hesaplanır. Gündüz ve gece denemelerinin anahtarları `adacik-island-v1-try-gunduz` ve `adacik-island-v1-try-gece` olarak ayrılır.
-- `adacik-missions-v1` aynı haftanın görevlerini, kısmi ilerlemeyi, telafi hakkını, sabitlenen ödülleri, kazanım sayılarını ve bitiş zamanlarını saklar. Gün ve hafta hesabı cihaz saatini Türkiye saatine göre değerlendirir.
+- `adacik-missions-v1` içindeki ikinci kayıt biçimi bu haftanın tamamlanmış günlerini, bugünkü bölüm katkılarını, ödül sürelerini, kazanım sayılarını, kusursuz haftaları ve bonus haklarını saklar. Daha eski kayıtların ödülleri ve aynı güne ait eşleşen hedefleri taşınır.
 - `adacik-hub-v1` genel ve temaya göre sayaçları, üç yıldız serilerini, podyum sayılarını, görülmemiş dekorları ve süresi biten kopyaların konumlarını tutar. Önceki adalarda kayıtlı dekorlar ve yan adalar ilk değerlendirmeye girer. Başlangıç fidanı bu sayımdan çıkarılır.
 - Ada kaydının `:favorites` ve `:recent` ekli anahtarlarında favoriler ve son kullanılan 15 dekor saklanır. Her denemenin kendi listesi vardır.
 - `adacik-gallery-device-v1` anonim yayın anahtarını, `adacik-gallery-prizes-v1` kazanılan dereceleri, `adacik-discovery-stars-v1` yer imlerini tutar. Yerel kayıt kapalıyken oylama ve yayın yapılamaz.
@@ -724,7 +761,7 @@ Yerel kayıt çevrimdışı çalışır. Gelecekte kapak görseli dünya düzeni
 - [ ] Bulutköy denemelerinde ayrı kayıtları, saat değişimini ve dört rutini kontrol et. Sıfırlamanın yalnızca açık denemeyi etkilediğini doğrula.
 - [ ] Hareketi azaltma seçeneğiyle ve WebGL kapalıyken sakin seçimini, ekran döndürmeyi ve fotoğraf kadrajını dene.
 - [ ] 99 Bahar yıldızından 102’ye çıkarken **+3 yıldız** ve Meşe ödülünü kontrol et. Düzenleme panelini erken kapatıp açarak kartın kilit efektinin ilk tam görünümde oynadığını doğrula.
-- [ ] Görevlerden birini yarıda bırak. Ertesi gün beş görevi bitir, telafide eksik sayacın korunduğunu ve aynı hafta ikinci bir telafi verilmediğini doğrula.
+- [ ] Bir görevi yarıda bırak. Ertesi gün taze sayaçları, aynı ödülü ve haftanın farklı beş günündeki ödül geçişini doğrula. Yedi günün sonunda hem kalıcı dekoru hem sıradakini kontrol et.
 - [ ] İki geçici kopyadan birinin yerine yeni dekor koy. İlk ödülü tekrar kazandığında boş konumun geri geldiğini, dolu konumun korunmasını ve beşinci kazanımın kalıcı olmasını doğrula.
 - [ ] Düzenleme kilitliyken ada adını kaydet, yeniden açıp adı doğrula. Keşfet’te ziyaret edilen başka bir oyuncunun adının değiştirilemediğini kontrol et.
 
