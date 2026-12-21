@@ -1,7 +1,7 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.11.0 · 21 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.11.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.11.0.zip)
+**0.12.0 · 21 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.12.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
 
@@ -68,6 +68,19 @@ Kayıt anahtarı `adacik-save-v3`. Sonuçlar dünya başına, denemeler bölüm 
 Cihaz depolaması kullanılamıyorsa oyun uyarı gösterir ve o oturum boyunca bellekte çalışır. Tarayıcı verilerini silmek yerel kayıtları kaldırır. Cihazlar arasında eşitleme henüz yoktur.
 
 ## 3. Neler değişti?
+
+### 0.12.0 · Arkadaşlık ve yolculuk
+
+[Adada yaşam](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Filiz’le 19. bölüm](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [İlk dostum](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=pets)
+
+- [Altı ekran ve ödül tablosu](benim_dunyam.md#dostlar) · Profil, hediyeler, yol arkadaşlığı, ev düzenleme, sahiplenme ve Ada mağazası aynı ada kaydını kullanır. Ek olarak anılar, mektuplar ve dört günlük etkinlik vardır.
+- Eski v1 ve v2 adaları `life` alanı olmadan açılır. İsteğe bağlı yeni alanın doğrulaması `src/personal/life.js` içindedir. `islandStorage.js` yazma hatasında oturum içi kopya tutar. `journey.js` bölüm başında ve bitişinde kayıt okur. Her hareket karesinde depolama erişimi yapılmaz.
+- `?deneme=dostlar` ile `?deneme=yoldas` gündüz örneğini kullanır. Deneme bulmacalarının yıldızları bellekte kalır. Gerçek kayıtta yalnız açılan dünyaların sakinleri seçilebilir.
+- `src/buddy.js` arkadaş göstergesini dokunma alanlarının dışında konumlandırır. Düğme alanı en az 44 piksel kalır. Profil çubuğu kart genişliğinin %82’sini kullanır. Arkadaş seçili değilse yolculuk çizimi yüklenmez.
+- `Profile.jsx`, `Life.jsx`, `Pets.jsx` ve `Houses.jsx` yeni görünümleri yönetir. Onaylanan Filiz portresi, papatya, kızıl panda ve seçenek görselleri beş WebP dosyasından gelir. Toplam 1.011.370 bayt çevrimdışı pakete dahildir. Farklı sakinler, giysiler, dostlar ve evler için oyun modelleri de kullanılır.
+- `companions.js` ve `encounters.js` iki çizim yoluna konum ve hareket sağlar. 3B modelde ev başına iki çizim, hayvan ve minder başına birer çizim vardır. Tek aktif evcil dost ve ortak animasyon saati kullanılır. Kapalı panelin arkasındaki ada duraklar. Hareketi azalt tercihi ve WebGL 2 bulunmadığında Canvas görünümü korunur. Yoğun yerleşimlerde güvenli alan bulunamazsa piknik örtüsü, ateş veya dostluk ağacı çizilmez.
+- `publicSnapshot.js` paylaşım alanlarını hem istemcide hem sunucuda seçer. Kalıcı ev ve aktif dostun görünümü paylaşılabilir. Özel kayıtlar ve oturumluk ev önizlemeleri galeriye gönderilmez. Veritabanı şeması değişmedi.
+- **Satış öncesi açık iş** · Mağazada örnek fiyat ve ücretsiz önizleme vardır. Gerçek ücret almak için satış kanalı, ürün kimliği, ödeme sağlayıcısı, sunucuda makbuz doğrulama, hak geri yükleme ve iade işlemleri kurulup test edilmelidir. Test sürümü satın alma izni vermez.
 
 ### 0.11.0 · Benim Dünyam’da ada sakinleri
 
@@ -278,6 +291,13 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 
 ## 5. Kontrol sonuçları
 
+### 0.12.0
+
+- 161 otomatik test geçti. Eski ada kaydı, hediye tüketimi, posta, seviye sınırları, hayvanlar, ev geometrisi, dokunma tepkileri ve paylaşım gizliliği doğrulandı. Çevrimdışı paket kontrolü geçti.
+- Mobil Chromium görünümünde WebGL 2 ve Canvas 2D ile profil, ev, dost, bölüm bitişi ve deneme kaydı ayrımı kontrol edildi. Gösterge konumu 10.000 bölümde yedi ekran boyutunda ayrıca tarandı.
+- Yerel `npm run preview` sunucusu açıkken Playwright ve Chromium ile `node art/life-check.cjs` ve `node art/friends-check.cjs` çalıştırılır. Canvas için aynı komutların önüne `FLAT=1` eklenir. İsteğe bağlı `SHOTS` değişkeni mevcut çıktı klasörünü belirtir.
+- Fiziksel iPhone Safari ve Android Chrome üzerinde yoğun takımada, arka plana alıp dönme, ekran döndürme, fotoğraf paylaşma ve uzun oturumda pil/ısı ölçümleri bekliyor.
+
 ### 0.11.0
 
 - 142 otomatik test geçti. Önceki ada kayıtları, on üç sakinin ilerleme koşulları, dört kişilik kapasite, kayıt doğrulama, köprü yüksekliği, geçici çiçeklik ve gölet ile yayın gizliliği sınandı.
@@ -396,10 +416,10 @@ npm run preview
 
 `npm run dev` bir kez derler ve yerel sunucu açar. Değişiklikten sonra yeniden çalıştır. GitHub Pages kaynağı `main` dalının köküdür. `dist/` içindeki dosyaları dizin yapısını değiştirmeden köke kopyala. `.nojekyll` dosyasını koru. README, proje rehberi ve `benim_dunyam.md` belgelerini aynı sürümle güncelle.
 
-[ADACIK-v0.11.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.11.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
+[ADACIK-v0.12.0.zip](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip) kaynak dosyaların Git arşividir. Derlenmiş `docs/` kopyası dışarıda tutulur. Sürümün kaynak kaydı hazır olduğunda arşivi kaynak deposunda üretip statik yayının köküne ekle.
 
 ```sh
-git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.11.0.zip HEAD -- . ':(exclude)docs'
+git archive --format=zip --prefix=adacik/ --output=ADACIK-v0.12.0.zip HEAD -- . ':(exclude)docs'
 ```
 
 Yerel önizleme açıkken Playwright ve Chromium kurulu bir ortamda `node art/life-check.cjs` ile 3B denemeyi çalıştır. `FLAT=1 node art/life-check.cjs` komutu aynı akışı WebGL kapalıyken dener. Betik varsayılan olarak 4173 bağlantı noktasını kullanır. Farklı bir sunucu için `PORT`, tarayıcının dosya yolu için `CHROMIUM` ayarlanabilir.

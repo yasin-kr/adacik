@@ -1,8 +1,18 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.11.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.11.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.12.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip)
 
 Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.12.0 · Adada yaşam
+
+[Adada yaşam](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Filiz’le 19. bölüm](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [İlk dostum](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=pets)
+
+Bahar’ın ilk on bölümünü bitirdikten sonra **Benim Dünyam → Sakinler** yolunu izle. Bir sakinin portresinden hediye verebilir, evini tasarlayabilir veya onu yol arkadaşı seçip kaldığın bulmacadan devam edebilirsin. Küçük kalp göstergesine dokunduğunda arkadaşının seviyesini görürsün. Bir süre oyuna ara verirsen arkadaşlık puanın azalmaz.
+
+**Sakinler → Adada yaşam** menüsünde mektuplarını aç, anılarına bak, pikniğe git veya ilk evcil dostunu ücretsiz sahiplen. **Mağaza** içindeki altı Masal Evi’ni kendi adanda deneyebilirsin. 99,99 TL örnek fiyattır. Satış ve ödeme kapalıdır. [Altı ekranın bağlantıları ve ilerleme tablosu](benim_dunyam.md#dostlar)
+
+Yukarıdaki denemeler Bulutköy’ün gündüz örneğini kullanır. Kalıcı ada ve bulmaca kaydını değiştirmezler.
 
 ## 0.11.0 · Ada sakinleri
 
@@ -48,7 +58,7 @@ Parçalar dinledikçe indirilir. Çevrimdışı kurulum tamamlandıktan sonra bi
 
 **Başka adaları görmek için** ilk bölümden itibaren Benim Dünyam içindeki Keşfet’i aç. Beğenilerin o haftanın sıralamasına katılır. Türkiye saatiyle pazartesi 00.00’da yeni oylama başlar. Önceki haftanın en çok beğenilen üç oyuncu adası bir hafta boyunca sergilenir. Adacık örnekleri ayrı etiketlenir ve yarışmaya katılmaz.
 
-Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan herkes adanın düzenini ve sakinlere verdiğin adları görebilir. İsimlerde kişisel bilgi kullanma. Değişiklikleri **Yayını güncelle** ile gönderir, **Yayından kaldır** ile geri çekersin. Tarayıcı verilerini silersen yerel ilerlemeni ve yayınını yönetmek için gereken anonim anahtarı kaybedersin. [Kayıt, oylama ve yayın ayrıntıları](benim_dunyam.md#12-adaları-keşfet-ve-haftalık-oylama)
+Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan herkes adanın düzenini, etkin sakinlerin adlarını, evlerini ve seçili evcil dostunun görünümünü görebilir. İsimlerde kişisel bilgi kullanma. Değişiklikleri **Yayını güncelle** ile gönderir, **Yayından kaldır** ile geri çekersin. Tarayıcı verilerini silersen yerel ilerlemeni ve yayınını yönetmek için gereken anonim anahtarı kaybedersin. [Kayıt, oylama ve yayın ayrıntıları](benim_dunyam.md#12-adaları-keşfet-ve-haftalık-oylama)
 
 ## 10 dünya, 100 bölge, 10.000 bulmaca
 
@@ -60,7 +70,7 @@ Kendi adan sen yayımlayana kadar cihazında kalır. Yayımlarsan herkes adanın
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.11.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

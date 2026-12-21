@@ -1,11 +1,61 @@
 # Adacık · Benim Dünyam
 
-**0.11.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
-[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.11.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.11.0.zip)
+**0.12.0 · Tasarım ve geliştirme rehberi · 21 Aralık 2026**
+[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.12.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.12.0.zip)
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
 > **Bir dekoru ücretsiz çoğaltabilirsin.** Yıldızlar, ustalık rozetleri, başarımlar ve haftalık yarışma dereceleri kalıcı kullanım hakkı açar. Günlük ve haftalık görev dekorlarını süreleri boyunca aynı şekilde çoğaltabilirsin. Beşinci kazanımda onlar da kalıcı olur.
+
+<a id="dostlar"></a>
+
+## 0.12.0 · Dostlar ve evler
+
+[Adada yaşam](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Filiz’le 19. bölüm](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [İlk dostum](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=pets)
+
+İlk on Bahar bölümünü tamamlayınca **Benim Dünyam → Sakinler** açılır. Listede **Adada yaşam** düğmesini veya bir sakinin yüzünü seç. Sakinler düğmesindeki turuncu nokta, posta kutunda alabileceğin hediye olduğunu gösterir.
+
+| Ekran | Telefonda deneyebileceğin işlem |
+| --- | --- |
+| [Ada sakini](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=profile) | Oklarla sakini değiştir. Kalemle adını, Kıyafet ile giysisini veya adasını düzenle. Kalp çubuğu on seviyeyi açar. |
+| [Hediye ver](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=gift) | Papatya, çiçek balı, çilek veya deniz kabuğu seç. Tepkiyi ve gelen puanı gör. |
+| [Yol arkadaşı](https://yasin-kr.github.io/adacik/?deneme=yoldas) | Bulmacada sağ alttaki adayı iki kez döndür. Bağlantılar tamamlandığında yolculuk ve hatıra kaydını kontrol et. |
+| [Ev tasarımı](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=house) | Çatı, kapı, pencere ve bahçe için dörder seçenekten birini seç. Evi döndür, konumu değiştir ve kaydet. |
+| [İlk dostum](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=pets) | Tarçın’ı veya diğer dört dosttan birini seç. Adını değiştir, favorine ekle, sahiplen ve adada gör. |
+| [Ada mağazası](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=shop) | Gündüz ve gece ışığında altı evden birini seç. Adada ücretsiz dene ve önizlemeyi bitir. |
+
+İlk denemede Filiz 4. seviyede, 65/100 ilerlemeyle başlar. Gündüz örneğinin kayıtları bu ekranlarda ortaktır. Sonraki denemelerde kendi seçimlerin görünür. Deneme alanında **Örnekleri değiştir** üzerinden örneği sıfırlayabilirsin. Kendi adanda her sakin 1. seviyede başlar.
+
+### Arkadaşlık ve hatıralar
+
+Her sakinin puanı ayrıdır. Seviye başına 100 puan gerekir. 900 puanda gösterge dolu kalır. Oyuna girmediğin için puan, hediye veya sahiplenilen hayvan kaybetmezsin. Temel yol arkadaşlığı ilk seviyede kullanılabilir. Arkadaşını kaldırınca önceki bulmaca görünümü geri gelir. Hamle hedefi, geri alma hakkı, yıldız hesabı ve ipucu kuralları değişmez.
+
+| Seviye | Unvan | Kazanım |
+| --- | --- | --- |
+| 1 | Tanışık | Selamlaşma ve birlikte bulmaca |
+| 2 | Arkadaş | Dokunma tepkileri dörtten ona çıkar |
+| 3 | Yakın arkadaş | Kır pikniği, kamp ateşi ve yıldızları izleme |
+| 4 | Dost | Yolculuk mektuplarında çift hediye |
+| 5 | Can dostu | Kıyafette altın yıldız |
+| 6 | Sırdaş | Anılarda ve mektupta özel hikâye |
+| 7 | Yol arkadaşı | Bulmacada parıltı |
+| 8 | Aileden biri | Evde altın kalp süsü |
+| 9 | Ayrılmaz ikili | Fotoğraf modunda kameraya özel poz |
+| 10 | Sonsuz dostluk | Adada yer varsa sakinin yanında kendiliğinden beliren dostluk ağacı |
+
+**Puan kazanma** · İlk kez tamamlanan ortak bölüm 7, günlük ilk tekrar 1, ilk selam 2, fotoğraf ve sevilen türde dekor 5, yeni ev 10, yeni hayvan 5 puan verir. Dilek tutmak 15, diğer üç etkinlik ayrı ayrı 6 puandır. İlk tamamlamalar ve stoktan verilen hediyeler dışında puan hakkı sakine ve cihazın yerel gününe göre yenilenir. Aynı gün sık sık selam verebilirsin. İkinci selamda yeniden puan verilmez.
+
+**Hediyeler** · Başlangıçta üç papatya demeti, iki bal, iki çilek ve bir kabuk bulunur. Bir hediye 10 puan kazandırır ve stoktan bir adet düşer. Denemelerde stok serbesttir. Oyuna girdiğin günlerde ilk ada ziyareti, seviye atlama, dilek ve yolculuk mektupları stoğu yeniler. Posta kutusu son 40 mektubu saklar. Eski bir mektup kutudan çıkarsa alınmamış hediyesi stoğa eklenir. Bir türden en fazla 999 adet saklanır.
+
+**Anılar** · İlk ortak yolculukta ve ardından her beş yolculukta hatıra gelir. Örneğin Filiz tohum, Çınar sedef kabuk, Fındık küçük kitap ve Atlas taze elma getirir. [Anılar](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=album) ilk karşılaşmayı, ilk hediyeyi, 100. yolculuğu, ilk karı ve diğer özel anları tarihle saklar. Fotoğrafların kopyası kayıt dosyasına eklenmez. Görseli saklamak için fotoğraf modunda kaydet veya paylaş.
+
+### Evler ve evcil dostlar
+
+Her sakine bir ev tasarlayabilirsin. Ev sahibinin adasında uygun bir kır evi varsa onun yerini kullanır. Özel evi kaldırdığında eski dekor geri görünür. Konum seçerken sahibinin adasında boş bir yere dokun. Ev başka bir adaya taşınırken yeterli yer yoksa önce alan aç. **Kır evi** envanter dekorunun 600 Bahar yıldızı koşulu ayrı tutulur.
+
+Yavru köpek, yavru kedi, kızıl panda, kutup tilkisi ve yavru ejderhadan ilk seçimin ücretsiz. Diğer dört sahiplenme sırasıyla 100, 300, 500 ve 1.000 toplam yıldızda açılır. Yıldız harcanmaz. Aynı anda bir dost görünür. **Yuva** içinden minder, ada ve takip edeceği sakini seçebilir, serbest dolaşmasına da izin verebilirsin. Gece uyur, dokununca tepki verir. Açlık ve bakım borcu yoktur.
+
+**Masal Evleri** · Ay Sarayı, Mantar Ev, Gül Köşkü, Ağaç Ev, Kar Kulübesi ve Balkabağı Evi oturumluk önizlemelerdir. 99,99 TL sadece tasarımda kullanılan örnek paket fiyatıdır. Para çekilmez, satın alma kaydı oluşmaz. Deneme kalıcı evin üzerine yazılmaz.
 
 ## 0.11.0 · Oyuncu rehberi
 
@@ -535,6 +585,7 @@ Oyuncu adaları, oylama ve yayın internet gerektirir. İlk çevrimdışı kurul
 
 ### Güncel kayıtlar
 
+- 0.12.0 sürümünde ada kaydındaki isteğe bağlı `life` alanı arkadaşlıkları, evleri, hayvanları, posta kutusunu, hediye stoğunu ve anı tarihlerini taşır. Paylaşımda yalnız etkin sakinlerin kalıcı evleri ile seçili hayvanın türü, görünür takip ilişkisi, adası ve minderi gönderilir. Puanlar, evcil hayvan isimleri, favoriler, diğer hayvanlar, stoklar, mektuplar ve anılar cihazda kalır.
 - `adacik-save-v3` bulmacaları, `adacik-island-v1` kişisel adayı saklar. Ada verisi sürüm 2’ye geçerken eski ad, kamera, temalar ve iki yan adadaki dekorlar korunur. Odak, dokuz ayrı büyüme kademesi ve tema seçimi saklanır. Deneme anahtarları `adacik-island-v1-try-` ile başlar.
 - Ada kaydındaki `residents` yalnızca varsayılan ayarları değişen sakinlerin kimliğini, adını, kıyafetini, yaşadığı adayı ve etkin olup olmadığını saklar. Eksik alanlar eski kayıtları geçersiz kılmaz. Her hareketin konumu sahnede yeniden hesaplanır. Gündüz ve gece denemelerinin anahtarları `adacik-island-v1-try-gunduz` ve `adacik-island-v1-try-gece` olarak ayrılır.
 - `adacik-missions-v1` aynı haftanın görevlerini, kısmi ilerlemeyi, telafi hakkını, sabitlenen ödülleri, kazanım sayılarını ve bitiş zamanlarını saklar. Gün ve hafta hesabı cihaz saatini Türkiye saatine göre değerlendirir.
