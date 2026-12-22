@@ -1,9 +1,82 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.16.0 · 22 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.16.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.16.0.zip)
+**0.17.0 · 22 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.17.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.17.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.17.0 · İlerleme, çarşı ve Keşfet
+
+Oyuncu rehberleri [Başarımlar](BASARIMLAR.md), [Günlük görevler](GOREV-TAKVIMI.md) ve [Benim Dünyam](benim_dunyam.md) sayfalarında günceldir. Bu sayfa sürümün teknik kararlarını, geçiş adımlarını ve test kapsamını açıklar. Önceki sürümlerin günlüğü en altta bulunur.
+
+### Ekran akışı
+
+- Ana menü başlangıçta Oyna, Bölümler ve Ayarlar’ı gösterir. İlk tamamlamada Devam et etkinleşir. 5 farklı bölümde Hedefler, 10’da Benim Dünyam, 15’te Bulut Çarşısı ve yol arkadaşı, 25’te Dost mağazası, 30’da Plus görünür. Açılış tanıtımlarını ana menüye döndüğünde topluca okuyabilirsin. Önceden kullanılan özelliklerin erişimi korunur.
+- Bölüm sonunda sadece yeni yıldız farkı yazılır. Örneğin bir yıldızı üçe yükseltmek +2, aynı derece +0 gösterir. Ödüller yine kayda geçer ve Hedefler → Son ödüller’de görünür. Yeni bölge geçişi, dünya açılışı, isteğe bağlı seri kurtarma ve final ayrı akışlardır.
+- Görevler her gün üç kısa eylem izler. Erişim varsa görevlerden biri kişisel adaya ayrılır. Türkiye saati esas alınır. 5/7 kalıcı model, 7/7 özel görünüm verir. Aynı kart iki görünümü de saklar. 52 model tamamlanınca eksik özel görünümler ve ek haklar devreye girer. Süreli ödül yoktur.
+- Başarımlar → Ustalık’ta dünya seçimi Kusursuz Yüz, Adalar Ustası ve Dünya Ustası hedeflerini birlikte değiştirir. Bahar teması ilk günden açık olduğu için orada ayrı bir tema kartı bulunmaz. Diğer sekmesinde üç derece, Misafir, Sevilen Ada, Usta Mimar ve Takımadalar ayrı kartlardır.
+- İlk Köprüm tahta köprüyle başlar. Köprü Ustası var olan köprü seçiciyi doğrudan açar. Kazanılan köprüyü oyuncu seçer. Sekiz yan adayı açmak ayrı bir köprü verir. Sakinlerin hepsi yol arkadaşı aksesuarlarını kullanabilir.
+- Gezgine bağlı ek hedefler, bölgesel ustalık kopyaları, eski sıralama serileri, su ve tekrar ödülleri kaldırıldı. Ada Yolculuğum, Dost İstekleri, Keşif Haritası, 75 ek bulmaca ve her beş bölümdeki paket kaldırıldı. Ana oyundaki 10.000 bulmaca, su kanalları ve arkadaşlık ilerlemesi korunur.
+
+### Ustalık ve seri kuralları
+
+1. Her dünyanın 10, 20, …, 1.000 numaralı bölümlerinin en iyi dereceleri ayrı sayılır. Üç yıldız alan bölüm bir puan getirir. Geri alma, harcanan hamle sayısını azaltmaz. İpucu kullanımı puanı düşürmez.
+2. Her on puan bir dekor verir. Örneğin Bahar’da 10, 20, 30 ve devamında 100’e kadarki her onuncu bölümü üç yıldızla bitirince ilk dekor açılır. Kaçırılan puanlar tekrar oynayarak alınır. Koşullar aynı bölüm için ikinci kez ödeme yapmaz.
+3. Bir dünyanın 500 yıldızı sıradaki dünyayı ve o dünyanın yapısını açar. Adanın temasını seçme hakkı aynı dünyada 3.000 yıldız gerektirir. Bir yapıdan takımada başına en fazla bir kopya bulunur. Başka adalara taşınabilir. Yapıya dokununca kısa açıklaması görünür.
+4. Üç yıldız serisi farklı bölümlerle büyür. Bir ya da iki yıldızlı sonuçta tamamlanan reklam seriyi korur. Günlük sınır yoktur. 30 günlük seri ise tekrar dahil her gün tek bölüm bitirmeyi izler. Bu iki seri ve haftalık görev birbirinden bağımsızdır.
+5. Mutlak Ustalık, 10.000 tamamlama, 30.000 yıldız ve 1.000 bölümlük üç yıldız rekoru ister. Rozet, unvan, kupa ve görünümlerin tam tablosu [başarım rehberinde](BASARIMLAR.md) yer alır.
+
+### Kayıt geçişi ve performans
+
+- Ana kayıt anahtarları sabittir. `src/progress.js` ustalık puanlarını eski bölüm sonuçlarından hesaplar. `src/hub.js` önceki hedef kurallarını yalnızca ilk geçişte değerlendirerek alınmış parçaların kimliklerini, daha önce uygulanmış temaları ve yerleşimleri taşır. `src/missions.js` eski süreli ödülleri kalıcılaştırır. Eski yerinde boşluk kalmayan parçalar envanterde kalır.
+- Geçişi izleyen her bölüm sonunda yalnızca değişen dünya ve varsa yeni açılan dünya okunur. Görev yılı tarayıcıya bir belge olarak indirilmez. Açılışta tüm ödül görselleri yüklenmez. Çarşı ayrı bir kod paketiyle gelir. Dekor kartı çizimleri en çok 48 küçük yüzeyi bellekte tutar. 3B ve hafif 2B çizimde aynı kupa ve yapı tarifi kullanılır.
+- İlk çevrimdışı dosya grubu 87 dosya ve 3.013.175 bayttır. Cihaz hazır olduğunda önbellek 115 dosya ve 6.533.183 bayta ulaşır. Müzikler istek üzerine gelir. Yeni sürüm eski sekmelerin kullandığı dosyaları silmez.
+- Olağan yedek akışı otomatik yayın izni ve anonim cihaz kimliğini taşımaz. Yedekten geri dönen ada kendiliğinden halka açılmaz. Yalnızca izinli adanın herkese açık alanları sunucuya gider. Değişiklikler toplu iletilir. Sürükleme sırasında her karede ağ isteği yapılmaz.
+
+### Keşfet ve yayın
+
+[Keşfet hizmeti](https://adacik-kesfet.theyasin522757.chatgpt.site/) oyunla aynı derlemeyi sunar. GitHub Pages ana sürümüdür. İki adresin tarayıcı kayıtları ayrıdır.
+
+- Sunucuda `social/drizzle/0002_auto_gallery.sql` yeni sütunlar ve günlük oy tablolarını ekler. Eski oy tablosu kalır. İlk okuma geçmiş oyları tekrar çalıştırılabilir tek işlemle taşır. Yedekler ve podyum arşivi korunur.
+- Eski elle paylaşılan ada, sahibi otomatik yayını açana kadar elle yönetilir. Açık izin sonrasında son kayıtlı düzen, sayfa kapanışı ulaşırsa hemen veya son değişiklikten bir saat sonra ilk istekte etkinleşir. İzin geri çekilince taslak ve yayın kaldırılır.
+- Oylar sunucuda Türkiye gününe göre tekilleştirilir. Aynı adaya aynı haftada başka bir gün oy için yeni bir düzen gerekir. Oyuncu kendi adasına oy veremez. Podyum önceki haftanın kapanış düzenini saklar. Örnekler sıralamaya girmez. İlk üç ayrı ayrı 10, 5, 3 ipucu ve derecesine ait sayaçlı kupa kazanır.
+- Sınır anonim tarayıcı kimliğiyle çalışır. Çoklu cihazları aynı kişi olarak doğrulamaz. Yük kapasitesi fiziksel cihazlarda ve yüksek eşzamanlı trafikte ayrıca ölçülmelidir.
+
+### Tekrarlanabilir doğrulama
+
+Arşivi çıkardıktan sonra Node.js 24 ortamında aşağıdaki komutları çalıştır.
+
+```sh
+npm install
+npm test
+npm run build
+node scripts/check-offline.mjs
+node scripts/honour-guide.mjs
+node scripts/mission-guide.mjs
+npm run preview
+```
+
+Mobil tarayıcı testlerinde Playwright ve Chromium gerekir. `scripts/serve.mjs` yerel üretim paketini sunar. Ayrı terminalde `node art/routes-check.cjs` ve `node art/social-check.cjs` çalıştırılabilir. Özel tarayıcı yolu için `CHROMIUM`, yazılımla çizim için `FLAT=1` kullanılır. Yerel sosyal test iki ayrı tarayıcı profili kullanır ve üretimde oy oluşturmaz.
+
+| 22 Aralık 2026 kontrolü | Sonuç |
+|---|---|
+| Otomatik testler | 231 geçti, 0 hata, 0 atlanan |
+| Çevrimdışı açılış, önbellek geçişi, kota ve müzik | Geçti |
+| Ana menü, 10 ilerleme kaydı, çarşı, ipucu ve iptal | Geçti |
+| Günlük görev, 5/7 ve 7/7, iki görünüm, tekil yapı ve kayıt geçişi | Geçti |
+| Kupa, oy sınırı, düzen güncelleme, yayından kaldırma ve podyum | Geçti |
+| Mobil ekran boyutları, simüle WebGL ve hafif 2B çizim | Chromium’da kontrol edildi |
+
+### Dağıtım ve sonraki işler
+
+- Üretim derlemesiyle `node scripts/social-build.mjs <hedef>` çalıştırılır. Hedefte `npm run build` ve `npm run validate` tamamlandıktan sonra mevcut veritabanını koruyarak Keşfet hizmeti yayımlanır. Ardından GitHub ana dalına derlenmiş dosyalar, beş rehber ve kaynak arşivi eklenir. Dizin ve dosyalar canlı adresle karşılaştırılır.
+- Gerçek satış, abonelik ve reklam ağı henüz bağlı değildir. Mağaza ürünleri önizleme sunar. Reklam sağlayıcısı yoksa dokuz saniyelik oyun içi tanıtım kullanılır. Başarısız veya iptal edilmiş gösterim hak vermez.
+- Fiziksel iPhone Safari ve düşük bellekli Android’de uzun oturum, ısınma, arka plana geçiş ve kapanış isteği denenmeli. Hesaplar arası kimlik doğrulama, profilin ayrıntılı tasarımı ve sakin ekranlarının sadeleştirilmesi sonraki çalışmalardır.
+
+<details>
+<summary>0.16.0 ve önceki sürümlerin teknik günlüğü</summary>
+
+Arşiv, eski sürümlerin kurallarını ve o sürümlerdeki testleri içerir. Kaldırılan ekranlar, eski ödüller ve o tarihte planlanan işler tarihsel bağlam içindir.
 
 ## 0.16.0 · Kayıt, ödüller, oynanış ve mobil arayüz
 
@@ -534,3 +607,5 @@ node art/spring-check.cjs
 node art/bench.cjs
 npm run build
 ```
+
+</details>

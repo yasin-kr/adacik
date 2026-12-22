@@ -1,8 +1,65 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.16.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.16.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.17.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.17.0.zip)
 
 Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş dönebilen adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.17.0 · 22 Aralık 2026
+
+**Oyuna başlamak için** açılış adasına dokun ve Oyna’yı seç. Bölüm sonunda eklenen yıldızlar görünür. Aynı bölümde önceki dereceni yükseltirsen yalnızca fark eklenir.
+
+| Tamamlanan farklı bölüm | Açılan özellik |
+|---|---|
+| 5 | Hedefler, günlük görevler ve başarımlar |
+| 10 | Benim Dünyam ve Filiz |
+| 15 | Yol arkadaşı ve ana ekranın sağ üstündeki Bulut Çarşısı |
+| 25 | Dost mağazası |
+| 30 | Adacık Plus önizlemesi |
+| 50 | Keşfet ve oylama |
+| 100 | Haftalık yarışma ve kendi adanı yayımlama |
+
+- **Adalar Ustası** her dünyada ayrı ilerler. Her onuncu bölümde üç yıldız bir puan, on puan bir dekor kazandırır. Her dünyada on, oyunun tamamında yüz ustalık dekoru var.
+- **Dünya Ustası** bir dünyada 3.000 yıldız topladığında o temayı kişisel adanda kullanabilmeni sağlar. Bahar başlangıç temasıdır. Yeni bir dünyaya ulaştığında aldığın özel yapıdan bir tane yerleştirebilirsin.
+- **Haftalık ödül** için bir haftanın beş gününde üç görevin tamamını yap. Yedi günde de tamamlarsan aynı kartta ikinci görünümü açarsın. İki görünüm de kalıcıdır.
+- **Keşfet** ilk açık yayınından sonra düzenlemeleri otomatik günceller. Her oyuncu adasına günde bir oy verebilirsin. Aynı haftada başka bir gün yeniden oy vermek için o hafta oy vermediğin yeni bir tasarım gerekir. Geçen haftanın üç kazananı kupalarını sergileyebilir.
+- **Bulut Çarşısı** seçkisi pazartesileri otomatik yenilenir. Satış kapalıdır. Uygulama içi tanıtımı tamamlayarak bir ipucu kazanabilirsin.
+
+[Başarımlar ve tüm ödül eşikleri](BASARIMLAR.md) · [365 günlük takvim ve 52 ödül](GOREV-TAKVIMI.md) · [Keşfet ve yayın ayarları](benim_dunyam.md#keşfet-ve-haftalık-oylama)
+
+### İlerlemeni değiştirmeden dene
+
+[Çarşı](https://yasin-kr.github.io/adacik/?deneme=carsi) · [Görevler](https://yasin-kr.github.io/adacik/?deneme=gorevler) · [Başarımlar](https://yasin-kr.github.io/adacik/?deneme=basarimlar) · [Ustalık](https://yasin-kr.github.io/adacik/?deneme=ustalik) · [Köprüler](https://yasin-kr.github.io/adacik/?deneme=kopruler)
+
+### Kayıtlarını koru
+
+Güncellemeden sonra aynı adresi aynı tarayıcıda aç. İlerlemen ve kazanılmış eski ödüllerin cihazda korunur. Tarayıcı verilerini silmeden önce Ayarlar → Oyun yedeği’nden kopya al. Yayınını yönetmek için kullandığın anonim tarayıcı kimliği bu yedeğe girmez. Cihaz değiştireceksen önce adanı yayından kaldır.
+
+## 10 dünya, 100 bölge, 10.000 bulmaca
+
+- Bahar açık başlar. Her dünya yalnızca bir sonraki dünyayı açar. Sonbahar için Bahar’da, Kış için Sonbahar’da 500 yıldız topla.
+- Hedef, en kısa çözümün hamle sayısıdır. Yıldızlar anlık güncellenir. Her bölümün en iyi sonucu toplamda bir kez sayılır.
+- Her denemede üç ipucu ve üç geri alma hakkın var. İpucu yıldız götürmez. Geri almak sayacı azaltmaz. Yeniden başlatmak ücretsiz ve sınırsızdır.
+- Her onuncu bölümü üç yıldızla tamamlayarak ustalık puanı kazan. Her 100 bölümde yeni bölgeyi keşfet.
+- İlk çevrimdışı kurulum tamamlanınca bulmacalar, kişisel ada ve örnekler bağlantısız çalışır. WebGL 2 kapalıysa ada düzenleyicisi otomatik olarak hafif 2B görünüme geçer. Oyuncu yayınları ve oylama için internet gerekir.
+
+## Geliştirme
+
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.17.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+
+```sh
+npm install
+npm test
+npm run build
+node scripts/check-offline.mjs
+npm run preview
+```
+
+Hazır bulmaca kataloğu 80.012 bayttır. Yeniden üretmek için `npm run generate` kullanılır. GitHub Pages, `dist/` içeriğini deponun kökünden sunar. Keşfet’in çevrimiçi bölümü ayrı bir hizmettir. [Yayın adımları ve cihaz testleri](ADACIK-PROJE-REHBERI.md) proje rehberinde yer alır.
+
+<details>
+<summary>0.16.0 ve önceki sürümlerin değişiklikleri</summary>
+
+Aşağıdaki geçmiş notlarda yer alan ödül ve ekran kuralları ilgili sürüme aittir. Güncel kurallar yukarıdadır.
 
 ## 0.16.0 · 22 Aralık 2026
 
@@ -102,24 +159,4 @@ Parçalar dinledikçe indirilir. Çevrimdışı kurulum tamamlandıktan sonra bi
 
 Kendi adan sen yayımlayana kadar galeride görünmez. Şifreli yedek almak adanı yayımlamaz. Yayımlarsan herkes adanın düzenini, etkin sakinlerin adlarını, evlerini ve seçili evcil dostunun görünümünü görebilir. İsimlerde kişisel bilgi kullanma. Değişiklikleri **Yayını güncelle** ile gönderir, **Yayından kaldır** ile geri çekersin. Tarayıcı verilerini silersen yerel ilerlemeni ve yayınını yönetmek için gereken anonim anahtarı kaybedersin. [Kayıt, oylama ve yayın ayrıntıları](benim_dunyam.md#12-adaları-keşfet-ve-haftalık-oylama)
 
-## 10 dünya, 100 bölge, 10.000 bulmaca
-
-- Bahar açık başlar. Her dünya yalnızca bir sonraki dünyayı açar. Sonbahar için Bahar’da, Kış için Sonbahar’da 500 yıldız topla.
-- Hedef, en kısa çözümün hamle sayısıdır. Yıldızlar anlık güncellenir. Her bölümün en iyi sonucu toplamda bir kez sayılır.
-- Her denemede üç ipucu ve üç geri alma hakkın var. İpucu yıldız götürmez. Geri almak sayacı azaltmaz. Yeniden başlatmak ücretsiz ve sınırsızdır.
-- Her onuncu bölümü hedefte, geri almadan bitirerek ustalık rozeti kazan. Her 100 bölümde yeni bölgeyi keşfet.
-- İlk çevrimdışı kurulum tamamlanınca bulmacalar, kişisel ada ve örnekler bağlantısız çalışır. WebGL 2 kapalıysa ada düzenleyicisi otomatik olarak hafif 2B görünüme geçer. Oyuncu yayınları ve oylama için internet gerekir.
-
-## Geliştirme
-
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.16.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
-
-```sh
-npm install
-npm test
-npm run build
-node scripts/check-offline.mjs
-npm run preview
-```
-
-Hazır bulmaca kataloğu 80.012 bayttır. Yeniden üretmek için `npm run generate` kullanılır. GitHub Pages, `dist/` içeriğini deponun kökünden sunar. Keşfet’in çevrimiçi bölümü ayrı bir hizmettir. [Yayın adımları ve cihaz testleri](ADACIK-PROJE-REHBERI.md) proje rehberinde yer alır.
+</details>

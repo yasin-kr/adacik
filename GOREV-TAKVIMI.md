@@ -4,118 +4,75 @@
 
 İlk döngü 21 Aralık 2026’da başlar ve 20 Aralık 2027’de biter. Sonraki 365 günlük döngülerde oyun sırayı kendisi değiştirir. Artık yıllarda 29 Şubat da bir gündür. Bu dosya başvuru içindir. Oyun açılışta dosyayı indirmez.
 
-## 0.16.0 · 22 Aralık 2026
+## 0.17.0 · 22 Aralık 2026
 
-Hedefler → Günlük görevler ekranında daha önce kazandığın geçici bir dekoru seç. Süresi dolmuş bir ödül de seçebilirsin. O hafta beş ayrı günde üçer görevi tamamlarsan seçtiğin dekora bir kalıcılık yıldızı gelir. Seçim yapmadıysan en fazla bir yıldız bekler. Seçimini değiştirdiğinde kazanılmış yıldızlar eski dekorda kalır.
+Hedefler → Görevler ekranı 5. bölümden sonra açılır. O günün üç görevini tamamladığında takvime bir tik eklenir. Bir günde en fazla bir tik kazanabilirsin. Görevler Türkiye saatiyle gece yarısında, haftalık ilerleme pazartesi başında yenilenir.
 
-Örneğin 1/5 durumundaki bir dekor, dört kez 5/7 yaptığında kalıcı olur. Haftaların arka arkaya gelmesi gerekmez. Ek yıldız kullanım süresini uzatmaz. 5/5 olunca dekor tekrar kullanılabilir ve ödül sırasından çıkar. Haftanın beşinci günü normal haftalık ödülünü, yedinci günü kusursuz hafta ödülünü de alırsın.
+- **5/7** — Haftanın istediğin beş gününü tamamladığında bir dekor kalıcı olarak senin olur.
+- **7/7** — Yedi günün tamamını bitirdiğinde aynı dekorun özel görünümünü açarsın. Önceden yerleştirdiğin dekorların görünümü korunur.
+- **Yerleştirme** — Benim Dünyam → Düzenle → Ödüller → Haftalık yolunu izle. Tek bir dekor kartına dokunup klasik veya özel görünümü seç. İki görünümü de aynı adaya birden çok kez yerleştirebilirsin.
+- **Eski kayıtlar** — Önceki sürümlerde kazandığın tüm süreli dekorlar, süreleri dolmuş olsa bile artık kalıcı. Eski kusursuz hafta koleksiyonun ve kazandığın unvan da korunur. Görevleri tamamlamadan alınan bir telafi, yeni bir özel görünüm kazandırmaz.
 
 ## Ödül sırası
 
-Her sütun ayrı ilerler. İlk satırdaki ödüller sırasıyla ilk tam gün, ilk kez beş günü tamamladığın hafta ve ilk kusursuz hafta içindir. Ara vermek sırayı değiştirmez. Günlük ve haftalık sütunlarda her dekor en çok beş kez gelir. Önce en az kazanılanlar gelir ve beş yıldızı dolanlar sıradan çıkar. Kusursuz hafta dekorları ilk kazanımda kalıcıdır.
+Takvim her oyuncu için ilk eksik modelden devam eder. Haftayı beş günden az tikle kapatırsan aynı ödülü tekrar deneyebilirsin. Beş veya altı günde kalırsan yeni haftada sıradaki modele geçersin. Yıl boyunca kusursuz oynadığında 52 kartta toplam 104 görünüm elde edersin.
 
-| Sıra | Günlük · 7 gün | Haftalık · 30 gün | Kusursuz · kalıcı | Koleksiyon |
-| ---: | --- | --- | --- | --- |
-| 1 | Çiçekli bisiklet | Çiçek treni | Ay ağacı | Ay Bahçesi |
-| 2 | Uyuyan kedi | Sincap köşkü | Yıldız göleti | Ay Bahçesi |
-| 3 | Renkli posta kutusu | Lale serası | Hilal kapısı | Ay Bahçesi |
-| 4 | Ahşap piknik masası | Yelken değirmeni | Yıldızlı gece köşkü | Ay Bahçesi |
-| 5 | Renkli balonlar | Gökyüzü postası | Ejderha yumurtası | Ejderha Vadisi |
-| 6 | Bahçe salıncağı | Denizci teknesi | Kristal ejderha yuvası | Ejderha Vadisi |
-| 7 | Müzik kutusu | Bahar geçidi | Kanatlı heykel | Ejderha Vadisi |
-| 8 | Benekli ördek | Işık festivali | Ejderha kulesi | Ejderha Vadisi |
-| 9 | Gül bankı | Masal şatosu | Altın bulut salıncağı | Bulut Krallığı |
-| 10 | Mercan çanı | Kanatlı at | Gök köprüsü | Bulut Krallığı |
-| 11 | Fındıkçı sincap | Kelebek adası | Uçan çeşme | Bulut Krallığı |
-| 12 | Papatya feneri | Gelincik köprüsü | Bulut sarayı | Bulut Krallığı |
-| 13 | Kır gülü | Peri şelalesi | Pembe köprü | Sakura Rüyası |
-| 14 | Altın balık | Lavanta evi | Japon feneri | Sakura Rüyası |
-| 15 | Mavi bahçe çiti | Limonata büfesi | Çiçekli koi göleti | Sakura Rüyası |
-| 16 | Nergis | Kuğu havuzu | Sakura tapınağı | Sakura Rüyası |
-| 17 | Lale arabası | İnci ejderhası | Orman perisi evi | Peri Ormanı |
-| 18 | Mavi kanarya | Gül takı | Parıltılı mantar | Peri Ormanı |
-| 19 | Bal peteği | Kırmızı dağ evi | Büyülü kuyu | Peri Ormanı |
-| 20 | Balıkçı kayığı | Kum sarayı | Peri ağacı | Peri Ormanı |
-| 21 | Limon kelebeği | Hazan ağacı | Antik sütun | Kayıp Krallık |
-| 22 | Çizgili hamak | Güneş saati | Taş muhafız | Kayıp Krallık |
-| 23 | Mor lavanta | Yasemin köşkü | Kraliyet çeşmesi | Kayıp Krallık |
-| 24 | Yapraklı kuş banyosu | Hasat treni | Kayıp kale | Kayıp Krallık |
-| 25 | Tarçın tavşan | Kaşif kulesi | Buz heykeli | Kristal Kış |
-| 26 | Benekli mantar | Bulut bahçesi | Kar küresi | Kristal Kış |
-| 27 | Yonca taşları | Alev kristali | Kristal çam | Kristal Kış |
-| 28 | Elma fidanı | Gümüş köprü | Buz sarayı | Kristal Kış |
-| 29 | Taş bahçe kapısı | Gözcü heykeli | İnci kabuğu | Okyanus Efsanesi |
-| 30 | Pamuk bulut | Deniz değirmeni | İnci mercan ağacı | Okyanus Efsanesi |
-| 31 | Tekir kedi | Zümrüt şelale | Yunus çeşmesi | Okyanus Efsanesi |
-| 32 | Kırmızı bisiklet | Göl kraliçesi | Su tapınağı | Okyanus Efsanesi |
-| 33 | Kirazlı piknik | Kaktüs serası | Altın kelebek kemeri | Kelebekler Vadisi |
-| 34 | İpek rüzgâr çanı | Yıldız kalesi | Renkli çalı | Kelebekler Vadisi |
-| 35 | Sarmaşık dalı | Gece ejderhası | Çiçekli köprü | Kelebekler Vadisi |
-| 36 | Işık böcekleri | Şafak çeşmesi | Kelebek köşkü | Kelebekler Vadisi |
-| 37 | Yol kandili | Işık söğüdü | Ateş çiçeği | Anka Diyarı |
-| 38 | Minik kardan adam | Gökyüzü kaşifi | Altın yumurta | Anka Diyarı |
-| 39 | Kır tayı | Çiçek pazarı | Anka heykeli | Anka Diyarı |
-| 40 | Yulaf demeti | Kutup treni | Anka tapınağı | Anka Diyarı |
-| 41 | İnci kuğusu | Yıldız sandalı | Yüzen gezegen | Kozmik Ada |
-| 42 | Bahçe postası | Orman sığınağı | Yıldız taşı | Kozmik Ada |
-| 43 | Pembe papatya | Çiy bahçesi | Galaksi kapısı | Kozmik Ada |
-| 44 | Dilek kuyusu | Ay kapısı | Gözlemevi | Kozmik Ada |
-| 45 | Kristalli kaya | Yeni yıl kulesi | Renkli çeşme | Gökkuşağı |
-| 46 | İp salıncak | Orman çardağı | Prizma köprüsü | Gökkuşağı |
-| 47 | Söğüt bankı | Mercan sarayı | Işıklı ağaç | Gökkuşağı |
-| 48 | Yavru geyik | Zaman geçidi | Prizma kulesi | Gökkuşağı |
-| 49 | Yıldız kutusu | Kar kulübesi | Altın köprü | Adalar Efsanesi |
-| 50 | Nilüfer çanağı | Yıldız köprüsü | Kraliyet tacı | Adalar Efsanesi |
-| 51 | Sarı sarmaşık gülü | Ay ışığı şelalesi | Efsanevi heykel | Adalar Efsanesi |
-| 52 | Kızıl sincap | Bulut şatosu | Gökyüzü tahtı | Adalar Efsanesi |
-| 53 | Kalpli balonlar | — | — | — |
-| 54 | Cüce palmiye | — | — | — |
-| 55 | Küçük kır köprüsü | — | — | — |
-| 56 | Kuş çeşmesi | — | — | — |
-| 57 | Kiraz kuşu | — | — | — |
-| 58 | Meşe fidanı | — | — | — |
-| 59 | Beyaz zambak | — | — | — |
-| 60 | Yaban balı | — | — | — |
-| 61 | Mermer kuş banyosu | — | — | — |
-| 62 | Yaz bisikleti | — | — | — |
-| 63 | Elma arabası | — | — | — |
-| 64 | Güzel akçaağaç | — | — | — |
-| 65 | Sarı civciv | — | — | — |
-| 66 | Çam filizi | — | — | — |
-| 67 | Güneş taşı | — | — | — |
-| 68 | Bambulu çan | — | — | — |
-| 69 | Masmavi kelebek | — | — | — |
-| 70 | Göl sandalı | — | — | — |
-| 71 | Sarmaşıklı çit | — | — | — |
-| 72 | Ateş feneri | — | — | — |
-| 73 | Turkuaz hamak | — | — | — |
-| 74 | Kar tanesi | — | — | — |
-| 75 | Kiraz fidanı | — | — | — |
-| 76 | Çakıllı su yolu | — | — | — |
-| 77 | Kırmızı posta kutusu | — | — | — |
-| 78 | Mehtap ezgisi | — | — | — |
-| 79 | Düş fidanı | — | — | — |
-| 80 | Mercan balığı | — | — | — |
-| 81 | Gümüş kuğu | — | — | — |
-| 82 | Alaca tay | — | — | — |
-| 83 | Dağ lavantası | — | — | — |
-| 84 | Kıvılcım sürüsü | — | — | — |
-| 85 | Göl bankı | — | — | — |
-| 86 | Yeşil elma | — | — | — |
-| 87 | Işıklı mantar | — | — | — |
-| 88 | Akşam bulutu | — | — | — |
-| 89 | Gökkuşağı balonları | — | — | — |
-| 90 | Çilek tavşan | — | — | — |
-| 91 | Porselen çan | — | — | — |
-| 92 | Çilli ceylan | — | — | — |
-| 93 | Kristal pınar | — | — | — |
-| 94 | Şeftali salıncağı | — | — | — |
-| 95 | Pembe sarmaşık | — | — | — |
-| 96 | Çiçekli basamaklar | — | — | — |
-| 97 | Altın ispinoz | — | — | — |
-| 98 | Limonata molası | — | — | — |
-| 99 | Bahar sümbülü | — | — | — |
-| 100 | Minik bahçıvan | — | — | — |
+52 modeli de aldıktan sonra 5/7 ile 3 ipucu ve 3 geri alma hakkı kazanırsın. 7/7 ile daha önce kaçırdığın görünümleri sırayla açabilirsin. Hepsini aldıktan sonra kusursuz hafta ayrıca 5 ipucu ve 5 geri alma hakkı verir.
+
+| Sıra | 5/7 · Kalıcı dekor | 7/7 · Aynı dekorun özel görünümü |
+| ---: | --- | --- |
+| 1 | Çiçek treni | Sakura ekspresi |
+| 2 | Sincap köşkü | Ay ışığında köşk |
+| 3 | Lale serası | Gökkuşağı serası |
+| 4 | Yelken değirmeni | Gümüş yelken |
+| 5 | Gökyüzü postası | Yıldız postası |
+| 6 | Denizci teknesi | Mercan yelkenlisi |
+| 7 | Bahar geçidi | Çiçekli zafer kapısı |
+| 8 | Işık festivali | Peri ışıkları |
+| 9 | Masal şatosu | Ayaz şatosu |
+| 10 | Kanatlı at | Şafak küheylanı |
+| 11 | Kelebek adası | Sakura kelebekleri |
+| 12 | Gelincik köprüsü | Işıklı gelincik köprüsü |
+| 13 | Peri şelalesi | Safir çağlayanı |
+| 14 | Lavanta evi | Çiçekli lavanta evi |
+| 15 | Limonata büfesi | Karpuz büfesi |
+| 16 | Kuğu havuzu | Kristal kuğu havuzu |
+| 17 | İnci ejderhası | Gül kuvarsı ejderhası |
+| 18 | Gül takı | Şafak takı |
+| 19 | Kırmızı dağ evi | Karlı dağ evi |
+| 20 | Kum sarayı | Zümrüt sarayı |
+| 21 | Hazan ağacı | Kızıl hazan |
+| 22 | Güneş saati | Gecenin saati |
+| 23 | Yasemin köşkü | Pembe yasemin köşkü |
+| 24 | Hasat treni | Altın hasat treni |
+| 25 | Kaşif kulesi | Kutup kaşifi kulesi |
+| 26 | Bulut bahçesi | Gökkuşağı bahçesi |
+| 27 | Alev kristali | Menekşe kristali |
+| 28 | Gümüş köprü | Dolunay köprüsü |
+| 29 | Gözcü heykeli | Yaldızlı gözcü |
+| 30 | Deniz değirmeni | Mercan değirmeni |
+| 31 | Zümrüt şelale | Gün batımı şelalesi |
+| 32 | Göl kraliçesi | Gölün incisi |
+| 33 | Kaktüs serası | Vaha serası |
+| 34 | Yıldız kalesi | Kutup yıldızı kalesi |
+| 35 | Gece ejderhası | Kuzey ışığı ejderhası |
+| 36 | Şafak çeşmesi | Yakut çeşmesi |
+| 37 | Işık söğüdü | Ay ışığı söğüdü |
+| 38 | Gökyüzü kaşifi | Safir kaşifi |
+| 39 | Çiçek pazarı | Gece pazarı |
+| 40 | Kutup treni | Buzul ekspresi |
+| 41 | Yıldız sandalı | Bulut sandalı |
+| 42 | Orman sığınağı | Kızıl orman evi |
+| 43 | Çiy bahçesi | İnci bahçesi |
+| 44 | Ay kapısı | Tutulma kapısı |
+| 45 | Yeni yıl kulesi | Altın saat kulesi |
+| 46 | Orman çardağı | Yıldızlı çardak |
+| 47 | Mercan sarayı | Turkuaz saray |
+| 48 | Zaman geçidi | Sonsuzluk geçidi |
+| 49 | Kar kulübesi | Buz çiçeği kulübesi |
+| 50 | Yıldız köprüsü | Kutup ışığı köprüsü |
+| 51 | Ay ışığı şelalesi | Samanyolu şelalesi |
+| 52 | Bulut şatosu | Şafak şatosu |
 
 ## Günlük görevler
 

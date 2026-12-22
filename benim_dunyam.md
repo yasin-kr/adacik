@@ -1,7 +1,184 @@
 # Adacık · Benim Dünyam
 
-**0.16.0 · Tasarım ve geliştirme rehberi · 22 Aralık 2026**
-[Oyun ve sürüm günlüğü](ADACIK-PROJE-REHBERI.md) · [Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [0.16.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.16.0.zip)
+**0.17.0 · Oyuncu ve geliştirme rehberi · 22 Aralık 2026**
+
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Başarımlar](BASARIMLAR.md) · [Görev takvimi](GOREV-TAKVIMI.md)
+
+İlk 10 Bahar bölümünü bitirince **Benim Dünyam** açılır. Bir adanın, bir fidanın ve Filiz’in olur. Adının üzerine dokunarak adanı yeniden adlandırabilir, **Düzenle** ile ilk dekorlarını yerleştirebilirsin. İstersen sadece bulmaca oyna. Adana ara vermen dekorlarını veya arkadaşlıklarını etkilemez.
+
+[Başlangıç adasını dene](https://yasin-kr.github.io/adacik/?deneme=start) · [Çiçekli’yi düzenle](https://yasin-kr.github.io/adacik/?deneme=village) · [Ayaz’da geceyi gör](https://yasin-kr.github.io/adacik/?deneme=ayaz) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
+
+Deneme adalarının kayıtları ayrı tutulur. Keşfet’te kendi adanı yayımlamak isteğe bağlıdır. Fotoğraf çekmek veya oyun yedeği almak yayın izni vermez.
+
+<a id="yolculuk"></a>
+
+## Hangi özellik ne zaman açılır?
+
+Her farklı ana bölüm bir kez sayılır. Geçmiş sürümden gelen bazı oyuncular daha önce kullandıkları özelliklere erken erişebilir.
+
+| Tamamlanan bölüm | Yeni erişim |
+| ---: | --- |
+| 5 | Hedefler, günlük görevler ve başarımlar |
+| 10 | Benim Dünyam ve Filiz |
+| 12 | Sakinlere hediye verme |
+| 15 | Ana ekranda Bulut Çarşısı ve bulmacada yol arkadaşı |
+| 20 | Çınar |
+| 25 | Evcil dostlar ve Dost mağazası |
+| 30 | Ev tasarımı ve Adacık Plus önizlemeleri |
+| 40 | Fındık ve anı albümü |
+| 50 | Keşfet, ziyaretler ve oy verme |
+| 60 | Atlas |
+| 75 | Gece görünümü |
+| 100 | Kendi adanı yayımlama ve haftalık yarışma |
+| 150 | Evcil dost aksesuarları |
+| 200 | Sakinlerle birlikte etkinlikler |
+| 300 | Açtığın dünyalardan misafir sakin daveti |
+| 500 | Minik Gökyüzü Ejderhası |
+
+**Bulut Çarşısı** ana ekranda sağ üstteki çantadan açılır. Haftanın seçkisi, özel dekorlar, köprü görünümleri ve ipuçları buradadır. Dost mağazası ile Adacık Plus zamanı geldiğinde eklenir. Web sürümündeki satış kartları önizlemedir ve ücret alınmaz. Videoyu tamamlayarak bir ipucu alabilirsin. Reklam sağlayıcısı bağlı değilse oyunun tanıtımı kullanılır.
+
+Ada Yolculuğum, Dost İstekleri, Keşif Haritası ve her beş bölümde bir verilen yolculuk paketi kaldırıldı. Önceki sürümlerde kazanılan koleksiyon parçaları korunur.
+
+<a id="dostlar"></a>
+
+## Ada sakinleri
+
+Sakinler ekranında birini seçip adını, kıyafetini ve yaşadığı adayı değiştirebilirsin. Bir adada aynı anda en fazla dört etkin sakin bulunur. Birini dinlendirebilir ya da yan adaya taşıyabilirsin. Filiz, Çınar, Fındık ve Atlas’a dokuz dünyadan dokuz misafir katılabilir. Davet için ilgili bulmaca dünyasını açmak yeterli. O dünyanın kişisel ada temasını kazanmayı beklemen gerekmez.
+
+**Birlikte Daha Güzel** için seçtiğin yol arkadaşıyla farklı ana bölümleri tamamla. 25, 100, 250, 500 ve 1.000 bölümde sırasıyla fular, şapka, sırt çantası, kolye ve kostüm açılır. Bu aksesuarları tüm sakinler takabilir. Bir bulmacayı iki farklı sakinle çözmek başarımda tek bölüm sayılır. Her biriyle kurduğun dostluk ayrı izlenir.
+
+## Adanı büyüt, temayı seç
+
+**Düzenle → Adalar** içinden ana adayı veya bir yan adayı seç. Bahar’da 1.000 yıldız topladığında sekiz yan adayı sırayla ekleyebilirsin. Otomatik köprüler onları ana adaya bağlar. Sonuncusunu ekleyince **Takımadalar** başarımı bulmacalarda kullanabileceğin Takımadalar Köprüsü’nü açar.
+
+Büyütme ücretsizdir. Açık dünyalardaki yıldız toplamı her ada için izin verilen en yüksek alanı belirler. Her adanın boyutu, teması ve yerleşimi bağımsızdır.
+
+| Yıldız | 0 | 100 | 300 | 750 | 1.500 | 3.000 | 7.500 | 15.000 | 30.000 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| İlk alana göre büyüklük | 1× | 1,5× | 2× | 3× | 4× | 6× | 9× | 12× | 16× |
+
+Bir dünyada **500 yıldız** bir sonraki bulmaca dünyasını açar. Yeni dünyaya ulaşınca o dünyaya özel efsanevi yapıyı kazanırsın. **Dünya Ustası** için aynı dünyanın 3.000 yıldızını topladığında temasını da seçebilirsin. Bahar teması baştan açıktır.
+
+| Dünya | Dünyaya ulaşınca alınan yapı |
+| --- | --- |
+| Bahar | Baharın Hayat Ağacı |
+| Sonbahar | Altın Yel Değirmeni |
+| Kış | Kristal Buz Sarayı |
+| Sakura | Sakura Tapınağı |
+| Çöl | Antik Piramit |
+| Tropikal | Mercan Tahtı |
+| Büyülü Orman | Büyücü Kulesi |
+| Volkan | Lav Ejderhası Heykeli |
+| Ay Işığı | Ay Gözlemevi |
+| Gökyüzü Krallığı | Yüzen Kraliyet Sarayı |
+
+Örneğin Bahar’da 500 yıldız toplayınca Sonbahar bulmacalarıyla Altın Yel Değirmeni açılır. Sonbahar teması için Sonbahar’da 3.000 yıldız gerekir. Bir dekorun ait olduğu tema, onu nerede kullanabileceğini sınırlamaz.
+
+## Dekorlar ve ödüller
+
+- **Düzenle** içinde dekoru adıyla ara, kalple favoriye ekle veya seçeneklerinden bir görünüm seç. Yerleştirmek için sürükle ya da hedefe dokun. Seçtiğin dekoru taşıyabilir, döndürebilir ve kaldırabilirsin.
+- Çoğu dekoru tekrar tekrar yerleştirebilirsin. Her efsanevi yapıdan, her podyum kupasından ve Mutlak Ustalık kupasından tüm takımadada birer tane sergilenebilir. Tek kopyayı başka bir adaya taşıyabilir veya kaldırıp tekrar koyabilirsin.
+- **Usta Mimar** için aynı modelin farklı görünümleri bir sayılır. 10 farklı modelde Mimari Heykel, 25’te Tasarım Atölyesi, 50’de Mimar Köşkü açılır.
+- Bölüm sonunda yıldızlarını görürsün. Ödülleri Hedefler’de inceleyebilirsin. İlk Köprüm ve Köprü Ustası üzerinden seçilen görünümler kara bulmacalarına uygulanır. Ada bağlantılarını ve su kanallarını değiştirmezler.
+
+<a id="baharın-100-dekoru"></a>
+
+### Bahar’da ilerleme
+
+Dünya kataloğundaki 100 eski kimlik kayıt uyumu için korunur. Her dünyada ilk 50 parça başlangıç ve yıldız ödülleridir. Sonraki 10 parça Adalar Ustası’ndan gelir. Eski bölge ve tekrar eden başarım ödülleri yeni hedef olarak gösterilmez. Önceden kazanılanlar kullanılabilir.
+
+| Bahar hedefi | Örnek ödül |
+| --- | --- |
+| 25 yıldız | Papatya |
+| 100 yıldız | Meşe |
+| 300 yıldız | Gölet |
+| 600 yıldız | Kır evi |
+| 1.200 yıldız | Değirmen |
+| 1.500 yıldız | Doğal şelale |
+| 3.000 yıldız | Hayat Ağacı |
+| İlk 100 bölümün 300 yıldızı | Kusursuz Yüz ile Altın meşe |
+
+**Adalar Ustası** her dünyada ayrı ilerler. O dünyanın 10, 20, 30 ve benzeri her onuncu bölümünü üç yıldızla bitirdiğinde bir ustalık puanı kazanırsın. İpucu kullanabilirsin. Eksik puanı bölüm tekrarıyla alabilirsin. Aynı bölümden ikinci puan alamazsın. Her 10 puanda bir dekor açılır. Bir dünyada en fazla 100 puan ve 10 dekor, oyunun tamamında 1.000 puan ve 100 dekor vardır.
+
+**Kusursuz Yüz** her dünyanın ilk yüz bölümüne bakar. **Kesintisiz Ustalık** farklı bölümleri art arda üç yıldızla bitirmeyi izler. Bir veya iki yıldız aldığında videoyu tamamlayarak serini uzatmadan koruyabilirsin. Günlük kurtarma sınırı yoktur. **30 Günlük Seri** ise her gün bir ana bölüm tamamlamanla ilerler. [Bütün eşikler ve profil ödülleri](BASARIMLAR.md) ayrı listelenir.
+
+<a id="kusursuz"></a>
+
+### Haftalık ödüller
+
+Her gün üç görev tamamlamak bir tik kazandırır. Görevlere yalnızca o gün yaptıkların katkı sağlar. Gün Türkiye saatiyle 00.00’da, hafta pazartesi başında yenilenir.
+
+- **5/7** ile kalıcı dekor açılır. Beş günü art arda tamamlaman gerekmez.
+- **7/7** aynı kartın özel görünümünü açar. **Düzenle → Ödüller → Haftalık** içinde klasik ve özel görünümü birlikte bulursun. İkisini aynı anda yerleştirebilirsin. Önceden yerleştirdiklerinin görünümü korunur.
+- Takvim ilk eksik modelle devam eder. 52 modelin tamamını kazandığında 5/7 için 3 ipucu ve 3 geri alma hakkı verilir. 7/7 ile eksik özel görünümleri tamamlarsın. Tümü açıksa ayrıca 5 ipucu ve 5 geri alma hakkı alırsın.
+
+Süreli dekor, kalıcılık yıldızı, hedef dekor seçimi ve telafi günü kaldırıldı. [365 günlük takvim ve 52 ödül çifti](GOREV-TAKVIMI.md) yıllık döngüyü açıklar.
+
+<a id="12-adaları-keşfet-ve-haftalık-oylama"></a>
+
+## Keşfet ve haftalık oylama
+
+**Benim Dünyam → Keşfet** içinde Popüler, Yeni ve Favorilerim arasından bir ada seçip gezebilirsin. Kalp oy verir. Yer imi adayı bu tarayıcıda favorilerine ekler. Adacık örnekleri yarışmaya ve Misafir başarımına katılmaz. Oyuncu adaları ve oylama internet gerektirir.
+
+### İlk yayın ve sonraki düzenlemeler
+
+1. **Yayımla → Herkese açık yayımla** ile o anki yerleşimini paylaşır ve otomatik yayına izin verirsin. Önceki sürümde elle yayın yaptıysan **Yayınım → Otomatik yayını aç** ile kendin etkinleştirirsin.
+2. Düzenleme sırasında başkaları önceki görünümü görür. Son değişikliğin üzerinden bir saat geçince veya oyun kapatılırken yeni yerleşim görünür. Yeniden düzenleme bekleme süresini baştan başlatır. Sayfayı arka plana almak tek başına çıkış sayılmaz.
+3. Tarayıcı kapanış isteğini göndermeyebilir. Sunucuya ulaşmış bir taslak bir saat sonunda ilk galeri isteğinde görünür. Gönderilemeyen son düzenleme, kayıt açıksa aynı tarayıcı yeniden bağlandığında tekrar denenir.
+4. **Yayınım → Yayından kaldır** görünür adayı, bekleyen taslağı ve önceki podyumlardaki yerleşimi kaldırıp otomatik izni kapatır. Cihazındaki ada, oy kayıtları ve kazanılmış dereceler korunur. Yeniden yayımlamak oy sınırını sıfırlamaz.
+
+**İsimlerde kişisel bilgi kullanma.** Adanın adı, dekorlar, temalar, saat seçimi, etkin sakinlerin adları, kıyafetleri, evleri ve etkin evcil dostun görünür. Seçili unvan ve çerçeveyle sergilenen kupa sayaçları da görünebilir. Evcil dostunun adı, mektuplar, arkadaşlık puanları, hediye stoku ve bölüm kayıtları paylaşılmaz.
+
+**Tarayıcı verilerini silmeden önce yayınını kaldır.** Yayını yönetme hakkı anonim tarayıcı kimliğine bağlıdır. Oyun yedeği başka cihaza bu kimliği veya otomatik yayın iznini taşımaz.
+
+### Oylar ve haftanın ilk üçü
+
+- Her tarayıcı kimliği bir oyuncu adasına Türkiye gününde bir geçerli oy verebilir. Aynı hafta yeniden oy için başka bir gün ve o hafta henüz oy vermediğin bir tasarım gerekir. Sadece adın, kamera açısının veya kopya kimliğinin değişmesi yetmez. Kendi adana oy veremezsin.
+- Bugünkü oyu geri çekebilir ve yeniden verebilirsin. Yeniden vermek fazladan oy kazandırmaz. Aynı hafta farklı geçerli tasarımlara verilen oylar o adanın haftalık toplamına eklenir.
+- Pazartesi 00.00’da sıralama yenilenir. 49. haftanın ilk üçü 50. hafta boyunca sergilenir. Eşitlikte o oy sayısına önce ulaşan ada, o da eşitse ada kimliği belirleyicidir. Şöhretler Salonu haftanın sonundaki düzeni saklar.
+- **Misafir** için 10, 50, 100 geçerli oy sırasıyla Konuk Patikası, Konuk Bankı ve Konuk Evi’ni açar. **Sevilen Ada** için 100, 1.000, 10.000 beğeni Kalp Gülü, Kalp Bahçesi ve Efsanevi Dilek Ağacı’nı açar.
+
+| Derece | Ayrı başarım kartı | Ödül |
+| --- | --- | --- |
+| 1 | Haftanın Birincisi | Altın Kupa ve 10 ipucu |
+| 2 | Zirveye Bir Adım | Gümüş Kupa ve 5 ipucu |
+| 3 | İlk Podyum | Bronz Kupa ve 3 ipucu |
+
+Aynı dereceyi yeniden aldığında kupanın sayacı artar ve o haftanın ipuçlarını kazanırsın. Aynı sonuç tekrar okunduğunda ikinci kez ipucu verilmez. Kupaları **Düzenle → Ödüller → Yarışma** içinde bulabilirsin.
+
+## Güncel kayıtlar
+
+**Ayarlar → Oyun yedeği** kişisel adanı ve bulmaca ilerlemeni birlikte saklar. Önceki sürümden geçişte oyun yerleştirdiğin dekorları, kullandığın açık dünya temalarını ve kazanılmış eski ödülleri taşır. Önceden kazandığın süreli dekorlar, süreleri geçmiş olsa da kalıcı hale gelir.
+
+| Kayıt | 0.17’de kullanım |
+| --- | --- |
+| `adacik-save-v3` ve `adacik-island-v1` | Bölüm rekorları ve kişisel ada. Eski ada kaydı dokuz alana taşınır. |
+| `adacik-hub-v1` | Önceki ödüller ilk geçişte değerlendirilir. Farklı modeller, oy sayısı, podyum sayaçları ve eski temalar saklanır. |
+| `adacik-missions-v1` | Üçüncü veri biçimi günlük ilerlemeyi, haftalık tikleri, kalıcı ödülleri ve bakiye kayıtlarını saklar. |
+| `adacik-routes-v1` | Önceki yolculuk ödülleri ve kullanılabilir dost tercihleri taşınır. Eski rota ilerlemesi artık yeni görev üretmez. |
+| `adacik-gallery-device-v1` ve `adacik-gallery-auto-v2` | Bu tarayıcıya özel kimlik, otomatik izin ve son düzenleme bilgisi. Yedek yüklemek yerel otomatik izni temizler. |
+
+### Galeri servisi ve mobil yük
+
+- `GET /api/gallery` oyun ve hafta bilgisini döndürür. `POST /api/gallery` JSON gövdesinde `action` alır. `list` görünür akışı, `favorites` en çok 12 kimliği, `archive` en çok 156 sıralı sonucu getirir. `compact: true` ile arşiv yalnızca istenince indirilir.
+- `publish` o anki görünümü yayımlar. `auto: true` yalnızca bu işlemde yeni bir izin anahtarı üretir. `stage` bekleyen görünümü günceller, `flush` çıkışta hemen yayımlar. Her iki işlemde aynı sahip, güncel izin anahtarı ve artan `seq` gerekir. `remove` izni iptal eder. Gecikmiş eski istekler yeni düzeni geri alamaz.
+- İstemci seri değişiklikleri yaklaşık 1,2 saniye birleştirir. Kamera hareketleri süreyi yenilemez. Sunucu yayın için en fazla 512 dekor ve 64.000 bayt istek gövdesi kabul eder. Galeriye gönderilecek alanlar istemci ve sunucuda `publicSnapshot` ile ayrı ayrı seçilir.
+- `vote` ada kimliğini ve oy tercihini alır. Eski bir tasarıma verilen oy, güncel olmayan `design` değeriyle gönderilirse listeyi yenilemek gerekebilir. `votesGiven` örnek adaları çıkarır. `rankCounts` her derecenin tekrar sayısını taşır. Anonim tarayıcı kimliği farklı cihazlarda aynı kişiyi tanımaz.
+- Şema geçişi `social/drizzle/0002_auto_gallery.sql` içindedir. Önceki tablolar korunur. İlk galeri işleminde eski oylar tek işlemde, yinelenmeyecek şekilde günlük kayıtlara kopyalanır. Haftanın kapanışı ve zamanı gelen taslaklar sunucu isteğiyle işlenir. Telefonda arka plan sayacı veya sunucuda zamanlanmış görev gerekmez.
+- Galeri 12 kartla başlar. Favorilerde yalnızca eksik kartlar sorgulanır. Editör 3B çizim kullanamadığında aynı kayıtla hafif görünüme döner. Fotoğraf modunda dikey, kare veya yatay görüntü alabilirsin.
+
+### Kontrol listesi
+
+`node --test tests/community.test.mjs tests/archipelago.test.mjs tests/residents.test.mjs` ile yayın izni, eski kayıt geçişi, saat sınırları, oylar, tekil yapılar, temalar ve sakinleri kontrol et. `art/social-check.cjs` iki mobil tarayıcı profiliyle yerel bir veritabanında yayın, taslak, çıkış, oy, ziyaret, podyum ve geri çekme akışını sınar. Test verisi canlı galeriye gönderilmez.
+
+---
+
+## Tasarım arşivi · 0.16 ve öncesi
+
+Aşağıdaki metin eski kararları ve ilk taslakları korur. Süreli ödüller, yolculuk görevleri, eski erişim eşikleri ve oylama koşulları dahil tüm güncel kurallar için yukarıdaki 0.17 rehberini kullan.
+
+<details>
+<summary>Geçmiş sürüm notlarını ve tasarım tablolarını aç</summary>
 
 Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek başına bir göletin kıyısına koyabilir. Aynı evi çoğaltıp taş yollarla birbirine bağlanan küçük bir köy de kurabilir. Yerleşim, adanın ismi, günün saati ve fotoğrafın açısı oyuncuya aittir.
 
@@ -14,8 +191,6 @@ Oyuncu Bahar'da 600 yıldız topladığında bir kır evi kazanır. Evi tek baş
 - **Keşfet → Favoriler** eski yayınları son adalar listesinden bağımsız getirir. Kaldırılan yayın geçici olarak erişilemez görünür. Oyuncunun kaydettiği favori kendiliğinden silinmez. Önceki haftaların sonuçları açıldığında yüklenir.
 - **Tüm adalar** görünümünde uzaktaki küçük doğal ayrıntılar daha az üçgenle çizilir. Seçili ada ve fotoğraf modu ayrıntıyı korur. Görüntü sabitken ve oyun arka plandayken çizim yükü azaltılır. Bu işlem kayıtlı dekorları değiştirmez.
 - **Son ödüller** Hedefler içinde son 24 farklı ödülü gösterir. Bu sınır envanterde sahip olduğun dekor sayısını etkilemez.
-
-<a id="yolculuk"></a>
 
 ## 0.15.0 · Yolculuktan adaya
 
@@ -89,8 +264,6 @@ Mağazada Ay Kedisi, Yıldız Baykuşu, Minik Gökyüzü Ejderhası, Tekboynuz v
 
 Plus denemesiyle üç dostu birlikte gör. Aksesuarlar içinde altın tacı, Masal Evleri’nde farklı ev modellerini dene. Önizlemeyi bitirince kalıcı düzenin korunur. Fiyatlar örnektir. Abonelik, satın alma ve ödüllü reklam bağlantısı yoktur. Geçici denemeler galeriye gönderilmez.
 
-<a id="dostlar"></a>
-
 ## 0.12.0 · Dostlar ve evler
 
 [Adada yaşam](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Filiz’le 19. bölüm](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [İlk dostum](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=pets)
@@ -145,7 +318,7 @@ Oyunu normal bağlantıdan açtığında yapboz adasının göründüğü tanıt
 
 Ana menüden **Benim Dünyam → Keşfet** yolunu izleyerek hemen adaları gezebilirsin. Kendi adanı düzenlemek ve yayımlamak için Bahar’ın ilk 10 bölümünü bitir. Önceki kayıtlar sayılır. Yıldız veya rozet alt sınırı yoktur.
 
-### Ada sakinleri
+### Eski sakin rehberi
 
 **[Bulutköy’de gündüz](https://yasin-kr.github.io/adacik/?deneme=gunduz)** ve **[Bulutköy’de gece](https://yasin-kr.github.io/adacik/?deneme=gece)** aynı köyle başlar. Bu iki denemenin her birinde farklı kıyafetler ve yerleşimler deneyebilirsin. Değiştirdiğin bir yerleşimi iki ışıkta da görmek için aynı denemede kalıp **Günün saati** düğmesine dokun. Kendi adan ve bölüm ilerlemen denemelerden etkilenmez.
 
@@ -317,7 +490,7 @@ Temayı değiştirmek yerleşimi korur. Oyuncu Kış'ta Sakura ağacı, Bahar'da
 
 Yıldız her bölümün en iyi sonucundan hesaplanır. Bir bölüm sırasıyla 1, 2, 3 ve 2 yıldızla bitirildiğinde toplam artışlar 1, 1, 1 ve 0 olur. Bir eşik geçildiğinde ödül otomatik açılır. 599 yıldızdan 602'ye geçen oyuncu 600 yıldızlık kır evini alır. Kazanılan dekoru kullanmak, kaldırmak veya çoğaltmak puanı değiştirmez.
 
-### Bahar’ın 100 dekoru
+### Bahar’ın eski 100 dekoru
 
 Aşağıdaki sıra katalog kimliklerini izler. **1–50** başlangıç ve yıldızlarla, **51–70** ustalık rozetleriyle, **71–80** bölge hedefleriyle, **81–100** diğer başarımlarla açılır. Her öğe bir model veya o modelin ayrı kazanılan görünümüdür.
 
@@ -591,8 +764,6 @@ Ana menüde Hedefler → Başarımlar’ı aç. **Devam eden** sekmesinde bir he
 
 ### Görev takvimi ve süreli ödüller
 
-<a id="kusursuz"></a>
-
 ### 0.14.0 · Günlük görevler ve kusursuz hafta
 
 [Görev ekranını dene](https://yasin-kr.github.io/adacik/?deneme=gorevler) · [365 günlük plan ve tüm ödüller](GOREV-TAKVIMI.md)
@@ -668,7 +839,7 @@ Hedefler’de **Günlük görevler** sayacı günün ilerlemesini 0/3–3/3 aras
 
 Oyuncu kendi adasından çıkınca son görünümün küçük bir kopyası ana ekrandaki sabit ada görselinin yerini alır. Geçici dekorların süresi dolduğunda veya yedek yüklenince eski görüntü bırakılır. Oyuncu daha ada kurmadıysa veya önizleme yüklenemediyse mevcut ada kullanılır. Ana menüyü açmak için tüm dekorlar ve animasyonlar yüklenmez.
 
-## 12. Adaları Keşfet ve haftalık oylama
+## 12. Eski galeride haftalık oylama
 
 **Popüler** o haftanın beğenilerini, **Yeni** yakın zamanda yayımlanan adaları gösterir. Yer imiyle kaydettiğin adalar **Favorilerim** sekmesinde görünür. Favoriler bu tarayıcıda saklanır ve oy sayısını değiştirmez. Ada kartına dokunarak üç boyutlu ziyarete geçebilir, bir adaya yaklaşabilir ve dekorun nasıl açıldığını inceleyebilirsin.
 
@@ -702,7 +873,7 @@ Oyuncu adaları, oylama ve yayın internet gerektirir. İlk çevrimdışı kurul
 
 ## 13. Geliştirme ve mobil performans
 
-### Güncel kayıtlar
+### Önceki kayıtlar
 
 - 0.12.0 sürümünde ada kaydındaki isteğe bağlı `life` alanı arkadaşlıkları, evleri, hayvanları, posta kutusunu, hediye stoğunu ve anı tarihlerini taşır. Paylaşımda yalnız etkin sakinlerin kalıcı evleri ile seçili hayvanın türü, görünür takip ilişkisi, adası ve minderi gönderilir. Puanlar, evcil hayvan isimleri, favoriler, diğer hayvanlar, stoklar, mektuplar ve anılar cihazda kalır.
 - `adacik-save-v3` bulmacaları, `adacik-island-v1` kişisel adayı saklar. Ada verisi sürüm 2’ye geçerken eski ad, kamera, temalar ve iki yan adadaki dekorlar korunur. Odak, dokuz ayrı büyüme kademesi ve tema seçimi saklanır. Deneme anahtarları `adacik-island-v1-try-` ile başlar.
@@ -796,3 +967,5 @@ Yerel kayıt çevrimdışı çalışır. Kapak görseli dünya düzeninden ayrı
 - [x] Galeri örnekleri açıkça ayırt edilir. Oyuncunun dünyası kendi yayın seçimi olmadan başkalarına görünmez.
 - [x] Dokuz adanın bağımsız büyüme ve tema seçimleri, eski kayıt aktarımı ve yoğun dekorlu alanların çakışma denetimi `tests/archipelago.test.mjs` ile sınandı.
 - [x] Yıl sonunda değişen hafta, tekil oylar, ilk üç, yayın güncellemesi ve yayından kaldırma `tests/community.test.mjs` ile yerel veritabanında sınandı.
+
+</details>
