@@ -1,6 +1,6 @@
 # Adacık · Benim Dünyam
 
-**0.19.0 · Oyuncu ve geliştirme rehberi · 23 Aralık 2026**
+**0.19.1 · Oyuncu ve geliştirme rehberi · 23 Aralık 2026**
 
 [Oyunu aç](https://yasin-kr.github.io/adacik/) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Başarımlar](BASARIMLAR.md) · [Görev takvimi](GOREV-TAKVIMI.md)
 
@@ -240,7 +240,7 @@ Aynı adada birden çok eski ev varsa ilk geçerli ev yerinde kalır. Eski stand
 | `adacik-missions-v1` | Üçüncü veri biçimi günlük ilerlemeyi, haftalık tikleri, kalıcı ödülleri ve bakiye kayıtlarını saklar. |
 | `adacik-track-v1` ve `adacik-glow-v1` | Seçilen müzik ve ustalık dekoru ışıltıları oyun yedeğine girer. |
 | `adacik-commerce-v1` | Yerel işlem kayıtları ve günlük video sayacı. Ödeme makbuzları oyun yedeğine girmez. Sağlayıcı destekliyorsa kalıcı ürünler çarşıdan geri yüklenir. Kullanılmış ipuçları yeniden verilmez. |
-| `adacik-hero-v1` | Ana menünün küçük önizlemesi. Oyun kaydından ayrı tutulur. |
+| `adacik-hero-v2` | Ana ekran görselinin sürüm bilgisi. Görsel 768–1.152 piksel boyutunda `preview-adacik-v2` önbelleğinde saklanır. Eski önizleme otomatik olarak yenilenir. |
 | `adacik-routes-v1` | Önceki yolculuk ödülleri ve kullanılabilir dost tercihleri taşınır. Eski rota ilerlemesi artık yeni görev üretmez. |
 | `adacik-gallery-device-v1` ve `adacik-gallery-auto-v2` | Bu tarayıcıya özel kimlik, otomatik izin ve son düzenleme bilgisi. Yedek yüklemek yerel otomatik izni temizler. |
 

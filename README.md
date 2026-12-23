@@ -1,16 +1,16 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.19.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.19.1 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.1.zip)
 
 Adalara dokun, yolları bağla ve her dünyanın kuralını keşfet. Bahar’da her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
 
-## 0.19.0 · 23 Aralık 2026
+## 0.19.1 · 23 Aralık 2026
 
 [10 dünyanın kuralları ve zorluk dağılımı](ZORLUK.md) · [Çarşı ve ürün hakları](BULUT-CARSISI.md) · [Geliştirici panelinin kullanımı](TEST-SURUMU.md)
 
 **Yeni dünyalar** Sonbahar’da taş halkaları, Kış’ta bağlı adaları ve diğer dünyalarda farklı kuralları keşfet. Bir dünyanın ilk ziyaretinde kısa bir anlatım açılır. Kuralı bölüm ekranında yeniden görebilirsin. Yol arkadaşın fiziksel köprüleri kullanır.
 
-**Ana ekran** On farklı bölüm tamamladığında ortadaki adana dokunarak Benim Dünyam’a gir. Fotoğraf ayarlarından ana ekran açısını kaydedebilirsin. Okunmuş mektupları silebilirsin. Müzik seçimi Ayarlar’da. Tamamlanmamış günlük görev varsa pusulada küçük bir ışık görünür.
+**Ana ekran** On farklı bölüm tamamladığında ortadaki adana dokunarak Benim Dünyam’a gir. Fotoğraf ayarlarından ana ekran açısını kaydedebilirsin. Kişisel ada görseli ekran yoğunluğuna göre 768–1.152 piksel olarak saklanır. Eski önizleme ana menü açıldıktan sonra kendiliğinden yenilenir. Okunmuş mektupları silebilirsin. Müzik seçimi Ayarlar’da. Tamamlanmamış günlük görev varsa pusulada küçük bir ışık görünür.
 
 **Köprüler** Bulmaca köprünü Köprülerim’den seç. Benim Dünyam’da Düzenle → Adalar’dan bir yan ada seçip köprü simgesine dokun. Sekiz bağlantının her biri ayrı kaydedilir.
 
@@ -64,7 +64,7 @@ Güncellemeden sonra aynı adresi aynı tarayıcıda aç. İlerlemen ve kazanıl
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.19.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.19.1.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

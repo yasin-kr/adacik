@@ -1,9 +1,15 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.19.0 · 23 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.19.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.0.zip)
+**0.19.1 · 23 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.19.1 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.1.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda yolları birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.19.1 · Ana ekranda net ada görüntüsü
+
+- Kişisel ada görseli, düzenleyici kapanırken tek bir kareden 768–1.152 piksel olarak hazırlanır. Oynarken kullanılan çözünürlük sınırları değişmedi. WebP üretemeyen tarayıcılarda PNG de tam çözünürlüğünü korur.
+- Önceki 188 veya 364 piksellik önizleme, ana menüdeki ilk boş anda kayıtlı adadan yeniden çizilir. Düzenleme ekranı açılmaz ve ziyaret ödülü tetiklenmez. Yeni resim ayrı önbelleğe alınır. Cihaz buna izin vermezse oturum belleğinde kalır.
+- 285 otomatik test ve çevrimdışı kurulum kontrolleri geçti. 390 × 844 ve 3× piksel yoğunluğunda Chromium ile WebGL ve 2B yolları denendi. Eski önizlemenin kendiliğinden yükseltildiği, sayfa yenilenince önbellekten geldiği ve adadan çıkarken güncellendiği doğrulandı.
 
 ## 0.19.0 · Dünyaların kuralları, kişisel ana ekran ve Bulut Çarşısı
 
