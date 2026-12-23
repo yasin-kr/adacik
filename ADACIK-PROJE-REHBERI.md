@@ -25,7 +25,7 @@ Güncel oyuncu kuralları ve dokuz festivalin ödülleri [Benim Dünyam](benim_d
 
 - `adacik-routes-v1` içinde `release: 18` ve korunan erişimler, `adacik-island-v1` içinde `life.v: 18` saklanır. Önceden açılan sakinler, adları, kıyafetler, eski 200 puan kostümü, sahiplenilmiş hayvanlar ve uygun ev parçaları taşınır. Aynı adadaki birden fazla eski evden ilk geçerli olanı yerinde kalır. Fazla sakinler dinlenir. Hediye ve anı verileri yeni puana dönüştürülmez. Eski günlük hediye veya fotoğraf hedefi ada ziyaretine geçerken diğer görevler ve haftalık ilerleme korunur.
 - Görünür karakterin kıyafeti gövdeyle birlikte çizilir. Gardıropta ikinci WebGL bağlamı açılmaz. Evler model ve parça seçimine göre yeniden kullanılır. Sahne WebGL yoksa Canvas 2D ile çalışır. Fotoğraf çıktısı yalnız çekim anında hazırlanır. Kalıcı görev kayıtları tüm yılı belleğe yüklemez.
-- Bu üretim derlemesinde çevrimdışı çekirdek 89 dosya ve 3.034.861 bayt, arka plan önbelleği tamamlanınca 121 dosya ve 6.575.273 bayt. Müzikler istek üzerine yüklenir. Galeri için şema değişikliği yoktur.
+- Bu üretim derlemesinde çevrimdışı çekirdek 89 dosya ve 3.034.905 bayt, arka plan önbelleği tamamlanınca 121 dosya ve 6.575.351 bayt. Müzikler istek üzerine yüklenir. Galeri için şema değişikliği yoktur.
 
 ### Kontroller
 
@@ -44,7 +44,7 @@ Bu sürümde 255 test geçti. Playwright ve Chromium ile mobil kontroller için 
 
 | Kontrol | Kapsam |
 | --- | --- |
-| `node art/sakinler-check.cjs` ve `GL=1 node art/sakinler-check.cjs` | 2D ve 3D ada, üç etkinlik, tekrar, yoldaş, gardırop, dört fotoğraf, ev, hayvan ve kamera |
+| `node art/sakinler-check.cjs` ve `GL=1 node art/sakinler-check.cjs` | 2D ve 3D ada, üç etkinlik, tekrar, yoldaş, gardırop, dört fotoğraf, ev, hayvan, kamera ve beş ekran boyutunda düğme aralığı |
 | `node art/friends-check.cjs` | Kısayollar, giyim, etkinlikler, dar ve yatay ekranlar, bulmacaya geçiş |
 | `node art/routes-check.cjs` | Kademeli erişim, çarşı, denemeden çıkış, ev kurma, değiştirme, kaldırma, tanıtım iptali |
 | `node art/social-check.cjs` | İki yalıtılmış profil, bellek içi veritabanı, onay, taslak, oylama, hafta geçişi, podyum ve çevrimdışı örnekler |
