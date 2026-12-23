@@ -1,9 +1,36 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.18.0 · 23 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.18.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.18.0.zip)
+**0.19.0 · 23 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.19.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.0.zip)
 
-Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+Adacık tek elle oynanan kısa bir ada bulmacası. Her turda yolları birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.19.0 · Dünyaların kuralları, kişisel ana ekran ve Bulut Çarşısı
+
+### Oynanış
+
+- 10 dünya, 100 bölge ve 10.000 doğrulanmış bulmaca. Her dünyada 100 çok kolay, 250 kolay, 400 normal, 200 zor ve 50 çok zor bölüm var. [Kural ve dağılım tablosu](ZORLUK.md) her 100’lük bölgeyi ayrı gösteriyor.
+- Bahar’da temel dönüş, Sonbahar’da taş halkalı sabit ada, Kış’ta buz bağı, Sakura’da tomurcuklar, Çöl’de kum geçitleri, Tropikal’de şelale ve lagün, Büyülü Orman’da ateşböcekleri, Volkan’da lav kanalları, Ay Işığı’nda aynalar ve Gökyüzü Krallığı’nda yörüngeler var. Yeni kural ilk ziyarette anlatılıyor. Arkadaşlar yürüyebildikleri köprüleri izliyor.
+- Geri al son dokunuşun tüm etkilerini geri sarıyor ve sayacı bir azaltıyor. Her denemede bir ücretsiz geri alma, üç ücretsiz ipucu ve sınırsız ücretsiz yeniden başlatma var. Bir bölümün yıldız hesabına yalnızca en iyi sonuç giriyor. 10.000. bölümün ilk bitişindeki hikâye ile 30.000 yıldızın kalıcı ejderha görünümü ayrı.
+- Biten bölümler ve daha önce açılmış ürünler korunuyor. Eski sürümden kalan ilk on taslak sürüyor. Daha ileri taslaklar düzen değişikliğinden dolayı aynı bölümün başına dönüyor. Yeni taslaklar yeni kurallardaki dönüşleri ve geri alma geçmişini taşıyor.
+
+### Ana ekran, ada ve ses
+
+- Beş farklı bölümden sonra pusula açılıyor. Günün görevleri tamamlanınca bildirim ışığı sönüyor. Son ödüller penceresi kaldırıldı. On bölümden sonra ana ekranın ortasındaki sabit ada resmi Benim Dünyam’a götürüyor. Dönüşte ev simgesi ana ekrana, evin üzerindeki fırça ise tasarıma ait.
+- [Benim Dünyam](benim_dunyam.md) içinde çift dokunma veya kamera açısını sıfırlayan kare yok. Fotoğraf ayarlarında ana ekran açısı saklanabiliyor. Okunan postalar silinebiliyor. Ayarlar’dan seçilen müzik kişisel adada da çalıyor. Otomatik seçenek dünya müziklerini izliyor.
+- Bulmacalar ve sekiz yan ada için köprü tercihleri bağımsız. On dokuz görünümün altısı klasik ve ilerlemeyle, biri sekiz yan adayla, ikisi etkinlikle, onu çarşıyla ilişkili. Ada köprüleri hem 3B hem 2B çizilir.
+
+### Ürünler ve test sürümü
+
+- [Bulut Çarşısı](BULUT-CARSISI.md) 15 farklı bölümden sonra açılıyor. Sahip olunan parçaların indirimi, sade karakterden sete 20 TL’ye yükseltme, ortak aksesuarlar, geçici deneme ve hakların geri yüklenmesi test edilebilir. İpucu ve dekor ışıltısı için ortak günlük beş isteğe bağlı izleme hakkı var. Web sürümünde oyun içi tanıtım kullanılır.
+- Gerçek ödeme ve reklam ağı kapalıdır. Yayından önce mağaza ürünleri, doğrulanmış makbuzlar, geri yükleme ve reklam sağlayıcısı gerekir. Test alımları gerçek oyuna geçmez. Oyuncu yedekleri satın alma makbuzlarını, test kayıtlarını ve çevrimiçi kimlikleri taşımaz.
+- [Geliştirici paneli](TEST-SURUMU.md) ayrı giriş noktası ve kayıt alanı kullanır. Derlenmiş paneli herkese açık oyun dizinine kopyalama. Özel test adresinde Kritik Noktalar → Filiz → Açılış → Son hamleden başla dizisiyle 100. bölümü kontrol et. Bir dünya kuralını denemek için o dünyanın ilk bölümünü seç. Otomatik Test Merkezi cihaz üzerinde ayrı çalışır.
+
+### Doğrulama ve sıradaki işler
+
+- Node.js testlerinin 279’u da geçti. Katalog testi 10.000 düzeni ve hedefi, baştan sona oynama testi 30.000 yıldızı denetledi. Kayıt geri yükleme, bağımsız köprüler, müzik, dekor efektleri ve test satın alımlarının ayrılığı da kontrol edildi.
+- 390 × 844 dokunmatik Chromium benzetiminde her dünyanın ilk bölümü ve son dünya finali hedefte üç yıldızla tamamlandı. WebGL ve 2B ada akışları denendi. Çevrimdışı çekirdek 97 dosya ve 3.141.405 bayt. Müzikler istek üzerine yüklenir. Önbellek geçişi, bağlantısız açılış, yeniden deneme ve kota kontrolleri geçti.
+- Fiziksel iPhone Safari ve düşük donanımlı Android’de dokunma, ses karışımı, sıcaklık ve kare süresi ölçümleri bekliyor. Profil, ayrıntılı dekor envanteri, ücretli sakinlerin bilgi baloncukları ve sunucu taraflı hesap koruması sonraki tasarım konuları.
 
 ## 0.18.0 · Ada sakinleri ve kişisel ada
 

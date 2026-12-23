@@ -1,10 +1,20 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.18.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.18.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.19.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.0.zip)
 
-Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş dönebilen adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+Adalara dokun, yolları bağla ve her dünyanın kuralını keşfet. Bahar’da her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
 
-## 0.18.0 · 23 Aralık 2026
+## 0.19.0 · 23 Aralık 2026
+
+[10 dünyanın kuralları ve zorluk dağılımı](ZORLUK.md) · [Çarşı ve ürün hakları](BULUT-CARSISI.md) · [Geliştirici panelinin kullanımı](TEST-SURUMU.md)
+
+**Yeni dünyalar** Sonbahar’da taş halkaları, Kış’ta bağlı adaları ve diğer dünyalarda farklı kuralları keşfet. Bir dünyanın ilk ziyaretinde kısa bir anlatım açılır. Kuralı bölüm ekranında yeniden görebilirsin. Yol arkadaşın fiziksel köprüleri kullanır.
+
+**Ana ekran** On farklı bölüm tamamladığında ortadaki adana dokunarak Benim Dünyam’a gir. Fotoğraf ayarlarından ana ekran açısını kaydedebilirsin. Okunmuş mektupları silebilirsin. Müzik seçimi Ayarlar’da. Tamamlanmamış günlük görev varsa pusulada küçük bir ışık görünür.
+
+**Köprüler** Bulmaca köprünü Köprülerim’den seç. Benim Dünyam’da Düzenle → Adalar’dan bir yan ada seçip köprü simgesine dokun. Sekiz bağlantının her biri ayrı kaydedilir.
+
+**Güncelleme** Tamamlanmış bölümler ve eski kazanımlar korunur. Önceki sürümden kalan 11. bölüm ve sonrasındaki yarım bulmacalar, düzenleri değiştiği için aynı bölümün başından açılır.
 
 **Oyuna başlamak için** açılış adasına dokun ve Oyna’yı seç. Bölüm sonunda eklenen yıldızlar görünür. Aynı bölümde önceki dereceni yükseltirsen yalnızca fark eklenir.
 
@@ -32,7 +42,7 @@ Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş döne
 - **Dünya Ustası** bir dünyada 3.000 yıldız topladığında o temayı kişisel adanda kullanabilmeni sağlar. Bahar başlangıç temasıdır. Yeni bir dünyaya ulaştığında aldığın özel yapıdan bir tane yerleştirebilirsin.
 - **Haftalık ödül** için bir haftanın beş gününde üç görevin tamamını yap. Yedi günde de tamamlarsan aynı kartta ikinci görünümü açarsın. İki görünüm de kalıcıdır.
 - **Keşfet** ilk açık yayınından sonra düzenlemeleri otomatik günceller. Her oyuncu adasına günde bir oy verebilirsin. Aynı haftada başka bir gün yeniden oy vermek için o hafta oy vermediğin yeni bir tasarım gerekir. Geçen haftanın üç kazananı kupalarını sergileyebilir.
-- **Bulut Çarşısı** seçkisi pazartesileri otomatik yenilenir. Satış kapalıdır. Uygulama içi tanıtımı tamamlayarak bir ipucu kazanabilirsin.
+- **Bulut Çarşısı** seçkisi her gün yenilenir. Satış kapalıdır. İstersen kısa tanıtımı izleyip bir ipucu alabilir veya bir ustalık dekoruna kalıcı ışıltı ekleyebilirsin. İki seçenek için günlük toplam sınır beş.
 
 [Başarımlar ve tüm ödül eşikleri](BASARIMLAR.md) · [365 günlük takvim ve 52 ödül](GOREV-TAKVIMI.md) · [Keşfet ve yayın ayarları](benim_dunyam.md#keşfet-ve-haftalık-oylama)
 
@@ -48,13 +58,13 @@ Güncellemeden sonra aynı adresi aynı tarayıcıda aç. İlerlemen ve kazanıl
 
 - Bahar açık başlar. Her dünya yalnızca bir sonraki dünyayı açar. Sonbahar için Bahar’da, Kış için Sonbahar’da 500 yıldız topla.
 - Hedef, en kısa çözümün hamle sayısıdır. Yıldızlar anlık güncellenir. Her bölümün en iyi sonucu toplamda bir kez sayılır.
-- Her denemede üç ipucu ve üç geri alma hakkın var. İpucu yıldız götürmez. Geri almak sayacı azaltmaz. Yeniden başlatmak ücretsiz ve sınırsızdır.
+- Her denemede üç ücretsiz ipucu ve bir ücretsiz geri alma hakkın var. İpucu yıldız götürmez. Geri al bir hamleyi iade eder ve yıldızları yeniden hesaplar. Yeniden başlatmak ücretsiz ve sınırsızdır.
 - Her onuncu bölümü üç yıldızla tamamlayarak ustalık puanı kazan. Her 100 bölümde yeni bölgeyi keşfet.
 - İlk çevrimdışı kurulum tamamlanınca bulmacalar, kişisel ada ve örnekler bağlantısız çalışır. WebGL 2 kapalıysa ada düzenleyicisi otomatik olarak hafif 2B görünüme geçer. Oyuncu yayınları ve oylama için internet gerekir.
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.18.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.19.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

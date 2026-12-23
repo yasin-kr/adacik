@@ -4,9 +4,9 @@
 
 İlk döngü 21 Aralık 2026’da başlar ve 20 Aralık 2027’de biter. Sonraki 365 günlük döngülerde oyun sırayı kendisi değiştirir. Artık yıllarda 29 Şubat da bir gündür. Bu dosya başvuru içindir. Oyun açılışta dosyayı indirmez.
 
-## 0.18.0 · 23 Aralık 2026
+## 0.19.0 · 23 Aralık 2026
 
-Hedefler → Görevler ekranı 5. bölümden sonra açılır. O günün üç görevini tamamladığında takvime bir tik eklenir. Bir günde en fazla bir tik kazanabilirsin. Görevler Türkiye saatiyle gece yarısında, haftalık ilerleme pazartesi başında yenilenir.
+Beş farklı ana bulmaca bitirince ana ekrandaki pusuladan **Hedefler → Günlük görevler** ekranına girebilirsin. Pusulanın ışığı bugünün görevleri tamamlanınca söner. O günün üç görevini tamamladığında takvime bir tik eklenir. Bir günde en fazla bir tik kazanabilirsin. Görevler Türkiye saatiyle gece yarısında, haftalık ilerleme pazartesi başında yenilenir.
 
 - **5/7** — Haftanın istediğin beş gününü tamamladığında bir dekor kalıcı olarak senin olur.
 - **7/7** — Yedi günün tamamını bitirdiğinde aynı dekorun özel görünümünü açarsın. Önceden yerleştirdiğin dekorların görünümü korunur.
@@ -76,7 +76,29 @@ Takvim her oyuncu için ilk eksik modelden devam eder. Haftayı beş günden az 
 | 51 | Ay ışığı şelalesi | Samanyolu şelalesi |
 | 52 | Bulut şatosu | Şafak şatosu |
 
+## Haftalık festival
+
+Bulut Çarşısı’nda 100 farklı ana bölümden sonra haftanın festivali görünür. Pazartesi Türkiye saatiyle 00.00’da yeni hafta başlar. O hafta on farklı ana bölüm tamamla. Tekrar oynanan eski bir bölüm ilk bitirişte sayılır. İpucu kullanabilirsin. İlk geçerli sonuç haftanın etkinliğini sabitler. Kalıcı ödül onuncu sonuçla kaydedilir. Günlük görevlerdeki beş ve yedi günlük ödüller ayrı ilerler.
+
+Açılmış ödüller gelecek hafta seçilirken atlanır. Erişebildiğin tüm ödülleri aldıysan yeni bir ödül açılana kadar festival kartı gizlenir. Bu tablo takvim sırası yerine tüm olası ödülleri gösterir.
+
+| Festival | Kalıcı ödül | Festivale katılmak için bitirilen farklı bölüm |
+| --- | --- | ---: |
+| Sakura Festivali | Kiraz ve çiçek tokası | 100 |
+| Kış Işıkları | Kutup tilkisi | 200 |
+| Bahar Esintisi | Çiçekli çatı | 125 |
+| Orman Şenliği | Kızıl panda | 200 |
+| Ay Işığı | Hilal kolye | 200 |
+| Deniz Esintisi | Mavi kapı | 125 |
+| Altın Gün | Altın taç | 200 |
+| Lavanta Gecesi | Lavanta ışığı | 125 |
+| Kar Günü | Atkı | 200 |
+| Kehribar Mevsimi | Sonbahar Köprüsü | 100 |
+| Çiçek Geçidi | Sakura Köprüsü | 100 |
+
 ## Günlük görevler
+
+Her denemede son hamleni bir kez ücretsiz geri alabilirsin. Hamle sayacın da bir azalır. “Geri almadan” koşulu bulunan bir görevde bu deneme sayılmaz. İpucu kullanmak yıldız ve ustalık puanını düşürmez. Yalnızca o gün oynadığın bölümler ve yaptığın etkileşimler günlük görevleri ilerletir.
 
 Bitirdiğin farklı ana bölüm sayısına göre bir sütun seç. İlk iki görev o sütundadır. Son sütun, yedi etkileşim de açıksa üçüncü görevi gösterir. Oyun o anda yapabileceğin etkileşimler arasından seçim yapar. Örneğin evcil dostun yoksa onunla ilgili görev gelmez. Ada kapalıysa son görev de bulmacadır.
 

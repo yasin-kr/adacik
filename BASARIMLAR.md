@@ -1,6 +1,6 @@
 # Adacık · Başarımlar ve ödüller
 
-**0.18.0 · 23 Aralık 2026**
+**0.19.0 · 23 Aralık 2026**
 
 [Oyuna gir](https://yasin-kr.github.io/adacik/) · [Köprüler](https://yasin-kr.github.io/adacik/?deneme=kopruler) · [Ustalık](https://yasin-kr.github.io/adacik/?deneme=ustalik) · [Seri rozetleri](https://yasin-kr.github.io/adacik/?deneme=istikrar) · [Final](https://yasin-kr.github.io/adacik/?deneme=final)
 
@@ -8,20 +8,34 @@ Bu sayfa gizli unvanı ve son ödülleri de gösterir. Örnek bağlantılar ana 
 
 ## Nereden başlayabilirim?
 
-1. Beş farklı ana bölümü tamamlayınca **Hedefler → Başarımlar** açılır. Bölüm sonunda yıldızlarını görürsün. Ödüllerin otomatik açılır.
-2. **Bulmaca → Köprü Ustası** doğrudan **Köprülerim** ekranını açar. Sağ üstte toplam köprü sayın var. Kilitli modelleri de önizleyebilirsin. Kullan’a dokunduğunda seçilen model tüm kara bulmacalarında görünür. Su kanallarına ve kişisel adandaki köprülere dokunulmaz.
+1. Beş farklı ana bölümü tamamlayınca ana ekrandaki pusulaya dokun ve **Başarımlar**’ı seç. Bölüm sonunda yıldızlarını görürsün. Ödüllerin otomatik açılır.
+2. **Bulmaca → Köprü Ustası** doğrudan **Köprülerim** ekranını açar. Sağ üstte kurduğun köprü sayısı görünür. Kilitli modelleri de önizleyebilirsin. **Kullan** ile bulmaca köprüsünü değiştirirsin. Her yan adanın köprüsünü ayrıca seçebilirsin.
 3. **Profilim** içinden unvan, çerçeve, arka plan ve ada ışığını seçebilirsin. Bir ödülü kaldırmak için tekrar dokun. Keşfet kartında da seçtiğin çerçeve ve unvan yer alır.
-4. **Benim Dünyam** on bölümün ardından açılır. 100 farklı ana bölümü bitirince Benim Dünyam’a girip Filiz’i yol arkadaşın olarak seçebilirsin. Birlikte Daha Güzel’den kazandığın aksesuarları tüm sakinler kullanabilir. Aynı bölüm farklı sakinlerle tekrar bitse de bir kez sayılır.
-
+4. On farklı bölüm bitirince ana ekrandaki adaya dokunarak **Benim Dünyam**’a girebilirsin. 100 farklı ana bölümü bitirince Benim Dünyam’a girip Filiz’i yol arkadaşın olarak seçebilirsin. Birlikte Daha Güzel’den kazandığın aksesuarları tüm sakinler kullanabilir. Aynı bölüm farklı sakinlerle tekrar bitse de bir kez sayılır.
 5. **Efsanevi Gökyüzü Ejderhası** görünümü 30.000 yıldızda açılır. Benim Dünyam → Evcil hayvanlar içinden kullanabilirsin. Küçük ejderhayı satın alma koşulu yoktur. Mağaza ve etkinlikler efsanevi görünümü vermez.
+
+## Köprülerimi nasıl seçerim?
+
+19 modelin tümünü **Köprülerim** içinde inceleyebilirsin. Bulmacalarda tek seçim, Benim Dünyam’da sekiz ayrı bağlantı vardır. **Düzenle → Adalar** bölümünde bir yan ada seç, köprü simgesine dokun ve açık modellerden birini kullan. Bu seçim diğer bağlantıları değiştirmez.
+
+| Nasıl açılır? | Modeller |
+| --- | --- |
+| Başlangıç | Klasik Ahşap Köprü |
+| Köprü Ustası | Taş (50) · Bambu (500) · Fenerli (2.500) · Kristal (10.000) · Gökyüzü (50.000) |
+| Sekiz yan ada | Takımadalar Köprüsü |
+| Haftalık festivaller | Sonbahar Köprüsü · Sakura Köprüsü |
+| Bulut Çarşısı | Sarmaşıklı · Obsidyen · Altın · Ay Işığı · Gökkuşağı · Kelebek · Bulut · Buz · Ejderha · Elmas |
+
+Haftanın festivali [Kehribar Mevsimi veya Çiçek Geçidi](GOREV-TAKVIMI.md#haftalık-festival) olduğunda on farklı ana bulmacayı çözerek ilgili köprüyü açabilirsin. Çarşıdaki modelleri bulmacada ve adanda deneyebilirsin. Satış sağlayıcısı bağlı olmayan web sürümünde fiyatlar örnektir ve ödeme alınmaz.
 
 ## Hangi ilerleme sayılır?
 
-- Her ana bölümde en yüksek yıldız sayın korunur. İlk bitirişteki köprülerin bir kez sayılır. Kara bulmacalarında toplam 58.342 köprü var. Köprü Ustası’nda on bir model, sekiz yan adayı açtığında ayrıca Takımadalar Köprüsü kazanırsın.
+- Her ana bölümde en yüksek yıldız sayın korunur. İlk bitirişteki köprülerin bir kez sayılır. 10.000 bulmacada toplam 105.553 fiziksel köprü var. Kum geçitleri, lav kanalları ve ışınlar bu sayaca eklenmez. Her denemede son hamleni bir kez ücretsiz geri alabilirsin. Hamle sayacın da bir azalır. Üç ücretsiz ipucu yıldız veya ustalık puanı kaybettirmez. [Dünya kuralları ve hedefler](ZORLUK.md) bölümünde ayrıntıları bulabilirsin.
 - **Kesintisiz Ustalık** için serideki her farklı bölüm üç yıldızla bitmeli. Bir veya iki yıldızda reklamı tamamlayarak mevcut seriyi koruyabilirsin. Günlük kurtarma sınırı yok. Bu seçim yıldız puanını değiştirmez ve seriyi uzatmaz. Vazgeçersen mevcut seri sıfırlanır. Rekorun ve ödüllerin korunur.
 - **30 Günlük Seri** için her gün Türkiye saatiyle 00.00’dan sonra bir ana bölüm bitir. Tekrarlar ve tüm yıldız sonuçları geçerli. Yalnızca bir gün kaçırırsan ertesi gün bölüm bitirip tanıtımı veya reklamı tamamlayarak serini koruyabilirsin.
 - Seri yarıda kalırsa aynı döngüde aldığın ipuçlarını tekrar kazanamazsın. 30 gün tamamlandıktan sonraki ilk oyun gününde yeni döngü başlar ve bu ipuçlarını yeniden kazanabilirsin. İlk 12 tamamlayışta sırayla birer kalıcı rozet alırsın. 12’den sonra ipucu ödülleri devam eder. [Günlük görevler ve haftalık ödüller](GOREV-TAKVIMI.md) ayrı ilerler.
 - **Kusursuz Yüz** her dünyanın ilk 100 bölümüne ayrı bakar. 300 yıldızda o dünyaya özel tek bir ağaç açılır. **Adalar Ustası** ise o dünyadaki her 10. bölümden kazanılan ustalık puanına bakar. Bir hedef diğerini değiştirmez.
+- **Hikâye finali**, Gökyüzü Krallığı’nın 1.000. bölümünü ilk kez tamamlayınca açılır. Tek yıldız yeterlidir. Sarayın üstünden geçen altın ejderha bu sahnenin konuğudur. Görünümünü kazanmak için 30.000 yıldız gerekir.
 - **Mutlak Ustalık** için 10.000 bölüm, 30.000 yıldız ve en az bir kez 1.000 bölümlük kesintisiz üç yıldız serisi gerekir. Rekorun kalıcıdır. Finali Profilim’den tekrar izleyebilirsin.
 
 ## Kayıt ve performans
@@ -30,7 +44,7 @@ Başarımlar, köprü seçimi ve seriler cihazda saklanır. Ayarlar → Oyun yed
 
 Bulmaca kimlikleri her sayaç için en çok 625 sayı ile saklanır. İlk bölge yıldızları açılışta okunur, her sonuçta yalnızca o bölümün farkı eklenir. Köprü önizleme ve bulmaca aynı görseli paylaşır. Ejderha, yol arkadaşının hareket saatini kullanır. Durgun pozda küçük bir çizim önbelleği kullanılır.
 
-Reklam ağı bağlı olmadığında Adacık’ın dokuz saniyelik tanıtımı gösterilir. Yalnızca görünür süresi sayılır. Reklam geliri oluşmaz. Yerel uygulama sağlayıcı bağladığında adacikRewarded.show çağrısı tamamlanma sonucunu döndürmelidir. Yarım bırakılan veya başarısız gösterim hak vermez.
+Bulut Çarşısı’nda ipucu ve kalıcı dekor ışıltısı için günde toplam beş isteğe bağlı video hakkı vardır. Seri koruma ayrı işler. Reklam ağı bağlı olmadığında Adacık’ın dokuz saniyelik tanıtımı gösterilir. Yalnızca görünür süresi sayılır. Reklam geliri oluşmaz. Yerel uygulama sağlayıcı bağladığında adacikRewarded.show çağrısı tamamlanma sonucunu döndürmelidir. Yarım bırakılan veya başarısız gösterim hak vermez.
 
 Bu belgeyi yenilemek için proje kökünde `node scripts/honour-guide.mjs` çalıştır. Eşikler ve ödüller oyunla aynı tanımlardan gelir.
 
@@ -50,16 +64,10 @@ Farklı ana bölümlerde köprü kur. Her bölüm yalnızca bir kez sayılır.
 
 | Hedef | Ödül |
 |---|---|
-| 10 köprü | Sarmaşıklı Köprü |
 | 50 köprü | Taş Köprü |
-| 100 köprü | Bambu Köprü |
-| 500 köprü | Sonbahar Köprüsü |
-| 1.000 köprü | Sakura Köprüsü |
+| 500 köprü | Bambu Köprü |
 | 2.500 köprü | Fenerli Köprü |
-| 5.000 köprü | Kristal Köprü |
-| 10.000 köprü | Obsidyen Köprü |
-| 15.000 köprü | Altın Köprü modeli |
-| 25.000 köprü | Ay Işığı Köprüsü |
+| 10.000 köprü | Kristal Köprü |
 | 50.000 köprü | Gökyüzü Köprüsü |
 
 ### Birlikte Daha Güzel

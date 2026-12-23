@@ -1,14 +1,21 @@
 # Adacık · Benim Dünyam
 
-**0.18.0 · Oyuncu ve geliştirme rehberi · 23 Aralık 2026**
+**0.19.0 · Oyuncu ve geliştirme rehberi · 23 Aralık 2026**
 
 [Oyunu aç](https://yasin-kr.github.io/adacik/) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Başarımlar](BASARIMLAR.md) · [Görev takvimi](GOREV-TAKVIMI.md)
 
-İlk 10 Bahar bölümünü bitirince **Benim Dünyam** açılır. İlk adanda bir fidan var. Filiz 100 farklı bölümden sonra sana katılır. Adının üzerine dokunarak adanı yeniden adlandırabilir, **Düzenle** ile ilk dekorlarını yerleştirebilirsin. İstersen sadece bulmaca oyna. Adana ara vermen dekorlarını veya arkadaşlıklarını etkilemez.
+İlk 10 Bahar bölümünü bitirince ana ekrandaki adaya dokunarak **Benim Dünyam**’a girersin. İlk adanda bir fidan var. Filiz 100 farklı bölümden sonra sana katılır. Adının üzerine dokunarak adanı yeniden adlandırabilir, **Düzenle** ile ilk dekorlarını yerleştirebilirsin. İstersen sadece bulmaca oyna. Adana ara vermen dekorlarını veya arkadaşlıklarını etkilemez.
 
 [Başlangıç adasını dene](https://yasin-kr.github.io/adacik/?deneme=start) · [Çiçekli’yi düzenle](https://yasin-kr.github.io/adacik/?deneme=village) · [Ayaz’da geceyi gör](https://yasin-kr.github.io/adacik/?deneme=ayaz) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
 
 Deneme adalarının kayıtları ayrı tutulur. Keşfet’te kendi adanı yayımlamak isteğe bağlıdır. Fotoğraf çekmek veya oyun yedeği almak yayın izni vermez.
+
+## Ana ekrandan adana
+
+- **Adaya dokun** ve son düzenlediğin dünyaya gir. Ana menü son ada görüntüsünü gösterir. Görüntü henüz yoksa başlangıç adası görünür. **Devam et** her zaman kaldığın bulmacayı açar.
+- **Sol üstteki ev** ana sayfaya döndürür. Adandaki evi tasarlamak için fırçayı kullan veya doğrudan eve dokun. Ekrana çift dokunmak kamerayı sıfırlamaz. Adayı döndürünce sağ üstte konum sıfırlama düğmesi çıkmaz.
+- **Pusula** beş farklı bölümden sonra günlük görevleri ve başarımları açar. Işık, bugünün üç görevi de tamamlanınca söner. Son ödüller penceresi kaldırıldı.
+- **Ayarlar → Dünya müzikleri** içinde bir parça dinle ve **Bu müziği seç** ile sabitle. Seçim bulmacalarda ve adanda geçerlidir. **Dünyaya göre** ile otomatik seçime dön. Müzik ve efekt seslerini ayrı ayarlayabilirsin.
 
 <a id="yolculuk"></a>
 
@@ -21,7 +28,7 @@ Her farklı ana bölüm bir kez sayılır. Geçmiş sürümden gelen bazı oyunc
 | 5 | Hedefler, günlük görevler ve başarımlar |
 | 10 | Benim Dünyam ve posta kutusu |
 | 15 | Bulut Çarşısı |
-| 30 | Adacık Plus önizlemesi |
+| 30 | Adacık Plus tek seferlik özel seti |
 | 50 | Keşfet ve oylama |
 | 75 | Gece görünümü |
 | 100 | Filiz, yol arkadaşlığı, günlük etkinlikler, haftalık festival ve ada yarışması |
@@ -72,24 +79,58 @@ Türkiye saatiyle günün ilk ada ziyaretinde yalnızca etkin yol arkadaşın ke
 | Ay Işığı | Hilal kolye | 200 |
 | Altın Gün | Altın taç | 200 |
 | Kar Günü | Atkı | 200 |
+| Kehribar Mevsimi | Sonbahar Köprüsü | 100 |
+| Çiçek Geçidi | Sakura Köprüsü | 100 |
+
+Festival havuzunda 11 ödül vardır. İki yeni köprü de bulmacalarda ve yan adalarda kullanılabilir. Festivaldeki on bölüm şartı, haftanın beş veya yedi gününde günlük görevleri tamamlama şartından bağımsızdır.
 
 ### Evler ve hayvanlar
 
 **Ev kur** ile ana adaya ve sekiz yan adaya birer ev koyabilirsin. Ev adaya aittir. Sakini taşımak evi değiştirmez. Yeni bir bulmaca dünyası yeni ev modelini açar. Ev araçlarına erişim 125. bölümden sonra başlar. Bahar’dan Gökyüzü Krallığı’na sırayla Kır evi, Orman evi, Kar kulübesi, Sakura evi, Vaha evi, Bambu evi, Mantar ev, Obsidyen köşkü, Ay sarayı ve Bulut kalesi açılır. Model için dünyanın açılması yeterlidir. Ada temasının 3.000 yıldız koşulu ayrıdır.
 
-Eve dokunarak çatı, kapı, pencere, bahçe, dış cephe, baca ve ışığı değiştir. Her parçada iki temel seçim ücretsizdir. Özel parçaların bir kısmı festivalden gelir. Kilitli parçalar denenebilir. Tasarımını kaydetmek için açık parçaları kullan.
+Eve dokunarak çatı, kapı, pencere, bahçe, dış cephe, baca ve ışığı değiştir. Her parçada iki temel seçim ücretsizdir. Özel parçaların bir kısmı festivalden gelir. Kilitli parçalar denenebilir. Tasarımını kaydetmek için açık parçaları kullan. Özel Balkabağı evi ve Gül bahçesi parçalarını 125. farklı bölümden sonra **Bulut Çarşısı → Ev Tasarımı** içinde deneyebilirsin. Bu özel ev için ayrıca bir dünya açman gerekmez. Tasarım parçalarını farklı evlerde kullanabilirsin.
 
 **Evcil hayvanlar** içinde ilk seçimin ücretsizdir. Bir kedi veya bir köpek seçersin. Diğerleri etkinliklerden veya çarşı seçkisinden gelir. Renkleri sabit, aksesuarlar ortaktır. Dostların adalar arasında dolaşır. Dokununca sana tepki verirler. **Efsanevi Gökyüzü Ejderhası** yalnızca 30.000 yıldızda açılır. Efsanevi görünümü kullanabilmek için mini ejderhayı almana gerek yoktur.
 
 ### Posta ve fotoğraf
 
-Üstteki zarf kişisel adanın posta kutusudur. Sürüm, arkadaşlık, festival, podyum, geri dönüş ve özel gün haberlerinin son 40 tanesini tutar. Günlük otomatik hediye, hediye envanteri ve anılar menüsü kaldırıldı. Yeni yıl ve ada yıl dönümü aynı güne denk gelirse bir ipucu eklenir. Okundu işaretlemek ödülü tekrarlamaz.
+Üstteki zarf kişisel adanın posta kutusudur. Sürüm, arkadaşlık, festival, podyum, geri dönüş ve özel gün haberlerinin son 40 tanesini tutar. Günlük otomatik hediye, hediye envanteri ve anılar menüsü kaldırıldı. Yeni yıl ve ada yıl dönümü aynı güne denk gelirse bir ipucu eklenir. Bir mektubu okundu işaretledikten sonra **Sil** ile kaldırabilirsin. Birden fazla okunmuş mektup varsa **Okunanları sil** hepsini temizler. Okunmamış mektuplar yerinde kalır. Mektup silmek kazanılmış ödülü etkilemez.
 
-Kamerada dikey, kare veya yatay kadrajı seç. Araçları gizleyebilir, saati, pozu, kişileri ve hayvanları ayarlayabilirsin. Ada adı isteğe bağlıdır. Sağ alttaki küçük yapraklı Adacık imzası kaydedilen ve paylaşılan tüm fotoğraflarda kalır. Çift dokunarak açı sıfırlama kaldırıldı. Açıyı sıfırlamak için hedef simgesini kullan.
+Kamerada dikey, kare veya yatay kadrajı seç. Araçları gizleyebilir, saati, pozu, kişileri ve hayvanları ayarlayabilirsin. Ada adı isteğe bağlıdır. Sağ alttaki küçük yapraklı Adacık imzası kaydedilen ve paylaşılan tüm fotoğraflarda kalır. Dikey 9:16 fotoğraf 900 × 1.600, kare fotoğraf 1.200 × 1.200, yatay 16:9 fotoğraf 1.600 × 900 piksel olarak PNG biçiminde hazırlanır. Cihazın dosya paylaşımını destekliyorsa doğrudan paylaşabilir, her durumda fotoğrafı kaydedebilirsin. Fotoğraf çekmek adayı Keşfet’e göndermez.
+
+## Bulut Çarşısı’nda deneme
+
+[Çarşıyı dene](https://yasin-kr.github.io/adacik/?deneme=carsi) · [Özel seti incele](https://yasin-kr.github.io/adacik/?deneme=plus) · [Köprüleri gör](https://yasin-kr.github.io/adacik/?deneme=kopruler)
+
+Çarşı 15 farklı bulmacadan sonra açılır. Günün seçkisi değişir. Daha önce açtığın seçeneklere kendi kategorilerinden ulaşabilirsin. Sağ üstte bölümden bölüme taşınan ek ipucu sayın görünür. Her yeni deneme ayrıca üç ücretsiz ipucu ve bir ücretsiz geri alma hakkıyla başlar.
+
+**Web sürümünde fiyatlar örnektir.** Ödeme sağlayıcısı bağlı değilken satın alma kapalıdır. **Adanda dene** ürünün geçici görünümünü açar. **Önizlemeyi bitir** ile geri dönersin. Denemedeki ürün kazanımlarına veya Keşfet’teki yayınlarına eklenmez. Karakterleri ve köprüleri bulmaca önizlemesinde de inceleyebilirsin.
+
+| Ürün | Örnek tek ödeme |
+| --- | --- |
+| Fındık, Atlas veya Ayaz | Sade 50 TL · Özel set 70 TL · Yalnız kıyafet 25 TL · Tek parça 15 TL |
+| Ay Kedisi, Yıldız Baykuşu, Minik Gökyüzü Ejderhası, Tekboynuz veya Gökyüzü Balinası | Dost 40 TL · Aksesuarlı 60 TL · Üç aksesuar 25 TL · Tek aksesuar 10 TL |
+| Balkabağı evi | Ev 40 TL · Ev ve tasarım seti 60 TL · Yedi parça 30 TL · Tek parça 6 TL |
+| Dekorasyon | Tek dekor 15 TL · Üçlü özel paket 35 TL |
+| Özel köprü | 30 TL |
+| Adacık Plus | Puslu şato, Yıldız balonu, Ay ışığı kuyusu ve Ay Işığı Köprüsü birlikte 65 TL |
+| Ek ipucu | 5 adet 15 TL · 10 adet 25 TL · 30 adet 55 TL |
+
+Sade karakteri edinmişsen iki parçalı özel setini 20 TL farkla tamamlarsın. Sette sahip olduğun diğer parçalar da fiyatı düşürür. Bir aksesuarı birden fazla sakine aynı anda takabilirsin. Hayvan aksesuarları bütün evcil dostlarda kullanılabilir. Başarımlardan gelen özel kıyafetler ve 30.000 yıldızlık efsanevi ejderha görünümü satışa çıkmaz.
+
+**İsteğe bağlı video** ile bir ipucu kazanabilir veya açık bir ustalık dekorunun tüm kopyalarına kalıcı ışıltı ekleyebilirsin. Bu ikisinin günlük toplam hakkı beştir. Haklar Türkiye saatiyle 00.00’da yenilenir. Seri koruma ayrı işler. Reklam sağlayıcısı yoksa kısa bir oyun tanıtımı oynar. Yarım bırakılan gösterimler hak vermez.
+
+### Dekorların sesi ve sakinler
+
+Atlıkarınca, balon, değirmen, çeşme ve bazı bahçeler yakınındaki sakinler dönüp bakabilir, gülümseyebilir veya el sallayabilir. Kamerayı yaklaştırınca atlıkarıncanın müziği, suyun şırıltısı veya kuş sesi belirginleşir. Aynı anda en fazla iki farklı ortam sesi duyulur. Yakınlaştırdığında ikinci ses kısılır. **Ayarlar → Dünya müzikleri → Efektler** bu sesleri de yönetir.
 
 ## Adanı büyüt, temayı seç
 
 **Düzenle → Adalar** içinden ana adayı veya bir yan adayı seç. Bahar’da 1.000 yıldız topladığında sekiz yan adayı sırayla ekleyebilirsin. Otomatik köprüler onları ana adaya bağlar. Sonuncusunu ekleyince **Takımadalar** başarımı bulmacalarda kullanabileceğin Takımadalar Köprüsü’nü açar.
+
+**Her bağlantıya ayrı köprü** seçebilirsin. **Düzenle → Adalar** içinden bir yan ada seç, köprü simgesine dokun ve açık modellerden birini kullan. Bunu diğer yan adalar için tekrarla. Bulmaca modelini **Hedefler → Başarımlar → Köprü Ustası** içinden seçersin. İki seçim bağımsızdır.
+
+[19 köprü modeli](BASARIMLAR.md#köprülerimi-nasıl-seçerim) arasında klasik ahşap, köprü sayısıyla açılan beş model, sekiz yan ada ödülü, iki festival ve on çarşı modeli bulunur. Önceki sürümde kazandığın görünümler sende kalır.
 
 Büyütme ücretsizdir. Açık dünyalardaki yıldız toplamı her ada için izin verilen en yüksek alanı belirler. Her adanın boyutu, teması ve yerleşimi bağımsızdır.
 
@@ -119,7 +160,7 @@ Bir dünyada **500 yıldız** bir sonraki bulmaca dünyasını açar. Yeni düny
 - **Düzenle** içinde dekoru adıyla ara, kalple favoriye ekle veya seçeneklerinden bir görünüm seç. Yerleştirmek için sürükle ya da hedefe dokun. Seçtiğin dekoru taşıyabilir, döndürebilir ve kaldırabilirsin.
 - Çoğu dekoru tekrar tekrar yerleştirebilirsin. Her efsanevi yapıdan, her podyum kupasından ve Mutlak Ustalık kupasından tüm takımadada birer tane sergilenebilir. Tek kopyayı başka bir adaya taşıyabilir veya kaldırıp tekrar koyabilirsin.
 - **Usta Mimar** için aynı modelin farklı görünümleri bir sayılır. 10 farklı modelde Mimari Heykel, 25’te Tasarım Atölyesi, 50’de Mimar Köşkü açılır.
-- Bölüm sonunda yıldızlarını görürsün. Ödülleri Hedefler’de inceleyebilirsin. İlk Köprüm ve Köprü Ustası üzerinden seçilen görünümler kara bulmacalarına uygulanır. Ada bağlantılarını ve su kanallarını değiştirmezler.
+- Bölüm sonunda yıldızlarını görürsün. Ödülleri Hedefler’de inceleyebilirsin. Köprülerim ekranında seçtiğin model, Tropikal de dahil olmak üzere tüm dünyaların fiziksel köprülerine uygulanır. Yan ada seçimlerin korunur.
 
 <a id="baharın-100-dekoru"></a>
 
@@ -192,11 +233,14 @@ Aynı dereceyi yeniden aldığında kupanın sayacı artar ve o haftanın ipuçl
 
 Aynı adada birden çok eski ev varsa ilk geçerli ev yerinde kalır. Eski standart evlerin açılmış parçaları korunur. Kapasiteyi aşan eski sakinler dinlenir. Sakinler ekranından onları tekrar etkinleştirebilirsin. Eski hediye stoku yeni arkadaşlık puanı vermez.
 
-| Kayıt | 0.18’de kullanım |
+| Kayıt | 0.19’da kullanım |
 | --- | --- |
 | `adacik-save-v3` ve `adacik-island-v1` | Bölüm rekorları ve kişisel ada. Eski ada kaydı dokuz alana taşınır. |
 | `adacik-hub-v1` | Önceki ödüller ilk geçişte değerlendirilir. Farklı modeller, oy sayısı, podyum sayaçları ve eski temalar saklanır. |
 | `adacik-missions-v1` | Üçüncü veri biçimi günlük ilerlemeyi, haftalık tikleri, kalıcı ödülleri ve bakiye kayıtlarını saklar. |
+| `adacik-track-v1` ve `adacik-glow-v1` | Seçilen müzik ve ustalık dekoru ışıltıları oyun yedeğine girer. |
+| `adacik-commerce-v1` | Yerel işlem kayıtları ve günlük video sayacı. Ödeme makbuzları oyun yedeğine girmez. Sağlayıcı destekliyorsa kalıcı ürünler çarşıdan geri yüklenir. Kullanılmış ipuçları yeniden verilmez. |
+| `adacik-hero-v1` | Ana menünün küçük önizlemesi. Oyun kaydından ayrı tutulur. |
 | `adacik-routes-v1` | Önceki yolculuk ödülleri ve kullanılabilir dost tercihleri taşınır. Eski rota ilerlemesi artık yeni görev üretmez. |
 | `adacik-gallery-device-v1` ve `adacik-gallery-auto-v2` | Bu tarayıcıya özel kimlik, otomatik izin ve son düzenleme bilgisi. Yedek yüklemek yerel otomatik izni temizler. |
 
@@ -211,13 +255,15 @@ Aynı adada birden çok eski ev varsa ilk geçerli ev yerinde kalır. Eski stand
 
 ### Kontrol listesi
 
+`node --test tests/commerce.test.mjs tests/island18.test.mjs tests/honours.test.mjs tests/backup.test.mjs` ile deneme, set fiyatı, köprü, posta, festival, ses ve yedek senaryolarını denetleyebilirsin. [Bulmaca testleri ve kayıt geçişi](ZORLUK.md) ayrı belgelenmiştir.
+
 `node --test tests/community.test.mjs tests/archipelago.test.mjs tests/residents.test.mjs` ile yayın izni, eski kayıt geçişi, saat sınırları, oylar, tekil yapılar, temalar ve sakinleri kontrol et. `art/social-check.cjs` iki mobil tarayıcı profiliyle yerel bir veritabanında yayın, taslak, çıkış, oy, ziyaret, podyum ve geri çekme akışını sınar. Test verisi canlı galeriye gönderilmez.
 
 ---
 
 ## Tasarım arşivi · 0.16 ve öncesi
 
-Aşağıdaki metin eski kararları ve ilk taslakları korur. Süreli ödüller, yolculuk görevleri, eski erişim eşikleri ve oylama koşulları dahil tüm güncel kurallar için yukarıdaki 0.17 rehberini kullan.
+Aşağıdaki metin eski kararları ve ilk taslakları korur. Süreli ödüller, yolculuk görevleri, eski erişim eşikleri ve oylama koşulları dahil tüm güncel kurallar için yukarıdaki 0.19 rehberini kullan.
 
 <details>
 <summary>Geçmiş sürüm notlarını ve tasarım tablolarını aç</summary>

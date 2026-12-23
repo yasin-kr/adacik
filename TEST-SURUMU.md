@@ -1,0 +1,75 @@
+# Adacık geliştirici paneli
+
+Test sürümünde bir bölümün kilidini, son hamlesini ve bitirdikten sonraki hâlini ayrı ayrı deneyebilirsin. Panel, oyun ekranının sağ kenarındaki **Test** düğmesiyle geri gelir. Panelin sol üstündeki ok oyunun ana menüsüne götürür.
+
+## İlk deneme
+
+1. **Kritik Noktalar** ekranında **Filiz** kartını aç.
+2. **Öncesi** ile 99 bölüm tamamlanmış hâlde ana menüyü incele.
+3. **Açılış** sekmesinde **Son hamleden başla** seçeneğini açıp 100. bölümü oyna. Parlayan adaya dokun. Bu işaret ipucu hakkı kullanmaz.
+4. Bölüm geçişinin ardından ana menüye dön. Açılış bildirimini ve Benim Dünyam’daki Filiz’i kontrol et.
+5. **Sonrası** ile aynı eşiği geçmiş hazır kaydı da açabilirsin.
+
+**Yıldızlar** sekmesinde Sonbahar’ı ara. Hazır kayıt Bahar’da 499 yıldız ve 167. bölümde iki yıldız içerir. O bölümü üç yıldızla bitirince yalnızca bir yıldız eklenir ve Sonbahar açılır. Sonraki dünyalar için de aynı deneme kendi öncülündeki 500 yıldız eşiğini kullanır.
+
+Bölüm kodları, yıldız kodları, kritik noktalar ve yoğun ada denemesi aktif test kaydını değiştirir. Geri dönmek istediğin durumu önce **Kayıtlar** içindeki üç yuvadan birine kaydet. Yuva, ada düzenini, bulmaca ilerlemesini, saati ve deneme makbuzlarını birlikte saklar.
+
+## Telefonda erişim
+
+Sana özel test bağlantısını aynı hesapla Safari’de aç. Panel, çevrimiçi oyundan ayrı bir kayıt alanı kullanır. Test sürümünü herkese açık oyun dizinine koyma. Ürünleri incelerken asıl oyun yerine bu özel bağlantıda olduğunu üstteki test başlığından kontrol edebilirsin.
+
+## Çevrimdışı tek dosya
+
+```sh
+npm run test:build -- --offline
+```
+
+Oluşan `dev-dist/adacik-test.html` dosyasına görseller, font, ses, müzik, 10.000 bulmaca, oyun ve denetimler gömülür. İnternet gerekmez. Dosyayı JavaScript ve yerel depolamaya izin veren bir tarayıcıda aç. Bazı mobil dosya önizleyicileri, özellikle iOS Dosyalar, kodu çalıştırmayabilir. Bu durumda özel test bağlantısını kullan. Dosyayı yalnızca test edecek kişilerle paylaş.
+
+Çevrimdışı dosya ve özel test adresi farklı tarayıcı depoları kullanabilir. Birinden diğerine geçerken kayıtlar kendiliğinden taşınmaz. Tarayıcı verilerini silmek deneme kayıtlarını da siler.
+
+## Kodlar
+
+Sağ üstteki ayar düğmesinden örneklere dokunabilir veya paneldeki kutuya bir kod yazabilirsin. Türkçe ve Latin harfleri, büyük ve küçük yazım kabul edilir.
+
+| Kod | Sonuç |
+| --- | --- |
+| `B99`, `B10000` | 1 ile 10.000 arasında bir bölüme gider. Önceki bölümleri tamamlanmış sayar. |
+| `DÜNYA8` | Volkan’ın ilk bölümü olan 7.001’i ve kural açıklamasını açar. 1 ile 10 arasındaki her dünya kullanılabilir. |
+| `Y499` | 0 ile 30.000 arasında toplam yıldız belirler. Hazır puanlar dünya sırasına göre dağıtılır. |
+| `SONHAMLE` | Güncel bölümü yeniden kurar ve hedefe bir hamle kalana kadar çözer. |
+| `FİLİZ`, `FİNAL` | 100. veya 10.000. bölümün son hamlesini hazırlar. |
+| `TÜMAÇ` | Tüm ana bölümleri üç yıldızla tamamlar. Satın alımlar ayrıca denenir. |
+| `İPUCU10` | Ek ipucu bakiyesini 10 yapar. 0 ile 999 arasında sayı kabul edilir. |
+| `GÜN1` | Test saatini bir gün ileri alır. 365 güne kadar uygulanabilir. |
+| `ADA`, `ÇARŞI` | Benim Dünyam veya Bulut Çarşısı’nı açar. Kilitliyse uygun bir deneme kaydı kurar. |
+| `EV`, `TEST`, `YARDIM` | Ana menüyü, otomatik denetimleri veya kod listesini açar. |
+| `SIFIRLA` | Onaydan sonra aktif test kaydını, test ayarlarını ve makbuzları temizler. Üç kayıt yuvasını korur. |
+
+## Diğer araçlar
+
+- **Kritik Noktalar** bölüm ve özellik kilitlerini, dünya geçişlerini, yıldızlı dekorları, ada büyütmeyi, ustalık ödüllerini, uygun köprüleri, seri hedeflerini, arkadaşlığı ve haftalık etkinliği içerir. Arama seçilen sekme içinde çalışır. Büyük listeler parça parça gösterilir.
+- **Satın alma** ekranında 200 bölümlük kaydı kur. Başarılı ödeme sonucunu seç. Atlas’ı 50 TL’ye aldığında 70 TL’lik setin kalan fiyatı 20 TL olur. Deneme makbuzları bölüm değişiminden sonra da saklanır. Geri yükleme yalnızca kalıcı ürünleri getirir. Aynı makbuzu test etmek için aynı ipucu paketini bir kez başarıyla al ve sonra yinelenen makbuz seçeneğini kullan.
+- **Ödüllü reklam** denemesinde başarı, iptal, hata ve aynı makbuz seçenekleri bulunur. Beş başarılı denemeden sonra günlük hakkı ve ertesi gün yenilenmesini kontrol et. Çarşıdaki işlemler de aynı seçimleri kullanır.
+- **Zaman** aracında saat, gün, hafta, pazar 23.59, haftanın dört farklı görev durumu ve 29 günlük seri denenebilir. Haftalık örnekler görev kaydını baştan kurar. Türkiye saati kullanılır. Cihaz saati değişmez.
+- **Test ayarları** yerel podyum, beğeni, oy ve dekor envanteri denemelerini içerir. Keşfet ekranında yerel örnekler kullanılır. Gönderiler ve oylar başka oyunculara iletilmez.
+- **Performans** görünür sekmedeki tarayıcı yenileme örneklerini toplar. Ortalama, en düşük değer, ekran boyutu, piksel oranı, kayıt boyutu ve dekor sayısı görülebilir. Yoğun ada örneği sekiz yan ada ve 400’den fazla dekor içerir. İlk açılışın etkisini ayırmak için ada yüklendikten sonra ölçümü sıfırla. FPS göstergesi grafik işlemcisinin her çizimini ölçmez. Düşük donanımlı gerçek telefonlarda dokunma, ses ve ısınma ayrıca incelenmeli.
+
+## Otomatik Test Merkezi
+
+**Tümünü çalıştır** veya bir satıra dokun. Denetimler geçici bellekte çalışır. Bir test başarısız olursa beklenti, gerçek sonuç, ilgili bölüm ve tekrar çalıştırma seçenekleri görünür. Raporu kopyalama izni yoksa metin alanından seçebilirsin. Rapor tarih, tarayıcı bilgisi, süre ve denetim sonucunu içerir.
+
+| Denetim | Kontrol edilen davranış |
+| --- | --- |
+| Satın alma | Atlas ve set farkı, hata ve iptal, yinelenen makbuz, ipucu, geri yükleme, reklam sınırı |
+| 10.000 bölüm | Gerçek bölüm verilerinde ipucu ve döndürme işlevleriyle her bulmacayı hedef hamlede çözme |
+| Dünya kilitleri | Özellik eşiklerinden önce ve sonra erişim, önceki dünyanın yıldız şartı |
+| Ödüller ve başarımlar | Ustalık dekoru, tekrar puanı, ücretsiz geri almayla hamle iadesi |
+| Kayıt ve geri yükleme | Yedeği ayrı belleğe yükleme ve kaydedilen son hamleden çözüm |
+| Günlük görevler | Üç görev, 5/7 ve 7/7 ödülleri, yeni haftaya geçiş |
+
+Tarayıcı destekliyorsa denetimler ayrı bir Web Worker içinde yürür. Diğer tarayıcılarda bulmacalar küçük gruplara ayrılır. Denetimler oyun mantığını doğrular. Gerçek reklam ağı, mağaza tahsilatı, sunucu doğrulaması ve gerçek kullanıcılar arasındaki yarışma bu kapsamın dışındadır.
+
+## Derleme ve sınırlar
+
+`npm run test:build` yalnızca `dev-dist/` üretir. `npm run build` normal `dist/` çıktısını üretir. Panel geliştirme girişinden yüklenir. Servis çalışanı, bulut yedekleme ve dış servis erişimi test derlemesinde kapatılır. Tarayıcıda yalnızca `adacik-lab-v1:` önekli test anahtarları kullanılır. `node --test tests/dev-panel.test.mjs` komutu kayıt ayrımını, kritik geçişleri, puanları, yerel oy ve reklam simülasyonunu, yoğun ada kaydını ve altı denetim grubunu doğrular.
