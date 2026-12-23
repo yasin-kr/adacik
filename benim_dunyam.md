@@ -1,10 +1,10 @@
 # Adacık · Benim Dünyam
 
-**0.17.0 · Oyuncu ve geliştirme rehberi · 22 Aralık 2026**
+**0.18.0 · Oyuncu ve geliştirme rehberi · 23 Aralık 2026**
 
 [Oyunu aç](https://yasin-kr.github.io/adacik/) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Başarımlar](BASARIMLAR.md) · [Görev takvimi](GOREV-TAKVIMI.md)
 
-İlk 10 Bahar bölümünü bitirince **Benim Dünyam** açılır. Bir adanın, bir fidanın ve Filiz’in olur. Adının üzerine dokunarak adanı yeniden adlandırabilir, **Düzenle** ile ilk dekorlarını yerleştirebilirsin. İstersen sadece bulmaca oyna. Adana ara vermen dekorlarını veya arkadaşlıklarını etkilemez.
+İlk 10 Bahar bölümünü bitirince **Benim Dünyam** açılır. İlk adanda bir fidan var. Filiz 100 farklı bölümden sonra sana katılır. Adının üzerine dokunarak adanı yeniden adlandırabilir, **Düzenle** ile ilk dekorlarını yerleştirebilirsin. İstersen sadece bulmaca oyna. Adana ara vermen dekorlarını veya arkadaşlıklarını etkilemez.
 
 [Başlangıç adasını dene](https://yasin-kr.github.io/adacik/?deneme=start) · [Çiçekli’yi düzenle](https://yasin-kr.github.io/adacik/?deneme=village) · [Ayaz’da geceyi gör](https://yasin-kr.github.io/adacik/?deneme=ayaz) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
 
@@ -16,36 +16,76 @@ Deneme adalarının kayıtları ayrı tutulur. Keşfet’te kendi adanı yayıml
 
 Her farklı ana bölüm bir kez sayılır. Geçmiş sürümden gelen bazı oyuncular daha önce kullandıkları özelliklere erken erişebilir.
 
-| Tamamlanan bölüm | Yeni erişim |
+| Tamamlanan farklı bölüm | Açılan özellik |
 | ---: | --- |
 | 5 | Hedefler, günlük görevler ve başarımlar |
-| 10 | Benim Dünyam ve Filiz |
-| 12 | Sakinlere hediye verme |
-| 15 | Ana ekranda Bulut Çarşısı ve bulmacada yol arkadaşı |
-| 20 | Çınar |
-| 25 | Evcil dostlar ve Dost mağazası |
-| 30 | Ev tasarımı ve Adacık Plus önizlemeleri |
-| 40 | Fındık ve anı albümü |
-| 50 | Keşfet, ziyaretler ve oy verme |
-| 60 | Atlas |
+| 10 | Benim Dünyam ve posta kutusu |
+| 15 | Bulut Çarşısı |
+| 30 | Adacık Plus önizlemesi |
+| 50 | Keşfet ve oylama |
 | 75 | Gece görünümü |
-| 100 | Kendi adanı yayımlama ve haftalık yarışma |
-| 150 | Evcil dost aksesuarları |
-| 200 | Sakinlerle birlikte etkinlikler |
-| 300 | Açtığın dünyalardan misafir sakin daveti |
-| 500 | Minik Gökyüzü Ejderhası |
-
-**Bulut Çarşısı** ana ekranda sağ üstteki çantadan açılır. Haftanın seçkisi, özel dekorlar, köprü görünümleri ve ipuçları buradadır. Dost mağazası ile Adacık Plus zamanı geldiğinde eklenir. Web sürümündeki satış kartları önizlemedir ve ücret alınmaz. Videoyu tamamlayarak bir ipucu alabilirsin. Reklam sağlayıcısı bağlı değilse oyunun tanıtımı kullanılır.
-
-Ada Yolculuğum, Dost İstekleri, Keşif Haritası ve her beş bölümde bir verilen yolculuk paketi kaldırıldı. Önceki sürümlerde kazanılan koleksiyon parçaları korunur.
-
-<a id="dostlar"></a>
+| 100 | Filiz, yol arkadaşlığı, günlük etkinlikler, haftalık festival ve ada yarışması |
+| 125 | Ev tasarımı |
+| 150 | Çarşıda Ada Sakinleri ve Gardırop |
+| 200 | Ücretsiz kedi veya köpek seçimi ve hayvan mağazası |
+| Kış dünyası açılınca | Çınar |
 
 ## Ada sakinleri
 
-Sakinler ekranında birini seçip adını, kıyafetini ve yaşadığı adayı değiştirebilirsin. Bir adada aynı anda en fazla dört etkin sakin bulunur. Birini dinlendirebilir ya da yan adaya taşıyabilirsin. Filiz, Çınar, Fındık ve Atlas’a dokuz dünyadan dokuz misafir katılabilir. Davet için ilgili bulmaca dünyasını açmak yeterli. O dünyanın kişisel ada temasını kazanmayı beklemen gerekmez.
+[Yeni sakin ekranını dene](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Yoldaşla bulmaca çöz](https://yasin-kr.github.io/adacik/?deneme=yoldas)
+
+Filiz ve Çınar ilerlemeyle, Kiraz ise Sakura Festivali ile açılır. Fındık, Atlas ve Ayaz, Bulut Çarşısı’nda denenebilir. Yeni oyunda altı sakin var. Önceden açtığın diğer sakinler de seninle kalır. Her adada bir sakin yaşar. Büyütülmüş ana adada iki sakin yaşayabilir. **Sakinler** üzerinden etkinleştir, dinlendir veya başka bir adaya taşı.
+
+Adadaki sakine dokun. İsmi ve arkadaşlık göstergesinin altında dört kısayol görünür. İsmine dokununca yönetim ekranı açılır.
+
+- **Etkinlikler** o sakinin bugün yapabileceği üç etkinliği gösterir. Her biri gün içinde ilk kez tamamlandığında +1 puan verir. Aynı etkinliği tekrar oynayabilir, etkinlik sırasında fotoğraf çekebilirsin.
+- **Fotoğraf** sakini kadraja alır. Grup ve poz araçları fotoğraf modundadır.
+- **Giydir** baş, yüz, boyun, sırt ve kıyafet parçalarını ayrı seçmeyi sağlar. Çarşı denemeleri kayıtlı kıyafeti değiştirmez.
+- **Yoldaş seç** sonraki bulmacalara tek bir sakini getirir. Seçimi aynı yerden kaldırabilirsin. Yoldaşın bulmacanın sonucuna tepki verir. Hamle hedefi, yıldız ve ipucu kuralları sabit kalır.
+
+### Arkadaşlık
+
+Türkiye saatiyle günün ilk ada ziyaretinde yalnızca etkin yol arkadaşın kendiliğinden selamlar. Diğerleri dokunduğunda konuşur. Günün ilk selamı sakin başına +1 puandır. Birlikte bitirdiğin her farklı ana bulmaca da o sakinle +1 puan kazandırır. Günlük etkinlikler 00.00’da yenilenir. Ara vermek puan düşürmez.
+
+| Puan | Seviye | Etkinlik havuzu |
+| ---: | --- | ---: |
+| 0 | Tanışık | 3 |
+| 25 | Arkadaş | 5 |
+| 100 | Dost | 7 |
+| 250 | Can dostu | 9 |
+| 500 | Ayrılmaz ikili | 10 |
 
 **Birlikte Daha Güzel** için seçtiğin yol arkadaşıyla farklı ana bölümleri tamamla. 25, 100, 250, 500 ve 1.000 bölümde sırasıyla fular, şapka, sırt çantası, kolye ve kostüm açılır. Bu aksesuarları tüm sakinler takabilir. Bir bulmacayı iki farklı sakinle çözmek başarımda tek bölüm sayılır. Her biriyle kurduğun dostluk ayrı izlenir.
+
+### Haftalık festival
+
+**Bulut Çarşısı** üzerinden ilerlemeni gör. Her pazartesi Türkiye saatiyle 00.00’da yenilenir. Bir hafta içinde on farklı ana bölüm bitir. Eski bir bölüm de o hafta ilk kez çözülüyorsa sayılır. İpucu kullanmak serbest. İlk geçerli bulmacayla haftanın etkinliği sabitlenir. Kalıcı ödül onuncu farklı bölümde kaydedilir. Aynı ödül yeniden verilmez. Uygun ödül kalmayınca kart gizlenir. Günlük görevlerin 5/7 ve 7/7 ödülleri ayrı ilerler.
+
+| Etkinlik | Ödül | En erken erişim |
+| --- | --- | ---: |
+| Sakura Festivali | Kiraz ve çiçek tokası | 100 |
+| Bahar Esintisi | Çiçekli çatı | 125 |
+| Deniz Esintisi | Mavi kapı | 125 |
+| Lavanta Gecesi | Lavanta ışığı | 125 |
+| Kış Işıkları | Kutup tilkisi | 200 |
+| Orman Şenliği | Kızıl panda | 200 |
+| Ay Işığı | Hilal kolye | 200 |
+| Altın Gün | Altın taç | 200 |
+| Kar Günü | Atkı | 200 |
+
+### Evler ve hayvanlar
+
+**Ev kur** ile ana adaya ve sekiz yan adaya birer ev koyabilirsin. Ev adaya aittir. Sakini taşımak evi değiştirmez. Yeni bir bulmaca dünyası yeni ev modelini açar. Ev araçlarına erişim 125. bölümden sonra başlar. Bahar’dan Gökyüzü Krallığı’na sırayla Kır evi, Orman evi, Kar kulübesi, Sakura evi, Vaha evi, Bambu evi, Mantar ev, Obsidyen köşkü, Ay sarayı ve Bulut kalesi açılır. Model için dünyanın açılması yeterlidir. Ada temasının 3.000 yıldız koşulu ayrıdır.
+
+Eve dokunarak çatı, kapı, pencere, bahçe, dış cephe, baca ve ışığı değiştir. Her parçada iki temel seçim ücretsizdir. Özel parçaların bir kısmı festivalden gelir. Kilitli parçalar denenebilir. Tasarımını kaydetmek için açık parçaları kullan.
+
+**Evcil hayvanlar** içinde ilk seçimin ücretsizdir. Bir kedi veya bir köpek seçersin. Diğerleri etkinliklerden veya çarşı seçkisinden gelir. Renkleri sabit, aksesuarlar ortaktır. Dostların adalar arasında dolaşır. Dokununca sana tepki verirler. **Efsanevi Gökyüzü Ejderhası** yalnızca 30.000 yıldızda açılır. Efsanevi görünümü kullanabilmek için mini ejderhayı almana gerek yoktur.
+
+### Posta ve fotoğraf
+
+Üstteki zarf kişisel adanın posta kutusudur. Sürüm, arkadaşlık, festival, podyum, geri dönüş ve özel gün haberlerinin son 40 tanesini tutar. Günlük otomatik hediye, hediye envanteri ve anılar menüsü kaldırıldı. Yeni yıl ve ada yıl dönümü aynı güne denk gelirse bir ipucu eklenir. Okundu işaretlemek ödülü tekrarlamaz.
+
+Kamerada dikey, kare veya yatay kadrajı seç. Araçları gizleyebilir, saati, pozu, kişileri ve hayvanları ayarlayabilirsin. Ada adı isteğe bağlıdır. Sağ alttaki küçük yapraklı Adacık imzası kaydedilen ve paylaşılan tüm fotoğraflarda kalır. Çift dokunarak açı sıfırlama kaldırıldı. Açıyı sıfırlamak için hedef simgesini kullan.
 
 ## Adanı büyüt, temayı seç
 
@@ -118,7 +158,7 @@ Süreli dekor, kalıcılık yıldızı, hedef dekor seçimi ve telafi günü kal
 
 ## Keşfet ve haftalık oylama
 
-**Benim Dünyam → Keşfet** içinde Popüler, Yeni ve Favorilerim arasından bir ada seçip gezebilirsin. Kalp oy verir. Yer imi adayı bu tarayıcıda favorilerine ekler. Adacık örnekleri yarışmaya ve Misafir başarımına katılmaz. Oyuncu adaları ve oylama internet gerektirir.
+**Benim Dünyam → Keşfet** içinde Popüler, Yeni, Favorilerim ve İlham Adaları sekmelerinden bir ada seçip gezebilirsin. Kalp oy verir. Yer imi adayı bu tarayıcıda favorilerine ekler. İlham Adaları ekibin örneklerini gösterir. Bu adalar oy alamaz ve yarışmaya katılmaz. Oyuncu adaları ve oylama internet gerektirir.
 
 ### İlk yayın ve sonraki düzenlemeler
 
@@ -127,7 +167,7 @@ Süreli dekor, kalıcılık yıldızı, hedef dekor seçimi ve telafi günü kal
 3. Tarayıcı kapanış isteğini göndermeyebilir. Sunucuya ulaşmış bir taslak bir saat sonunda ilk galeri isteğinde görünür. Gönderilemeyen son düzenleme, kayıt açıksa aynı tarayıcı yeniden bağlandığında tekrar denenir.
 4. **Yayınım → Yayından kaldır** görünür adayı, bekleyen taslağı ve önceki podyumlardaki yerleşimi kaldırıp otomatik izni kapatır. Cihazındaki ada, oy kayıtları ve kazanılmış dereceler korunur. Yeniden yayımlamak oy sınırını sıfırlamaz.
 
-**İsimlerde kişisel bilgi kullanma.** Adanın adı, dekorlar, temalar, saat seçimi, etkin sakinlerin adları, kıyafetleri, evleri ve etkin evcil dostun görünür. Seçili unvan ve çerçeveyle sergilenen kupa sayaçları da görünebilir. Evcil dostunun adı, mektuplar, arkadaşlık puanları, hediye stoku ve bölüm kayıtları paylaşılmaz.
+**İsimlerde kişisel bilgi kullanma.** Adanın adı, dekorlar, temalar, saat seçimi, etkin sakinlerin adları, kıyafetleri, evleri ve etkin evcil dostun görünür. Seçili unvan ve çerçeveyle sergilenen kupa sayaçları da görünebilir. Evcil dostunun adı, mektuplar, arkadaşlık puanları ve bölüm kayıtları paylaşılmaz.
 
 **Tarayıcı verilerini silmeden önce yayınını kaldır.** Yayını yönetme hakkı anonim tarayıcı kimliğine bağlıdır. Oyun yedeği başka cihaza bu kimliği veya otomatik yayın iznini taşımaz.
 
@@ -150,7 +190,9 @@ Aynı dereceyi yeniden aldığında kupanın sayacı artar ve o haftanın ipuçl
 
 **Ayarlar → Oyun yedeği** kişisel adanı ve bulmaca ilerlemeni birlikte saklar. Önceki sürümden geçişte oyun yerleştirdiğin dekorları, kullandığın açık dünya temalarını ve kazanılmış eski ödülleri taşır. Önceden kazandığın süreli dekorlar, süreleri geçmiş olsa da kalıcı hale gelir.
 
-| Kayıt | 0.17’de kullanım |
+Aynı adada birden çok eski ev varsa ilk geçerli ev yerinde kalır. Eski standart evlerin açılmış parçaları korunur. Kapasiteyi aşan eski sakinler dinlenir. Sakinler ekranından onları tekrar etkinleştirebilirsin. Eski hediye stoku yeni arkadaşlık puanı vermez.
+
+| Kayıt | 0.18’de kullanım |
 | --- | --- |
 | `adacik-save-v3` ve `adacik-island-v1` | Bölüm rekorları ve kişisel ada. Eski ada kaydı dokuz alana taşınır. |
 | `adacik-hub-v1` | Önceki ödüller ilk geçişte değerlendirilir. Farklı modeller, oy sayısı, podyum sayaçları ve eski temalar saklanır. |

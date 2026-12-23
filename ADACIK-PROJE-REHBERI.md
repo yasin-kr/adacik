@@ -1,9 +1,66 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.17.0 · 22 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.17.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.17.0.zip)
+**0.18.0 · 23 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.18.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.18.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda taş yolları ya da dereleri birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.18.0 · Ada sakinleri ve kişisel ada
+
+[Gündüz adasını gez](https://yasin-kr.github.io/adacik/?deneme=gunduz) · [Sakinleri incele](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Yoldaşla oyna](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [Çarşı](https://yasin-kr.github.io/adacik/?deneme=carsi)
+
+Güncel oyuncu kuralları ve dokuz festivalin ödülleri [Benim Dünyam](benim_dunyam.md) rehberinde. [Başarımlar](BASARIMLAR.md) ve [365 günlük görev takvimi](GOREV-TAKVIMI.md) oyun verisinden oluşturulur.
+
+### Uygulananlar
+
+- **Erişim** aynı tablodan yönetilir. Yeni kayıtta ada 10, çarşı 15, Filiz ve ortak etkinlikler 100, evler 125, çarşıdaki karakter ve aksesuarlar 150, evcil dostlar 200 farklı ana bölümle açılır. Çınar Kış dünyasına, Kiraz Sakura Festivali’ne bağlıdır. Fındık, Atlas ve Ayaz çarşıda denenebilir.
+- **Ada** her adada bir sakin, büyütülmüş ana adada iki sakin barındırır. Bir sakinin çevresinde dört kısayol var. İsim alanı düzenlemeye gider. Eski iç içe menü, hediye ve anılar kaldırıldı. Çift dokunarak kamera sıfırlama kaldırıldı. Ev, hayvan, posta ve fotoğraf doğrudan ada üzerinden açılır.
+- **Arkadaşlık** her sakin için ayrı hesaplanır. Sadece etkin yol arkadaşının ilk selamı otomatik. Günün ilk selamı, üç farklı etkinliğin her biri ve o sakinle ilk defa bitirilen her farklı bölüm birer puan verir. 0, 25, 100, 250 ve 500 puanda etkinlik havuzu değişir. Başlanan günün seçenekleri seviye atlayınca değişmez. Beş giysi yuvası bağımsızdır. Yol arkadaşının tepkileri puan ve hamle kurallarına etki etmez.
+- **Ortak ev** her ada için bir tane kaydedilir. On dünya modeli, yedi parça ve her parça için iki ücretsiz seçim bulunur. Açılan parçalar kalıcıdır. Kedi ve köpek arasındaki ilk seçim bir kez yapılır. Hayvanlar köprülerden geçebilir ve aynı aksesuarları kullanabilir. Efsanevi ejderha 30.000 yıldız gerektirir.
+- **Haftalık festival** için ilk sürümde on farklı ana bölüm hedefi seçildi. Ödüller elle değiştirilmez. Her hafta erişilebilir ve eksik bir ödül seçilir. İlk geçerli bitirişte seçim sabitlenir. Sonraki hafta puanlar sıfırlanır. Aynı bölüm o haftada tek kez sayılır. Tüm ödüller açıksa kart gizlenir. Günlük üç görev ve haftanın 5/7, 7/7 dekorları bağımsızdır.
+- **Posta** kişisel adadaki zarf üzerinden son 40 yerel bildirimi gösterir. Her gün otomatik hediye yoktur. Yeni yıl ve ada yıl dönümünde tarihe bağlı tek bir ipucu verilir. **Fotoğraf** kaydında ada adını kapatmak mümkündür. Yapraklı Adacık imzası 9:16, 1:1 ve 16:9 kadrajlarında sabittir.
+- **Keşfet** örnekleri İlham Adaları’nda toplar. Örnek adaları gezmek ve ayrı denemede düzenlemek mümkündür. İstemci oy düğmesi göstermez. Sunucu da örneklere oy kabul etmez. Kişisel posta, envanter ve ilerleme açık düzenin dışında kalır.
+
+### Geçiş ve mobil yük
+
+- `adacik-routes-v1` içinde `release: 18` ve korunan erişimler, `adacik-island-v1` içinde `life.v: 18` saklanır. Önceden açılan sakinler, adları, kıyafetler, eski 200 puan kostümü, sahiplenilmiş hayvanlar ve uygun ev parçaları taşınır. Aynı adadaki birden fazla eski evden ilk geçerli olanı yerinde kalır. Fazla sakinler dinlenir. Hediye ve anı verileri yeni puana dönüştürülmez. Eski günlük hediye veya fotoğraf hedefi ada ziyaretine geçerken diğer görevler ve haftalık ilerleme korunur.
+- Görünür karakterin kıyafeti gövdeyle birlikte çizilir. Gardıropta ikinci WebGL bağlamı açılmaz. Evler model ve parça seçimine göre yeniden kullanılır. Sahne WebGL yoksa Canvas 2D ile çalışır. Fotoğraf çıktısı yalnız çekim anında hazırlanır. Kalıcı görev kayıtları tüm yılı belleğe yüklemez.
+- Bu üretim derlemesinde çevrimdışı çekirdek 89 dosya ve 3.034.861 bayt, arka plan önbelleği tamamlanınca 121 dosya ve 6.575.273 bayt. Müzikler istek üzerine yüklenir. Galeri için şema değişikliği yoktur.
+
+### Kontroller
+
+Kaynak arşivini açıp Node.js 24 ile proje dizininde çalıştır.
+
+```sh
+npm install
+node scripts/honour-guide.mjs
+node scripts/mission-guide.mjs
+npm test
+npm run build
+node scripts/check-offline.mjs
+```
+
+Bu sürümde 255 test geçti. Playwright ve Chromium ile mobil kontroller için aşağıdaki dosyaları kullan. Yerel sunucu kullanan kontroller için `npm run preview` ile derlemeyi 4173 üzerinden aç. Canlı galeriye test yayını gönderme.
+
+| Kontrol | Kapsam |
+| --- | --- |
+| `node art/sakinler-check.cjs` ve `GL=1 node art/sakinler-check.cjs` | 2D ve 3D ada, üç etkinlik, tekrar, yoldaş, gardırop, dört fotoğraf, ev, hayvan ve kamera |
+| `node art/friends-check.cjs` | Kısayollar, giyim, etkinlikler, dar ve yatay ekranlar, bulmacaya geçiş |
+| `node art/routes-check.cjs` | Kademeli erişim, çarşı, denemeden çıkış, ev kurma, değiştirme, kaldırma, tanıtım iptali |
+| `node art/social-check.cjs` | İki yalıtılmış profil, bellek içi veritabanı, onay, taslak, oylama, hafta geçişi, podyum ve çevrimdışı örnekler |
+
+### Yayın ve kalan işler
+
+GitHub Pages köküne `dist/` dosyaları, bu beş rehber ve `ADACIK-v0.18.0.zip` gelir. Önceki istemciler için eski dosyalar tutulur. [Keşfet hizmeti](https://adacik-kesfet.theyasin522757.chatgpt.site) aynı oyun derlemesini ve galeri sunucusunu birlikte sunar. İki adresin tarayıcı kayıtları birbirinden ayrıdır. Kendi ilerlemen için kullandığın adresten devam et.
+
+- Bulut Çarşısı web sürümünde ürün ve Plus denemeleri sunar. Satış, mağaza makbuzu doğrulaması, satın almayı geri yükleme ve reklam sağlayıcısı bağlantısı henüz kurulmadı. Oyun içi tanıtım gerçek reklam geliri sağlamaz.
+- Mobil kontroller tarayıcı benzetimiyle yapıldı. Fiziksel iPhone Safari ve düşük bellekli Android’de ısınma, arka plandan dönüş, yerel paylaşım ve uzun oturum kare süreleri ayrıca ölçülmeli. Yük testi yapılmadı.
+- Haftalık festival ve 125, 150, 200 erişim eşikleri ilk denge seçimi. Oyuncu deneyimine göre güncellenebilir.
+
+<details>
+<summary>0.17.0 ve önceki sürümlerin teknik günlüğü</summary>
+
+Aşağıdaki kurallar ve yapılacak işler, kaydedildikleri sürüme aittir.
 
 ## 0.17.0 · İlerleme, çarşı ve Keşfet
 
@@ -72,11 +129,6 @@ Mobil tarayıcı testlerinde Playwright ve Chromium gerekir. `scripts/serve.mjs`
 - Üretim derlemesiyle `node scripts/social-build.mjs <hedef>` çalıştırılır. Hedefte `npm run build` ve `npm run validate` tamamlandıktan sonra mevcut veritabanını koruyarak Keşfet hizmeti yayımlanır. Ardından GitHub ana dalına derlenmiş dosyalar, beş rehber ve kaynak arşivi eklenir. Dizin ve dosyalar canlı adresle karşılaştırılır.
 - Gerçek satış, abonelik ve reklam ağı henüz bağlı değildir. Mağaza ürünleri önizleme sunar. Reklam sağlayıcısı yoksa dokuz saniyelik oyun içi tanıtım kullanılır. Başarısız veya iptal edilmiş gösterim hak vermez.
 - Fiziksel iPhone Safari ve düşük bellekli Android’de uzun oturum, ısınma, arka plana geçiş ve kapanış isteği denenmeli. Hesaplar arası kimlik doğrulama, profilin ayrıntılı tasarımı ve sakin ekranlarının sadeleştirilmesi sonraki çalışmalardır.
-
-<details>
-<summary>0.16.0 ve önceki sürümlerin teknik günlüğü</summary>
-
-Arşiv, eski sürümlerin kurallarını ve o sürümlerdeki testleri içerir. Kaldırılan ekranlar, eski ödüller ve o tarihte planlanan işler tarihsel bağlam içindir.
 
 ## 0.16.0 · Kayıt, ödüller, oynanış ve mobil arayüz
 

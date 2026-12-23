@@ -1,22 +1,32 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.17.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.17.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.18.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.18.0.zip)
 
 Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş dönebilen adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
 
-## 0.17.0 · 22 Aralık 2026
+## 0.18.0 · 23 Aralık 2026
 
 **Oyuna başlamak için** açılış adasına dokun ve Oyna’yı seç. Bölüm sonunda eklenen yıldızlar görünür. Aynı bölümde önceki dereceni yükseltirsen yalnızca fark eklenir.
 
 | Tamamlanan farklı bölüm | Açılan özellik |
-|---|---|
+| ---: | --- |
 | 5 | Hedefler, günlük görevler ve başarımlar |
-| 10 | Benim Dünyam ve Filiz |
-| 15 | Yol arkadaşı ve ana ekranın sağ üstündeki Bulut Çarşısı |
-| 25 | Dost mağazası |
+| 10 | Benim Dünyam ve posta kutusu |
+| 15 | Bulut Çarşısı |
 | 30 | Adacık Plus önizlemesi |
 | 50 | Keşfet ve oylama |
-| 100 | Haftalık yarışma ve kendi adanı yayımlama |
+| 75 | Gece görünümü |
+| 100 | Filiz, yol arkadaşlığı, günlük etkinlikler, haftalık festival ve ada yarışması |
+| 125 | Ev tasarımı |
+| 150 | Çarşıda Ada Sakinleri ve Gardırop |
+| 200 | Ücretsiz kedi veya köpek seçimi ve hayvan mağazası |
+| Kış dünyası açılınca | Çınar |
+
+**Bir sakine dokun.** Çevresinde Etkinlikler, Fotoğraf, Giydir ve Yoldaş seç görünür. Adına dokunarak onu yönetebilirsin. Her sakinin üç günlük etkinliği var. İlk selam ve her etkinliğin ilk tamamlanışı birer arkadaşlık puanı verir. Adada çift dokunmak kamera açısını değiştirmez.
+
+**Yeni etkinlikler** Bulut Çarşısı'nda görünür. Hafta içinde on farklı ana bulmaca çözerek o haftanın ödülünü kalıcı olarak açarsın. Çarşı ürünlerini ücretsiz deneyebilirsin. Gerçek satış, abonelik ve reklam geliri bu web sürümünde kapalı.
+
+**Eski oyuncular** daha önce eriştikleri sakinleri ve sahiplendikleri dostları korur. Erişim tablosu yeni oyuna aittir. Aynı adada birden fazla eski ev varsa geçişte bir ev kalır. Ayrıntılar [ada rehberinde](benim_dunyam.md).
 
 - **Adalar Ustası** her dünyada ayrı ilerler. Her onuncu bölümde üç yıldız bir puan, on puan bir dekor kazandırır. Her dünyada on, oyunun tamamında yüz ustalık dekoru var.
 - **Dünya Ustası** bir dünyada 3.000 yıldız topladığında o temayı kişisel adanda kullanabilmeni sağlar. Bahar başlangıç temasıdır. Yeni bir dünyaya ulaştığında aldığın özel yapıdan bir tane yerleştirebilirsin.
@@ -28,7 +38,7 @@ Adalara dokun, yolları ve su kanallarını birbirine bağla. Her dokunuş döne
 
 ### İlerlemeni değiştirmeden dene
 
-[Çarşı](https://yasin-kr.github.io/adacik/?deneme=carsi) · [Görevler](https://yasin-kr.github.io/adacik/?deneme=gorevler) · [Başarımlar](https://yasin-kr.github.io/adacik/?deneme=basarimlar) · [Ustalık](https://yasin-kr.github.io/adacik/?deneme=ustalik) · [Köprüler](https://yasin-kr.github.io/adacik/?deneme=kopruler)
+[Sakinler](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Gündüz adası](https://yasin-kr.github.io/adacik/?deneme=gunduz) · [Yol arkadaşıyla oyna](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [Çarşı](https://yasin-kr.github.io/adacik/?deneme=carsi) · [Görevler](https://yasin-kr.github.io/adacik/?deneme=gorevler) · [Başarımlar](https://yasin-kr.github.io/adacik/?deneme=basarimlar) · [Ustalık](https://yasin-kr.github.io/adacik/?deneme=ustalik) · [Köprüler](https://yasin-kr.github.io/adacik/?deneme=kopruler)
 
 ### Kayıtlarını koru
 
@@ -44,7 +54,7 @@ Güncellemeden sonra aynı adresi aynı tarayıcıda aç. İlerlemen ve kazanıl
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.17.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.18.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

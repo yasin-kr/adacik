@@ -1,6 +1,6 @@
 # Adacık · Başarımlar ve ödüller
 
-**0.17.0 · 22 Aralık 2026**
+**0.18.0 · 23 Aralık 2026**
 
 [Oyuna gir](https://yasin-kr.github.io/adacik/) · [Köprüler](https://yasin-kr.github.io/adacik/?deneme=kopruler) · [Ustalık](https://yasin-kr.github.io/adacik/?deneme=ustalik) · [Seri rozetleri](https://yasin-kr.github.io/adacik/?deneme=istikrar) · [Final](https://yasin-kr.github.io/adacik/?deneme=final)
 
@@ -11,7 +11,9 @@ Bu sayfa gizli unvanı ve son ödülleri de gösterir. Örnek bağlantılar ana 
 1. Beş farklı ana bölümü tamamlayınca **Hedefler → Başarımlar** açılır. Bölüm sonunda yıldızlarını görürsün. Ödüllerin otomatik açılır.
 2. **Bulmaca → Köprü Ustası** doğrudan **Köprülerim** ekranını açar. Sağ üstte toplam köprü sayın var. Kilitli modelleri de önizleyebilirsin. Kullan’a dokunduğunda seçilen model tüm kara bulmacalarında görünür. Su kanallarına ve kişisel adandaki köprülere dokunulmaz.
 3. **Profilim** içinden unvan, çerçeve, arka plan ve ada ışığını seçebilirsin. Bir ödülü kaldırmak için tekrar dokun. Keşfet kartında da seçtiğin çerçeve ve unvan yer alır.
-4. **Benim Dünyam** on bölümün ardından açılır. 15. farklı ana bölümden sonra ana ekrana dönüp Filiz’i yol arkadaşın olarak seçebilirsin. Birlikte Daha Güzel’den kazandığın aksesuarları tüm sakinler kullanabilir. Aynı bölüm farklı sakinlerle tekrar bitse de bir kez sayılır.
+4. **Benim Dünyam** on bölümün ardından açılır. 100 farklı ana bölümü bitirince Benim Dünyam’a girip Filiz’i yol arkadaşın olarak seçebilirsin. Birlikte Daha Güzel’den kazandığın aksesuarları tüm sakinler kullanabilir. Aynı bölüm farklı sakinlerle tekrar bitse de bir kez sayılır.
+
+5. **Efsanevi Gökyüzü Ejderhası** görünümü 30.000 yıldızda açılır. Benim Dünyam → Evcil hayvanlar içinden kullanabilirsin. Küçük ejderhayı satın alma koşulu yoktur. Mağaza ve etkinlikler efsanevi görünümü vermez.
 
 ## Hangi ilerleme sayılır?
 
@@ -62,7 +64,7 @@ Farklı ana bölümlerde köprü kur. Her bölüm yalnızca bir kez sayılır.
 
 ### Birlikte Daha Güzel
 
-Bir yol arkadaşıyla farklı ana bölümleri tamamla. Kazandığın aksesuarları tüm sakinler takabilir. 15. farklı bölümde görünür.
+Bir yol arkadaşıyla farklı ana bölümleri tamamla. Kazandığın aksesuarları tüm sakinler takabilir. 100. farklı bölümde görünür.
 
 | Hedef | Ödül |
 |---|---|
