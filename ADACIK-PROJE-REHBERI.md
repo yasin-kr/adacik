@@ -1,9 +1,16 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.19.1 · 23 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.19.1 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.1.zip)
+**0.19.2 · 28 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.19.2 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.2.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda yolları birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.19.2 · Üç yıldız serisi
+
+- Bölüm sonunda ve ana menüde “Üç yıldız serini koru” penceresi açılmaz. Başarımlar ekranı da üç yıldız serisi için tanıtım izlemeyi teklif etmez.
+- Bir veya iki yıldızlı bitişte mevcut seri sona erer. Önceki sürümde yanıt bekleyen teklifler aynı kuralla kapanır. Rekorlar, kalıcı ödüller, bölüm sonuçları ve günlük seri korunur.
+- `src/honours.js` içindeki `RUN_RECOVERY_ENABLED` kapalıdır. App Store sürümü için teklifin nasıl çalışacağı daha sonra değerlendirilecek.
+- 287 otomatik test ve çevrimdışı kontroller geçti. Mobil tarayıcı benzetiminde 35. bölüm 10 hamlede bitirildi. İki yıldız göründü ve teklif açılmadan 36. bölüme geçildi. Tek yıldız ve eski kayıtta açık kalan teklif de denendi.
 
 ## 0.19.1 · Ana ekranda net ada görüntüsü
 

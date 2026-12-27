@@ -1,6 +1,6 @@
 # Adacık · Başarımlar ve ödüller
 
-**0.19.0 · 23 Aralık 2026**
+**0.19.2 · 28 Aralık 2026**
 
 [Oyuna gir](https://yasin-kr.github.io/adacik/) · [Köprüler](https://yasin-kr.github.io/adacik/?deneme=kopruler) · [Ustalık](https://yasin-kr.github.io/adacik/?deneme=ustalik) · [Seri rozetleri](https://yasin-kr.github.io/adacik/?deneme=istikrar) · [Final](https://yasin-kr.github.io/adacik/?deneme=final)
 
@@ -31,7 +31,7 @@ Haftanın festivali [Kehribar Mevsimi veya Çiçek Geçidi](GOREV-TAKVIMI.md#haf
 ## Hangi ilerleme sayılır?
 
 - Her ana bölümde en yüksek yıldız sayın korunur. İlk bitirişteki köprülerin bir kez sayılır. 10.000 bulmacada toplam 105.553 fiziksel köprü var. Kum geçitleri, lav kanalları ve ışınlar bu sayaca eklenmez. Her denemede son hamleni bir kez ücretsiz geri alabilirsin. Hamle sayacın da bir azalır. Üç ücretsiz ipucu yıldız veya ustalık puanı kaybettirmez. [Dünya kuralları ve hedefler](ZORLUK.md) bölümünde ayrıntıları bulabilirsin.
-- **Kesintisiz Ustalık** için serideki her farklı bölüm üç yıldızla bitmeli. Bir veya iki yıldızda reklamı tamamlayarak mevcut seriyi koruyabilirsin. Günlük kurtarma sınırı yok. Bu seçim yıldız puanını değiştirmez ve seriyi uzatmaz. Vazgeçersen mevcut seri sıfırlanır. Rekorun ve ödüllerin korunur.
+- **Kesintisiz Ustalık** için farklı bölümleri art arda üç yıldızla bitir. Bir veya iki yıldız aldığında seri biter. Rekorun ve ödüllerin korunur. İpucu kullanmak seriyi etkilemez.
 - **30 Günlük Seri** için her gün Türkiye saatiyle 00.00’dan sonra bir ana bölüm bitir. Tekrarlar ve tüm yıldız sonuçları geçerli. Yalnızca bir gün kaçırırsan ertesi gün bölüm bitirip tanıtımı veya reklamı tamamlayarak serini koruyabilirsin.
 - Seri yarıda kalırsa aynı döngüde aldığın ipuçlarını tekrar kazanamazsın. 30 gün tamamlandıktan sonraki ilk oyun gününde yeni döngü başlar ve bu ipuçlarını yeniden kazanabilirsin. İlk 12 tamamlayışta sırayla birer kalıcı rozet alırsın. 12’den sonra ipucu ödülleri devam eder. [Günlük görevler ve haftalık ödüller](GOREV-TAKVIMI.md) ayrı ilerler.
 - **Kusursuz Yüz** her dünyanın ilk 100 bölümüne ayrı bakar. 300 yıldızda o dünyaya özel tek bir ağaç açılır. **Adalar Ustası** ise o dünyadaki her 10. bölümden kazanılan ustalık puanına bakar. Bir hedef diğerini değiştirmez.

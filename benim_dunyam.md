@@ -1,6 +1,6 @@
 # Adacık · Benim Dünyam
 
-**0.19.1 · Oyuncu ve geliştirme rehberi · 23 Aralık 2026**
+**0.19.2 · Oyuncu ve geliştirme rehberi · 28 Aralık 2026**
 
 [Oyunu aç](https://yasin-kr.github.io/adacik/) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Başarımlar](BASARIMLAR.md) · [Görev takvimi](GOREV-TAKVIMI.md)
 
@@ -181,7 +181,7 @@ Dünya kataloğundaki 100 eski kimlik kayıt uyumu için korunur. Her dünyada i
 
 **Adalar Ustası** her dünyada ayrı ilerler. O dünyanın 10, 20, 30 ve benzeri her onuncu bölümünü üç yıldızla bitirdiğinde bir ustalık puanı kazanırsın. İpucu kullanabilirsin. Eksik puanı bölüm tekrarıyla alabilirsin. Aynı bölümden ikinci puan alamazsın. Her 10 puanda bir dekor açılır. Bir dünyada en fazla 100 puan ve 10 dekor, oyunun tamamında 1.000 puan ve 100 dekor vardır.
 
-**Kusursuz Yüz** her dünyanın ilk yüz bölümüne bakar. **Kesintisiz Ustalık** farklı bölümleri art arda üç yıldızla bitirmeyi izler. Bir veya iki yıldız aldığında videoyu tamamlayarak serini uzatmadan koruyabilirsin. Günlük kurtarma sınırı yoktur. **30 Günlük Seri** ise her gün bir ana bölüm tamamlamanla ilerler. [Bütün eşikler ve profil ödülleri](BASARIMLAR.md) ayrı listelenir.
+**Kusursuz Yüz** her dünyanın ilk yüz bölümüne bakar. **Kesintisiz Ustalık** farklı bölümleri art arda üç yıldızla bitirmeyi izler. Bir veya iki yıldız aldığında mevcut seri biter. Rekorun ve ödüllerin korunur. **30 Günlük Seri** ise her gün bir ana bölüm tamamlamanla ilerler. [Bütün eşikler ve profil ödülleri](BASARIMLAR.md) ayrı listelenir.
 
 <a id="kusursuz"></a>
 

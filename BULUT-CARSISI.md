@@ -25,7 +25,7 @@ GitHub Pages sürümünde gerçek tahsilat kapalıdır. TL tutarları deneme fiy
 
 ## Video ve ses
 
-İpucu veya Dekor Işıltısı için günlük toplam beş tamamlanmış video hakkı vardır. İptal ve hata hak eksiltmez. İpucu videosu bir ipucu ekler. Ustalıkla açılan 100 modelden birinin ışıltısını seçersen aynı modelin bütün kopyaları kalıcı olarak parıldar. İki ödül tek izlemeyle birlikte verilmez. Seri kurtarma bu sınırdan bağımsızdır. Web’de reklam servisi bağlı değilse dokuz saniyelik oyun tanıtımı oynar. Sekme gizlendiğinde sayaç durur.
+İpucu veya Dekor Işıltısı için günlük toplam beş tamamlanmış video hakkı vardır. İptal ve hata hak eksiltmez. İpucu videosu bir ipucu ekler. Ustalıkla açılan 100 modelden birinin ışıltısını seçersen aynı modelin bütün kopyaları kalıcı olarak parıldar. İki ödül tek izlemeyle birlikte verilmez. Günlük seri kurtarma bu sınırdan bağımsızdır. Üç yıldız serisi için tanıtım teklifi kapalıdır. Web’de reklam servisi bağlı değilse dokuz saniyelik oyun tanıtımı oynar. Sekme gizlendiğinde sayaç durur.
 
 Atlıkarınca, su, değirmen ve bazı diğer dekorlar ses çıkarır. Yakınlaştırma ve yön değiştikçe öndeki ses güçlenir. Aynı anda en fazla iki ses ailesi duyulur. Arayüz kapandığında sesler bırakılır. Efekt ses düzeyi ve sessiz mod geçerlidir. Görüntüde en fazla beş dekor için toplam 30 ışık noktası işlenir. Azaltılmış hareket tercihi ışıltı animasyonunu kapatır.
 

@@ -1,10 +1,10 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.19.1 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.1.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.19.2 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.2.zip)
 
 Adalara dokun, yolları bağla ve her dünyanın kuralını keşfet. Bahar’da her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
 
-## 0.19.1 · 23 Aralık 2026
+## 0.19.2 · 28 Aralık 2026
 
 [10 dünyanın kuralları ve zorluk dağılımı](ZORLUK.md) · [Çarşı ve ürün hakları](BULUT-CARSISI.md) · [Geliştirici panelinin kullanımı](TEST-SURUMU.md)
 
@@ -14,7 +14,7 @@ Adalara dokun, yolları bağla ve her dünyanın kuralını keşfet. Bahar’da 
 
 **Köprüler** Bulmaca köprünü Köprülerim’den seç. Benim Dünyam’da Düzenle → Adalar’dan bir yan ada seçip köprü simgesine dokun. Sekiz bağlantının her biri ayrı kaydedilir.
 
-**Güncelleme** Tamamlanmış bölümler ve eski kazanımlar korunur. Önceki sürümden kalan 11. bölüm ve sonrasındaki yarım bulmacalar, düzenleri değiştiği için aynı bölümün başından açılır.
+**Güncelleme** Üç yıldız serisini korumak için tanıtım izleme teklifi kapatıldı. Bir veya iki yıldızla bitirdiğinde mevcut seri sona erer. Rekorun, ödüllerin ve bölüm puanların korunur. Günlük seri aynı şekilde çalışır.
 
 **Oyuna başlamak için** açılış adasına dokun ve Oyna’yı seç. Bölüm sonunda eklenen yıldızlar görünür. Aynı bölümde önceki dereceni yükseltirsen yalnızca fark eklenir.
 
@@ -64,7 +64,7 @@ Güncellemeden sonra aynı adresi aynı tarayıcıda aç. İlerlemen ve kazanıl
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.19.1.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.19.2.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install
