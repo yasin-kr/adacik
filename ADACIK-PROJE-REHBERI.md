@@ -1,9 +1,30 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.21.0 · 28 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.21.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.21.0.zip)
+**0.22.0 · 28 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.22.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.22.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda yolları birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.22.0 · 28 Aralık 2026
+
+**Evcil dostlar, 19 köprü ve su bahçeleri**
+
+[Evcil dostlar](https://yasin-kr.github.io/adacik/dostlar-0.22.0.webp) · [19 köprü gündüz](https://yasin-kr.github.io/adacik/kopruler-day-0.22.0.webp) · [19 köprü gece](https://yasin-kr.github.io/adacik/kopruler-night-0.22.0.webp) · [Şelaleler ve çiçekler](https://yasin-kr.github.io/adacik/bahce-0.22.0.webp)
+
+[Bal ve Pamuk’la tanış](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=pets) · [Bulutköy’ü gez](https://yasin-kr.github.io/adacik/?deneme=1)
+
+- Evcil dostların gözleri, tüyleri, kanatları ve aksesuarları yenilendi. Gökçe’nin efsanevi görünümü 30.000 yıldızda açılıyor. Önceden Gece’yi edinmiş oyuncular onu adalarında görmeye devam ediyor.
+- Bulmacalardaki ve yan adalardaki 19 köprünün her biri kendi korkuluk, zemin ve fener tasarımına sahip. Gün batımında ve gece fenerler yanıyor.
+- On dünyanın şelaleleri, çeşmeleri, kaynakları, göletleri ve çiçekleri yenilendi. Kıyıya yerleştirilen bir gölet ya da dere dışarı bakıyorsa su adanın kenarından aşağı akıyor.
+- Mevcut ada, ilerleme, köprü seçimi ve edinilen içerikler aynı kayıtlarla çalışıyor. Deneme bağlantıları kendi kayıtlarını kullanıyor.
+
+### Çizim ve kayıt
+
+Yan ada köprüleri her iki görünümde aynı geometrik tarifi kullanır. Gövde ve ışıklar iki çizim çağrısında toplanır. Gündüz ve gece ışıklarında 180 dekorlu Bulutköy denemesinde sırasıyla 75 ve 79 çizim çağrısı ölçüldü. Bu ölçüm fiziksel telefondaki kare hızını göstermez.
+
+Evcil dostun büyük portresi mevcut ada çizicisini kullanır. WebGL kullanılamıyorsa portre ve manzara 2B olarak çizilir. Ana ekran önizlemesi yeni sürümle bir kez yenilenir. Deneme kayıtları oyuncunun ada kaydından ayrıdır.
+
+312 otomatik test geçti. Çevrimdışı açılış paketi 100 dosya ve 3.416.705 bayt içeriyor. Kaynak arşivi ile bu sayfadaki karşılaştırma görselleri oyun önbelleğinin dışında kalıyor. [Kontrolleri tekrarla](TEST-SURUMU.md#0220--28-aralık-2026)
 
 ## 0.21.0 · Benim Dünyam ve Masalsı sakinler
 

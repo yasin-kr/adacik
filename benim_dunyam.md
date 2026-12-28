@@ -1,6 +1,6 @@
 # Adacık · Benim Dünyam
 
-**0.21.0 · Oyuncu ve geliştirme rehberi · 28 Aralık 2026**
+**0.22.0 · Oyuncu ve geliştirme rehberi · 28 Aralık 2026**
 
 [Oyunu aç](https://yasin-kr.github.io/adacik/) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Başarımlar](BASARIMLAR.md) · [Görev takvimi](GOREV-TAKVIMI.md)
 
@@ -9,6 +9,14 @@
 [Başlangıç adasını dene](https://yasin-kr.github.io/adacik/?deneme=start) · [Çiçekli’yi düzenle](https://yasin-kr.github.io/adacik/?deneme=village) · [Ayaz’da geceyi gör](https://yasin-kr.github.io/adacik/?deneme=ayaz) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
 
 Deneme adalarının kayıtları ayrı tutulur. Keşfet’te kendi adanı yayımlamak isteğe bağlıdır. Fotoğraf çekmek veya oyun yedeği almak yayın izni vermez.
+
+## Köprüler ve evcil dostlar
+
+[Evcil dostlar](https://yasin-kr.github.io/adacik/dostlar-0.22.0.webp) · [19 köprü gündüz](https://yasin-kr.github.io/adacik/kopruler-day-0.22.0.webp) · [19 köprü gece](https://yasin-kr.github.io/adacik/kopruler-night-0.22.0.webp) · [Şelaleler ve çiçekler](https://yasin-kr.github.io/adacik/bahce-0.22.0.webp)
+
+Bir yan adayı düzenlerken köprü simgesine dokun. Açtığın bir tasarımı seçtiğinde yalnız o adanın köprüsü değişir. Işık düğmesiyle gün batımına veya geceye geçerek fenerleri inceleyebilirsin.
+
+Evcil dostunun adına dokunarak adını değiştir. Görünümünü değiştirmek için edindiğin aksesuarları dene. Bir dereyi kıyıda döndürdüğünde akışın yönü değişir. Şelaleyi dışarıdan görmek için adayı çevir veya fotoğraf modunu kullan.
 
 ## Masalsı ada sakinleri
 

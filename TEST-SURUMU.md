@@ -2,6 +2,17 @@
 
 Test sürümünde bir bölümün kilidini, son hamlesini ve bitirdikten sonraki hâlini ayrı ayrı deneyebilirsin. Panel, oyun ekranının sağ kenarındaki **Test** düğmesiyle geri gelir. Panelin sol üstündeki ok oyunun ana menüsüne götürür.
 
+## 0.22.0 · 28 Aralık 2026
+
+[Evcil dostlar](https://yasin-kr.github.io/adacik/dostlar-0.22.0.webp) · [19 köprü gündüz](https://yasin-kr.github.io/adacik/kopruler-day-0.22.0.webp) · [19 köprü gece](https://yasin-kr.github.io/adacik/kopruler-night-0.22.0.webp) · [Şelaleler ve çiçekler](https://yasin-kr.github.io/adacik/bahce-0.22.0.webp)
+
+1. [Evcil dostlar denemesinde](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=pets) Bal’a dokun ve Pamuk’u seç. Dar ekran ve yatay görünümde adları, büyük portreyi ve seçim çerçevesini kontrol et.
+2. Köprü seçicisinde 19 önizlemeyi aç. Kilitli köprünün seçilemediğini kontrol et. Açık bir köprü seçip bir bulmacayı tamamla.
+3. [Bulutköy’de](https://yasin-kr.github.io/adacik/?deneme=1) gün batımı ve geceye geç. Yan adayı büyüt, çiçek yerleştir, kaldır, geri al ve sayfayı yenile. Deneme kaydını normal oyundan ayrı doğrula.
+4. Düzenlemede ve hareketi azaltma açıkken suyun görünür kaldığını kontrol et. Arka planda çizim yapılmamalı.
+
+Otomatik sınamalar için proje dizininde npm test, npm run build, node scripts/check-offline.mjs ve npm run test:build çalıştır. Playwright ile Chromium kullanarak node art/span-check.cjs ve node art/garden-showcase.cjs komutlarıyla tanıtım görsellerini oluştur. Yerel önizlemede node art/island-budget.cjs, node art/archipelago-check.cjs ve node art/friends-check.cjs çalıştır. Son iki komutu FLAT ortam değişkenini 1 yaparak tekrarla. Fiziksel iPhone ve Safari kontrolünü ayrıca yap.
+
 ## Masalsı sakinler
 
 0.21.0 · 28 Aralık 2026

@@ -1,8 +1,21 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.21.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.21.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.22.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.22.0.zip)
 
 Adalara dokun, yolları bağla ve her dünyanın kuralını keşfet. Bahar’da her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.22.0 · 28 Aralık 2026
+
+**Evcil dostlar, 19 köprü ve su bahçeleri**
+
+[Evcil dostlar](https://yasin-kr.github.io/adacik/dostlar-0.22.0.webp) · [19 köprü gündüz](https://yasin-kr.github.io/adacik/kopruler-day-0.22.0.webp) · [19 köprü gece](https://yasin-kr.github.io/adacik/kopruler-night-0.22.0.webp) · [Şelaleler ve çiçekler](https://yasin-kr.github.io/adacik/bahce-0.22.0.webp)
+
+[Bal ve Pamuk’la tanış](https://yasin-kr.github.io/adacik/?deneme=dostlar&ekran=pets) · [Bulutköy’ü gez](https://yasin-kr.github.io/adacik/?deneme=1)
+
+- Evcil dostların gözleri, tüyleri, kanatları ve aksesuarları yenilendi. Gökçe’nin efsanevi görünümü 30.000 yıldızda açılıyor. Önceden Gece’yi edinmiş oyuncular onu adalarında görmeye devam ediyor.
+- Bulmacalardaki ve yan adalardaki 19 köprünün her biri kendi korkuluk, zemin ve fener tasarımına sahip. Gün batımında ve gece fenerler yanıyor.
+- On dünyanın şelaleleri, çeşmeleri, kaynakları, göletleri ve çiçekleri yenilendi. Kıyıya yerleştirilen bir gölet ya da dere dışarı bakıyorsa su adanın kenarından aşağı akıyor.
+- Mevcut ada, ilerleme, köprü seçimi ve edinilen içerikler aynı kayıtlarla çalışıyor. Deneme bağlantıları kendi kayıtlarını kullanıyor.
 
 ## 0.21.0 · 28 Aralık 2026
 
