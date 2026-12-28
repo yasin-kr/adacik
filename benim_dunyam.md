@@ -1,6 +1,6 @@
 # Adacık · Benim Dünyam
 
-**0.22.0 · Oyuncu ve geliştirme rehberi · 28 Aralık 2026**
+**0.23.0 · Oyuncu ve geliştirme rehberi · 28 Aralık 2026**
 
 [Oyunu aç](https://yasin-kr.github.io/adacik/) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Başarımlar](BASARIMLAR.md) · [Görev takvimi](GOREV-TAKVIMI.md)
 
@@ -9,6 +9,18 @@
 [Başlangıç adasını dene](https://yasin-kr.github.io/adacik/?deneme=start) · [Çiçekli’yi düzenle](https://yasin-kr.github.io/adacik/?deneme=village) · [Ayaz’da geceyi gör](https://yasin-kr.github.io/adacik/?deneme=ayaz) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
 
 Deneme adalarının kayıtları ayrı tutulur. Keşfet’te kendi adanı yayımlamak isteğe bağlıdır. Fotoğraf çekmek veya oyun yedeği almak yayın izni vermez.
+
+## 0.23.0 · 28 Aralık 2026
+
+**Benim Dünyam · Büyük yapılar ve mimari**
+
+[Saatköy gündüz](https://yasin-kr.github.io/adacik/?deneme=mimari) · [Saatköy gece](https://yasin-kr.github.io/adacik/?deneme=mimari-gece) · [Yapıları incele](https://yasin-kr.github.io/adacik/mimari-0.23.0.webp) · [Gece ışıkları](https://yasin-kr.github.io/adacik/mimari-gece-0.23.0.webp)
+
+- Yel değirmeninin kanatları ve su değirmeninin çarkı dönüyor. Saat kulesi cihazın yerel saatini gösteriyor. Akrep, yelkovan ve saniye kolu ayrı hareket ediyor.
+- Şatonun burçları ve sarayın altın işlemeli kubbeleri farklı silüetler oluşturuyor. Kulelerdeki bayraklar rüzgârla dalgalanıyor.
+- Kır evi, dağ evi, ağaç evi, kamelya ve pergola çeşitlerinin çatıları, ahşap işleri, pencereleri ve fenerleri yenilendi. Gün batımında ve gece ışıklar yanıyor.
+- On dünyada dokuz yapı türüne ait 136 katalog çeşidi ve Torii kapısı güncellendi. Bu sayıya eski kayıtlarda bulunan çeşitler de dahil. Efsanevi ödüller kendi modellerini koruyor.
+- Gündüz ve gece denemeleri ayrı kayıt kullanıyor. Mevcut adaların yerleşimleri, dekorların kapladığı alan ve açılma koşulları aynı kaldı.
 
 ## Köprüler ve evcil dostlar
 

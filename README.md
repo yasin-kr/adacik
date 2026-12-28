@@ -1,8 +1,20 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.22.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.22.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.23.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.23.0.zip)
 
 Adalara dokun, yolları bağla ve her dünyanın kuralını keşfet. Bahar’da her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.23.0 · 28 Aralık 2026
+
+**Benim Dünyam · Büyük yapılar ve mimari**
+
+[Saatköy gündüz](https://yasin-kr.github.io/adacik/?deneme=mimari) · [Saatköy gece](https://yasin-kr.github.io/adacik/?deneme=mimari-gece) · [Yapıları incele](https://yasin-kr.github.io/adacik/mimari-0.23.0.webp) · [Gece ışıkları](https://yasin-kr.github.io/adacik/mimari-gece-0.23.0.webp)
+
+- Yel değirmeninin kanatları ve su değirmeninin çarkı dönüyor. Saat kulesi cihazın yerel saatini gösteriyor. Akrep, yelkovan ve saniye kolu ayrı hareket ediyor.
+- Şatonun burçları ve sarayın altın işlemeli kubbeleri farklı silüetler oluşturuyor. Kulelerdeki bayraklar rüzgârla dalgalanıyor.
+- Kır evi, dağ evi, ağaç evi, kamelya ve pergola çeşitlerinin çatıları, ahşap işleri, pencereleri ve fenerleri yenilendi. Gün batımında ve gece ışıklar yanıyor.
+- On dünyada dokuz yapı türüne ait 136 katalog çeşidi ve Torii kapısı güncellendi. Bu sayıya eski kayıtlarda bulunan çeşitler de dahil. Efsanevi ödüller kendi modellerini koruyor.
+- Gündüz ve gece denemeleri ayrı kayıt kullanıyor. Mevcut adaların yerleşimleri, dekorların kapladığı alan ve açılma koşulları aynı kaldı.
 
 ## 0.22.0 · 28 Aralık 2026
 

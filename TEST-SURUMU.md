@@ -2,6 +2,17 @@
 
 Test sürümünde bir bölümün kilidini, son hamlesini ve bitirdikten sonraki hâlini ayrı ayrı deneyebilirsin. Panel, oyun ekranının sağ kenarındaki **Test** düğmesiyle geri gelir. Panelin sol üstündeki ok oyunun ana menüsüne götürür.
 
+## 0.23.0 · 28 Aralık 2026
+
+[Saatköy gündüz](https://yasin-kr.github.io/adacik/?deneme=mimari) · [Saatköy gece](https://yasin-kr.github.io/adacik/?deneme=mimari-gece) · [Yapıları incele](https://yasin-kr.github.io/adacik/mimari-0.23.0.webp) · [Gece ışıkları](https://yasin-kr.github.io/adacik/mimari-gece-0.23.0.webp)
+
+318 otomatik test geçti. Üretim ve geliştirme paketleri derlendi. Chromium'da WebGL ile masaüstü, WebGL kapalıyken dokunmatik telefon boyutu, azaltılmış hareket ve çevrimdışı açılış kontrol edildi. Fiziksel iOS cihazı bu denemeye dahil değildi.
+
+1. Bağımlılıkları yükledikten sonra `npm test`, `npm run build` ve `npm run test:build` komutlarını çalıştır.
+2. Playwright ve Chromium hazırken `node art/architecture-check.cjs` komutuyla gündüz, gece, düzenleme ve çevrimdışı açılışı dene. Tarayıcı yolunu CHROMIUM, görüntü klasörünü SHOTS ile seçebilirsin.
+3. `node art/architecture-showcase.cjs` ile gerçek oyun modellerini tekrar çiz. Kontrol, hareketli yapıları iki ayrı anda karşılaştırır ve ışıklı yüzeyleri doğrular.
+4. Modeller değişirse önce `node art/prop-atlas.cjs` ve `node art/gallery-thumbs.cjs` çalıştırarak sekiz yönü ve galeri kartlarını güncelle. Ardından yeniden derle.
+
 ## 0.22.0 · 28 Aralık 2026
 
 [Evcil dostlar](https://yasin-kr.github.io/adacik/dostlar-0.22.0.webp) · [19 köprü gündüz](https://yasin-kr.github.io/adacik/kopruler-day-0.22.0.webp) · [19 köprü gece](https://yasin-kr.github.io/adacik/kopruler-night-0.22.0.webp) · [Şelaleler ve çiçekler](https://yasin-kr.github.io/adacik/bahce-0.22.0.webp)
