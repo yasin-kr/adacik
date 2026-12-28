@@ -1,10 +1,16 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.19.2 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.2.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.20.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.20.0.zip)
 
 Adalara dokun, yolları bağla ve her dünyanın kuralını keşfet. Bahar’da her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
 
-## 0.19.2 · 28 Aralık 2026
+## 0.20.0 · 28 Aralık 2026
+
+**Canlı bulmaca adaları** On dünyanın zeminleri, kaya yüzeyleri, bitkileri, taş yolları ve ahşap köprüleri yenilendi. Bahar’da son köprüyle birlikte çimenler yeşerir. Kış’ta mavi taşlar yolu karın üzerinde belirginleştirir. Küçük ekranlarda yolların ve kural işaretlerinin görünmesi için büyük süslerin yeri adaya göre değişir.
+
+[10 bulmaca adasını karşılaştır](https://yasin-kr.github.io/adacik/canli-0.20.0.webp) · [Mobil test adımları](TEST-SURUMU.md#canlı-bulmaca-adaları)
+
+Ana ekran, Benim Dünyam’daki adanın son kayıtlı hâlini göstermeyi sürdürür. Bu güncelleme kişisel ada düzenini, seçili köprüleri, ilerlemeyi ve bölüm kurallarını korur.
 
 [10 dünyanın kuralları ve zorluk dağılımı](ZORLUK.md) · [Çarşı ve ürün hakları](BULUT-CARSISI.md) · [Geliştirici panelinin kullanımı](TEST-SURUMU.md)
 
@@ -64,7 +70,7 @@ Güncellemeden sonra aynı adresi aynı tarayıcıda aç. İlerlemen ve kazanıl
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.19.2.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.20.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install

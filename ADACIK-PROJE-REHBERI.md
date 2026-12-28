@@ -1,9 +1,24 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.19.2 · 28 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.19.2 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.19.2.zip)
+**0.20.0 · 28 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.20.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.20.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda yolları birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.20.0 · On dünyada Canlı bulmaca adaları
+
+[10 bulmaca adasını karşılaştır](https://yasin-kr.github.io/adacik/canli-0.20.0.webp) · [Dünyaların görsel ayrıntıları ve kuralları](ZORLUK.md) · [Mobil test adımları](TEST-SURUMU.md#canlı-bulmaca-adaları)
+
+- On temada adanın yüzeyi, kaya yüzleri, kenarları, bitkileri ve taş yolları aynı açıdan çiziliyor. Ahşap köprünün yatay ve dikey görselleri yenilendi. Satın alınan ve kazanılan köprü görünümleri kullanılmaya devam ediyor.
+- Bahar için başlangıç ve canlanma görselleri ayrı tutuluyor. Büyük nesnelerin yerleşimi yolları, taçları, kaynakları ve özel bağlantı uçlarını hesaba katıyor. Kamera, köprülerin hizasını ve dokunma alanlarını koruyor. Kişisel ada ve ana menü kendi görsellerini kullanıyor.
+- 3B modellerin 12 açısı bilgisayarda hazırlanıyor. Oyun, aktif temanın açılarını tek bir WebP dosyasından okuyor. Dönüş sırasında zemin, taşlar ve bitkiler aynı açıya göre konumlanıyor. Ada yerleşimi ve ipucu çizgisi önbelleğe alınıyor. Çizim alanı en fazla 2× piksel yoğunluğu ve 1,25 milyon piksel ile sınırlı.
+- 27 yeni WebP toplam 554.830 bayt. Bir temanın varsayılan bulmaca görselleri 56–81 kB, iki hâliyle Bahar 146 kB. Çevrimdışı çekirdek 98 dosya ve 3.220.863 bayt. Karşılaştırma görseli ve kaynak arşivi bu pakete dahil değil.
+
+### Doğrulama
+
+290 otomatik test geçti. Tüm 10.000 bölümde tema ve özel mekaniklerin yerleşimleri denetlendi. 100 bölgeden 120 bulmaca için 960 kare, ek olarak 50 dünya kartı durumu kontrol edildi. Bahar geçişleri ve farklı dönüş açıları ayrı sınandı.
+
+Chromium mobil benzetiminde her dünyanın ilk bölümünde tek hamleden sonra bağlantı kesildi. Oyun çevrimdışı yeniden açıldı ve on bölüm toplam 92 dokunuşla üçer yıldızla tamamlandı. Fiziksel iPhone ve Android cihazlarda uzun oturum, pil tüketimi ve kare süreleri ayrıca ölçülmeli.
 
 ## 0.19.2 · Üç yıldız serisi
 
@@ -491,7 +506,10 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/personal/scene.js, population.js, land.js, extension.js, landmarks.js | 3B çizim, yoğunluk, zemin, köprüler ve yeni dekorlar |
 | src/personal/Explore.jsx, examples.js, gallery.js, week.js | Galeri, örnek dünyalar, yayın istemcisi ve hafta hesabı |
 | social/worker.js, social/drizzle/0000_gallery.sql | Keşfet istekleri, oylama, arşiv ve D1 veritabanı şeması |
-| art/new-biomes.cjs, art/new-biomes.py | Yeni temaların model ve görüntü üreticileri |
+| art/new-biomes.cjs, art/new-biomes.py | Tema modelleri ve ortak görüntü üreticileri |
+| art/canli-models.py, art/canli-atlas.cjs | Dönüşte kullanılan 12 açı ve model görselleri |
+| art/canli-ground.cjs, art/canli-bridges.cjs, art/canli-details.cjs | Bulmaca zeminleri, köprüler ve küçük ayrıntılar |
+| art/canli-sheet.cjs, art/canli-ui.cjs, tests/canli.test.mjs | Karşılaştırma, dokunmatik oyun akışı ve içerik kontrolleri |
 | src/Opening.jsx, src/opening.css, src/flight.js | Tam ekran açılış, menüye geçiş ve kelebeğin uçuşu |
 | public/intro-5.webp, public/manifest.webmanifest, art/launch.cjs | Açılış çizimi, uygulama simgeleri ve isteğe bağlı dışa aktarım aracı. Derlemede hazır varlıklar kullanılır |
 | src/main.jsx | React ekranları, dokunma alanları, ses, kayıt ve geçişler |
@@ -510,7 +528,7 @@ Platform notları için [WebKit'in dokunsal geri bildirim açıklamasına](https
 | src/layout.js | Görünüm ölçüleri, bağlantı yönleri ve piksel bütçesi |
 | src/scene.js | Görsel yükleme, dönüş, çizim önbelleği ve yaşam döngüsü |
 | src/spring.js, src/blossom.js ve src/spring-animals.js | Bahar geçişi, çiçekler, kuş ve tavşan hareketleri |
-| public/meadow0.webp, public/meadow5.webp ve public/crownbud.webp | Bahar başlangıcındaki çayırlar ve ağaç açıları |
+| public/canli-early.webp, public/canli-early-alt.webp ve public/canli-crownbud.webp | Bahar başlangıcındaki çayırlar ve ağaç açıları |
 | src/celebrate.js | Diğer dokuz temanın bitiş hareketleri |
 | src/style.css | Mobil düzen, yatay ekran ve güvenli ekran kenarları |
 | art/ | Blender model üreticileri, görsel paketleme ve çizim denemeleri |
@@ -692,6 +710,8 @@ blender -b -t 3 --factory-startup -P art/trees.py -- hero 0 1 2 3 4
 blender -b -t 3 --factory-startup -P art/bridges.py -- hero x y
 npm run bake --prefix art
 node art/new-biomes.cjs
+npm run bake:canli
+node art/canli-sheet.cjs
 node art/world-check.cjs
 node art/check.cjs
 node art/exercise.cjs

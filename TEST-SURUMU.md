@@ -14,6 +14,30 @@ Test sürümünde bir bölümün kilidini, son hamlesini ve bitirdikten sonraki 
 
 Bölüm kodları, yıldız kodları, kritik noktalar ve yoğun ada denemesi aktif test kaydını değiştirir. Geri dönmek istediğin durumu önce **Kayıtlar** içindeki üç yuvadan birine kaydet. Yuva, ada düzenini, bulmaca ilerlemesini, saati ve deneme makbuzlarını birlikte saklar.
 
+## Canlı bulmaca adaları
+
+1. Geliştirici panelinde `DÜNYA1` ile `DÜNYA10` arasındaki kodlarla ilk bölümleri aç. Bir adayı dört kez döndürüp yolun ve ağacın ilk konuma döndüğünü kontrol et. Sabit bir ada seçtiğinde taş çemberi yerinde kalmalı.
+2. Kış’ta mavi yol ile buz bağını, Tropikal’de kaynağı ve lagünü, Volkan’da alttaki kanalı, Ay Işığı’nda aynaları ve Gökyüzü Krallığı’nda taçları kontrol et. Dönüş sırasında süsler bağlantıları gizlememeli. Bahar’da son köprü kurulunca adalar sırayla canlanmalı.
+3. Bir özel köprü seçip iki yönde de dene. İpucunu, geri almayı ve azaltılmış hareket ayarını kontrol et. Benim Dünyam’a girip çıkınca ana menüde kişisel adanın kayıtlı açısı korunmalı.
+4. Çevrimdışı denemeyi normal derlemede yap. Çevrimiçi açıp kurulum tamamlanınca bir adaya dokun. Bağlantıyı kes, sayfayı yenile ve aynı bölümde kaldığın hamleden devam et.
+
+Kaynak klasöründe temel bağımlılıkları kurduktan sonra aşağıdaki komutlarla kontrolleri tekrarlayabilirsin. WebP görselleri arşivde hazırdır.
+
+```sh
+npm test
+npm run build
+node scripts/check-offline.mjs
+npm install --prefix art
+node art/world-check.cjs
+node art/spring-check.cjs
+node art/canli-sheet.cjs
+npm install --no-save playwright
+npx playwright install chromium
+node art/canli-ui.cjs
+```
+
+`art/canli-ui.cjs` geçici bir yerel sunucuda 390 × 844 ve 320 × 568 boyutlarında çalışır. Kurulu tarayıcıyı kullanmak için `CHROMIUM` değişkenini çalıştırılabilir dosyanın yoluna ayarla. Fiziksel telefonlarda hızlı art arda dönüşleri, ekran kilidinden dönüşü, ısınmayı ve pil kullanımını ayrıca kontrol et.
+
 ## Telefonda erişim
 
 Sana özel test bağlantısını aynı hesapla Safari’de aç. Panel, çevrimiçi oyundan ayrı bir kayıt alanı kullanır. Test sürümünü herkese açık oyun dizinine koyma. Ürünleri incelerken asıl oyun yerine bu özel bağlantıda olduğunu üstteki test başlığından kontrol edebilirsin.

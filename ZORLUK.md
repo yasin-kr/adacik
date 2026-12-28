@@ -4,18 +4,20 @@ Her dünya kendi 1. bölümünde yeni kuralını tanıtır. Oyuncu tüm yolları
 
 ## Dünyalara göre kurallar
 
-| İlk kimlik | Dünya | Nasıl oynanır? |
-| ---: | --- | --- |
-| 1 | Bahar | Her dokunuş adayı saat yönünde 90° çevirir. Açıkta kalan yol veya kopuk ada kalmamalı. |
-| 1.001 | Sonbahar | Taş çemberli ada sabit kalır. Yolları komşularından getir. |
-| 2.001 | Kış | Aynı renk buz bağı olan adalar birlikte döner ve tek hamle sayılır. İleride üç ayrı çift bir arada bulunabilir. |
-| 3.001 | Sakura | İlk köprü tomurcuğu açar. Köprü bozulsa da çiçek açık kalır. Bazı çiftlerde önce birini açman gerekir. |
-| 4.001 | Çöl | Her çiftin iki okunu kendi geçitlerine yönelt. Ok kayarsa kum yolu da kapanır. |
-| 5.001 | Tropikal | Şelaleden lagüne kesintisiz bir köprü yolu kur ve akıntı oklarını doğru yöne çevir. İleride iki lagünü birden doldur. |
-| 6.001 | Büyülü Orman | Bir adadaki iki viraj birbirine bağlanmaz. Ateşböcekleri kaynaktan tüm adalara ve her virajın iki ayrı koluna ulaşmalı. |
-| 7.001 | Volkan | Yüzeydeki yollar ve alttaki lav kanalı aynı dokunuşla döner. Lavın soğutma havuzuna ulaşmasını da sağla. |
-| 8.001 | Ay Işığı | Aynaları doğru açıya getirerek Ay'dan çıkan ışığı kristale yönelt. İleri bölümlerde iki kristali aydınlat. |
-| 9.001 | Gökyüzü Krallığı | Taçlı adayı döndürünce çevresindeki dört ada yönünü koruyarak yer değiştirir. İki taçlı bulmacalarda yörüngeler bağımsızdır. |
+| İlk kimlik | Dünya | Nasıl oynanır? | Adanın görünümü |
+| ---: | --- | --- | --- |
+| 1 | Bahar | Her dokunuş adayı saat yönünde 90° çevirir. Açıkta kalan yol veya kopuk ada kalmamalı. | Yeşeren çayır ve meşe |
+| 1.001 | Sonbahar | Taş çemberli ada sabit kalır. Yolları komşularından getir. | Turuncu ağaç ve dökülen yapraklar |
+| 2.001 | Kış | Aynı renk buz bağı olan adalar birlikte döner ve tek hamle sayılır. İleride üç ayrı çift bir arada bulunabilir. | Karlı çam, buz sarkıtları ve mavi taşlar |
+| 3.001 | Sakura | İlk köprü tomurcuğu açar. Köprü bozulsa da çiçek açık kalır. Bazı çiftlerde önce birini açman gerekir. | Pembe kiraz çiçekleri ve taç yaprakları |
+| 4.001 | Çöl | Her çiftin iki okunu kendi geçitlerine yönelt. Ok kayarsa kum yolu da kapanır. | Kum ve çiçekli kaktüs |
+| 5.001 | Tropikal | Şelaleden lagüne kesintisiz bir köprü yolu kur ve akıntı oklarını doğru yöne çevir. İleride iki lagünü birden doldur. | Palmiye ve kenardan dökülen su |
+| 6.001 | Büyülü Orman | Bir adadaki iki viraj birbirine bağlanmaz. Ateşböcekleri kaynaktan tüm adalara ve her virajın iki ayrı koluna ulaşmalı. | Işıltılı, benekli mantarlar |
+| 7.001 | Volkan | Yüzeydeki yollar ve alttaki lav kanalı aynı dokunuşla döner. Lavın soğutma havuzuna ulaşmasını da sağla. | Koyu kaya ve kızıl krater |
+| 8.001 | Ay Işığı | Aynaları doğru açıya getirerek Ay'dan çıkan ışığı kristale yönelt. İleri bölümlerde iki kristali aydınlat. | Gece mavisi zemin ve kristaller |
+| 9.001 | Gökyüzü Krallığı | Taçlı adayı döndürünce çevresindeki dört ada yönünü koruyarak yer değiştirir. İki taçlı bulmacalarda yörüngeler bağımsızdır. | Bulutlar ve altın gövdeli yıldızlı ağaç |
+
+[On temayı aynı ada üzerinde gör](https://yasin-kr.github.io/adacik/canli-0.20.0.webp). Süsler her adada farklı konumlanabilir. Örneğin bir palmiye yanından dökülen su, minik krater ve kristal kümeleri manzaranın parçasıdır. Bulmacayı çözerken yön oklarını, bağlantı uçlarını ve kural simgelerini takip et.
 
 İlerleyen bölgelerde taş çember ve buz bağı gibi önceki kurallar geri gelebilir. Aynı anda en fazla üç farklı kural kullanılır. Yol arkadaşı yalnızca tamamlanmış fiziksel köprülerden geçer. Kum geçitleri, ışınlar ve lav kanalları yürüyüş rotasına katılmaz.
 
