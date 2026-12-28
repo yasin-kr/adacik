@@ -2,6 +2,34 @@
 
 Test sürümünde bir bölümün kilidini, son hamlesini ve bitirdikten sonraki hâlini ayrı ayrı deneyebilirsin. Panel, oyun ekranının sağ kenarındaki **Test** düğmesiyle geri gelir. Panelin sol üstündeki ok oyunun ana menüsüne götürür.
 
+## Masalsı sakinler
+
+0.21.0 · 28 Aralık 2026
+
+[Altı oyun modelini gör](https://yasin-kr.github.io/adacik/masalsi-0.21.0.webp) · [Sakinleri dene](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Filiz’le oyna](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
+
+1. Sakinlerin altısını listede kontrol et. Filiz’i bulup gözlük ve gül rengi kıyafet seç. Kaydettikten sonra uygulamayı yeniden aç ve giysileri doğrula.
+2. Yol arkadaşını seç. Örnek 19. bölümün son iki hamlesini tamamla. Arkadaşın bağlı köprülerden geçmesini ve puanın tek kez artmasını kontrol et.
+3. Sakinler denemesinde evi aç. 11 tasarımın seçimini, boyayı, çatıyı ve baca dumanını gündüz ve gece incele. Fotoğraf modunda kare, yatay ve dikey çıktıları kontrol et.
+4. Bulutköy’de ana adayı ve sekiz yan adayı ayrı büyüt. Son yan adanın temasını değiştir. Bir bitki yerleştir, kaldır, geri al ve sayfayı yenile. Asıl oyun kaydını deneme kaydından ayrı kontrol et.
+5. Hareketi azaltmayı aç ve sekmeyi arka plana al. Yeni karelerin durmasını, geri döndüğünde ekranın güncellenmesini doğrula.
+
+Otomatik kontroller için proje klasöründe npm test, npm run build, node scripts/check-offline.mjs ve npm run test:build komutlarını çalıştır. Tarayıcı testlerinde Playwright ile Chromium gerekir. Yerel sunucuyu npm run preview ile aç. Aşağıdaki komutları ikinci terminalden çalıştır.
+
+```sh
+node art/island-budget.cjs
+node art/archipelago-check.cjs
+node art/travel-check.cjs
+node art/friends-check.cjs
+FLAT=1 node art/friends-check.cjs
+GL=1 node art/sakinler-check.cjs
+node art/sakinler-check.cjs
+```
+
+Üretim derlemesi hazır WebP dosyalarını kullanır. Model veya ışık değişirse Playwright ortamında npm run bake:garden ile arazi, bitki, hareket, ev ve galeri görsellerini yeniden üret. Oyundaki altı 3B modeli tek sayfada incelemek için node art/story-atlas.cjs --proof çalıştır. Statik profil ve mağaza portreleri ayrı çizimlerdir.
+
+301 otomatik test geçti. Yazılımsal Chromium görüntülemesinde 180 dekorlu sahnede gündüz 181.689, gece 184.025 üçgen ölçüldü. HDR, fiziksel cihaz kare süresi, uzun oturumda ısı ve bellek ölçümü bu kontrolün kapsamı dışında.
+
 ## İlk deneme
 
 1. **Kritik Noktalar** ekranında **Filiz** kartını aç.

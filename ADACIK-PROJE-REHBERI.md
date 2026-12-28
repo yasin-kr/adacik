@@ -1,9 +1,25 @@
 # Adacık · Proje rehberi ve geliştirme günlüğü
 
-**0.20.0 · 28 Aralık 2026**
-[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.20.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.20.0.zip)
+**0.21.0 · 28 Aralık 2026**
+[Adacık'ı oyna](https://yasin-kr.github.io/adacik/) · [GitHub](https://github.com/yasin-kr/adacik) · [Benim Dünyam tasarımı](benim_dunyam.md) · [Bulutköy denemesi](https://yasin-kr.github.io/adacik/?deneme=1) · [0.21.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.21.0.zip)
 
 Adacık tek elle oynanan kısa bir ada bulmacası. Her turda yolları birbirine bağlayarak küçük bir dünya kurarsın. Bulmacalar ve kişisel adan hesap açmadan çalışır. İlerleme aynı tarayıcıda saklanır. Keşfet, oyuncu yayınları ve beğeniler için ayrı bir çevrimiçi hizmet kullanır.
+
+## 0.21.0 · Benim Dünyam ve Masalsı sakinler
+
+[Altı oyun modelini gör](https://yasin-kr.github.io/adacik/masalsi-0.21.0.webp) · [Sakinleri dene](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Filiz’le oyna](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
+
+- Ada için Canlı görünüm seçildi. Dördüncü seçenekteki sıcak güneş ve serin gölgeler günün dört farklı saatine uyarlandı. Zemin, sarmaşık, çimen, kaya ve gölge ayrıntıları ada başına tek yüzeyde kalıyor. On tema için yakın ve uzak düzeylerin her biri kendi 512 × 512 dokusunu paylaşıyor.
+- Altı sakinde dördüncü tasarım kullanıldı. Gözler, saç şekilleri, örgüler, işlemeler ve küçük kişisel eşyalar farklı. Her sakin bir çizim çağrısı kullanıyor. Yakın ve uzak görünüm aynı iskeletle çalışıyor. Uzakta üçgen sayısı yarıdan fazla azalıyor. Giydir ekranı, etkin adanın 3B çizicisini kullanarak seçilen kıyafeti tek karede gösteriyor.
+- Bulmacada kamera yönleri, yürüyüş, el sallama ve kalp için her karakterin kendi 25 karelik WebP dosyası var. Yalnız seçili yol arkadaşının dosyası çözülüyor. Özel giysilerde ve çevrimdışı görsel eksikse hareketli Canvas çizimi devreye giriyor. Portre, ev ve yürüyüş görselleri ertelenen çevrimdışı pakette.
+- 12 ağaç ve 8 bitkinin yakın görünümleri, uzak görünümleri ve envanter çizimleri yenilendi. 11 evde gövde ve aydınlık camlar iki yüzeyde birleşiyor. Bacalar model konumunu izliyor. Ev seçim kartlarını gerçek modellerden üretiyoruz.
+- Ana ekran görselinin sürümü değişti. Eski görsel ilk uygun anda yeniden oluşturuluyor. Kullanıcının ada kaydına, envanterine, bulmaca hedefine ve açılma koşullarına dokunulmadı.
+
+### Sürüm doğrulaması
+
+301 test, üretim ve geliştirici derlemeleri, çevrimdışı önbellek ve tarayıcı kontrolleri geçti. 390 × 844 ekranlı Bulutköy testinde 180 dekor, ana ada ve sekiz yan ada vardı. Gündüz çizilen üçgen sayısı 222.311’den 181.689’a indi. Gece 224.647’den 184.025’e indi. Çizim çağrısı sayısı gündüz 77, gece 81 olarak kaldı. Çevrimdışı çekirdek 100 dosya ve 3.309.146 bayt. Karşılaştırma görseli ve kaynak arşivi oyun önbelleğine alınmıyor.
+
+[Kontrolleri tekrarla](TEST-SURUMU.md#masalsı-sakinler). Fiziksel iPhone Safari ve giriş düzeyi Android cihazlarda kare süresi, bellek ve ısınma ölçümü bekliyor. Tarayıcı ölçümleri telefon hızını göstermiyor.
 
 ## 0.20.0 · On dünyada Canlı bulmaca adaları
 

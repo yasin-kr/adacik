@@ -1,6 +1,6 @@
 # Adacık · Benim Dünyam
 
-**0.19.2 · Oyuncu ve geliştirme rehberi · 28 Aralık 2026**
+**0.21.0 · Oyuncu ve geliştirme rehberi · 28 Aralık 2026**
 
 [Oyunu aç](https://yasin-kr.github.io/adacik/) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Başarımlar](BASARIMLAR.md) · [Görev takvimi](GOREV-TAKVIMI.md)
 
@@ -9,6 +9,29 @@
 [Başlangıç adasını dene](https://yasin-kr.github.io/adacik/?deneme=start) · [Çiçekli’yi düzenle](https://yasin-kr.github.io/adacik/?deneme=village) · [Ayaz’da geceyi gör](https://yasin-kr.github.io/adacik/?deneme=ayaz) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
 
 Deneme adalarının kayıtları ayrı tutulur. Keşfet’te kendi adanı yayımlamak isteğe bağlıdır. Fotoğraf çekmek veya oyun yedeği almak yayın izni vermez.
+
+## Masalsı ada sakinleri
+
+[Altı oyun modelini gör](https://yasin-kr.github.io/adacik/masalsi-0.21.0.webp) · [Sakinleri dene](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Filiz’le oyna](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
+
+Benim Dünyam’da **Sakinler** düğmesinden birini seç. **Adada bul** ile yanına git. **Giydir** ile yeni parçaları dene. **Yol arkadaşım yap** ile onu bulmacaya çağır. Profil simgeleri sabit portrelerdir. Kaydettiğin giysiler ve aksesuarlar adada ve bulmacada kullanılır.
+
+| Sakin | Ayırt edici ayrıntılar |
+| --- | --- |
+| Filiz | Yapraklı bere, papatya, iki örgü ve yeşil tulum |
+| Çınar | Hasır şapka, sarı gömlek ve tekne işlemeli tulum |
+| Kiraz | Sakura çiçeği, pembe bere ve kiraz süsü |
+| Fındık | Meşe palamudu başlığı ve kitap motifli kahverengi giysi |
+| Atlas | Pusula, gezgin çantası ve turkuaz şapka |
+| Ayaz | Kar taneli mavi bere ve kırmızı örgü atkı |
+
+### Canlı görünüm
+
+- **Ağaçlar** arasında fidan, meşe, akçaağaç, sakura, çam, palmiye, rüya ağacı, Hayat Ağacı, elma ağacı, salkım söğüt, leylak ağacı ve altın meşe bulunuyor.
+- **Diğer bitkiler** arasında papatya, lavanta kümesi, kırmızı lale bahçesi, gelincik tarlası, kızıl çalı, renkli çalı, gökyüzü sarmaşığı ve ışık mantarı bulunuyor.
+- **Ev tasarımı** ekranında kır evi, orman evi, kar kulübesi, sakura evi, vaha evi, bambu evi, mantar ev, obsidyen köşkü, Ay Sarayı, Bulut Kalesi ve özel balkabağı evini inceleyebilirsin. Gece görünümünde pencere ve fenerlere bak.
+
+Ekranı uzaklaştırınca küçük ayrıntılar sadeleşir. Tek adaya odaklanınca ayrıntıları yakından görebilirsin. WebGL kullanılamadığında daha hafif bir çizim kullanılır. Ada yerleşimi, ev tercihleri, isimler ve arkadaşlık ilerlemesi korunur.
 
 ## Ana ekrandan adana
 

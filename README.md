@@ -1,8 +1,18 @@
 # Adacık
 
-[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.20.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.20.0.zip)
+[Oyunu aç](https://yasin-kr.github.io/adacik/) · [Dokuz adalı Bulutköy’ü düzenle](https://yasin-kr.github.io/adacik/?deneme=1) · [Proje rehberi](ADACIK-PROJE-REHBERI.md) · [Benim Dünyam](benim_dunyam.md) · [0.21.0 kaynak arşivi](https://yasin-kr.github.io/adacik/ADACIK-v0.21.0.zip)
 
 Adalara dokun, yolları bağla ve her dünyanın kuralını keşfet. Bahar’da her dokunuş adayı saat yönünde 90° döndürür. Son bağlantıyı kurunca adalar canlanır. Süre sınırı yok.
+
+## 0.21.0 · 28 Aralık 2026
+
+**Benim Dünyam ve Masalsı sakinler**
+
+[Altı oyun modelini gör](https://yasin-kr.github.io/adacik/masalsi-0.21.0.webp) · [Sakinleri dene](https://yasin-kr.github.io/adacik/?deneme=dostlar) · [Filiz’le oyna](https://yasin-kr.github.io/adacik/?deneme=yoldas) · [Dokuz adayı gez](https://yasin-kr.github.io/adacik/?deneme=1)
+
+Filiz, Çınar, Kiraz, Fındık, Atlas ve Ayaz’ın yüzleri, saçları, giysileri ve aksesuarları yenilendi. Benim Dünyam’da 12 ağaç, 8 bitki ve 11 ev yeni görünümlerine kavuştu. Gün doğumundan geceye kadar ışık ve gökyüzü değişiyor. Ana menü kayıtlı adanın son görünümünü yeni çizimlerle yeniliyor.
+
+Deneme bağlantıları ayrı kayıt kullanır. Kendi adana geri dönmek için [oyunu normal bağlantıdan aç](https://yasin-kr.github.io/adacik/). [Mobil kontroller ve çizim bütçesi](TEST-SURUMU.md#masalsı-sakinler)
 
 ## 0.20.0 · 28 Aralık 2026
 
@@ -70,7 +80,7 @@ Güncellemeden sonra aynı adresi aynı tarayıcıda aç. İlerlemen ve kazanıl
 
 ## Geliştirme
 
-[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.20.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
+[Kaynak arşivini](https://yasin-kr.github.io/adacik/ADACIK-v0.21.0.zip) çıkarıp Node.js 24 ile proje klasöründe çalıştır.
 
 ```sh
 npm install
